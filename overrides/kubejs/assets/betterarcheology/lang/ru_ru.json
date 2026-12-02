@@ -39,5 +39,6 @@
  "config.betterarcheology.chickenFossilEffectsEnabled": "Эффекты окаменелости курицы",
  "config.betterarcheology.ocelotFossilEffectsEnabled": "Эффекты окаменелости оцелота",
  "config.betterarcheology.wolfFossilEffectsEnabled": "Эффекты окаменелости волка",
- "config.betterarcheology.guardianFossilEffectsEnabled": "Эффекты окаменелости стража"
+ "config.betterarcheology.guardianFossilEffectsEnabled": "Эффекты окаменелости стража",
+ "item.betterarcheology.netherite_brush": "Незеритовая кисть"
 }

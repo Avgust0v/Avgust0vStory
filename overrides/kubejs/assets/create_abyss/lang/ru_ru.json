@@ -1,0 +1,20 @@
+{
+ "block.create_abyss.abyss_ceiling": "Свод бездны",
+ "block.create_abyss.burning_sand": "Горящий песок",
+ "block.create_abyss.burning_wood": "Горящая древесина",
+ "block.create_abyss.deepslate_geothermal_vent": "Геотермальное жерло в глубинном сланце",
+ "block.create_abyss.foam_rock_geothermal_vent": "Геотермальное жерло в пенной породе",
+ "block.create_abyss.geothermal_vent": "Геотермальное жерло",
+ "block.create_abyss.magma": "Поток магмы",
+ "create_abyss.command.no_liana_ground": "Рядом с вами не найдено твёрдой земли для лиан.",
+ "create_abyss.command.queue_terrain_lianas": "В очередь поставлено подводных лиан: %s, над рельефом в радиусе %s",
+ "entity.create_abyss.abyssal_cuttlefish": "Глубоководная каракатица",
+ "entity.create_abyss.isopod": "Гигантский изопод",
+ "entity.create_abyss.magmatic_snail": "Магматическая улитка",
+ "entity.create_abyss.pelican_eel": "Угорь-пеликан",
+ "entity.create_abyss.segment_hitbox": "Сегмент существа",
+ "item.create_abyss.abyssal_cuttlefish_spawn_egg": "Яйцо призыва глубоководной каракатицы",
+ "item.create_abyss.isopod_spawn_egg": "Яйцо призыва гигантского изопода",
+ "item.create_abyss.magmatic_snail_spawn_egg": "Яйцо призыва магматической улитки",
+ "item.create_abyss.pelican_eel_spawn_egg": "Яйцо призыва угря-пеликана"
+}

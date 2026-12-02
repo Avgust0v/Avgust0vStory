@@ -613,6 +613,10 @@
 	quest.77B8FB998CA1C226.quest_desc: [
 		"\"Plant a tree beside him. He would want a tree, not a stone.\" Plant a grove of at least sixteen trees by the mill and tick the task. Ratibor kept silent at the council; you did not.",
 	]
+	quest.3D0568F9348CB0F2.title: "A Photo Chronicle"
+	quest.3D0568F9348CB0F2.quest_desc: [
+		"Exposure: a film camera. Shoot the first ship, the first train and a guardian victory: the film is developed and the photos go into frames and albums, the guild chronicle in pictures. Colour film is sold in the Guild Shop.",
+	]
 	quest.054F9E2CE961B8D8.title: "Guardians of Other Lands"
 	quest.054F9E2CE961B8D8.quest_subtitle: "Master Ratibor's chronicle"
 	quest.054F9E2CE961B8D8.quest_desc: [
@@ -1866,6 +1870,18 @@
 	quest.0F0FAFE8F6C8A5CD.quest_desc: [
 		"Crafts & Additions: farm waste becomes pellets, fuel for burners from nothing.",
 	]
+	quest.63F6ED4251729B4C.title: "A Factory That Thinks"
+	quest.63F6ED4251729B4C.quest_desc: [
+		"Create: Extra Gauges: logic right on factory panels: AND / OR, counters, number comparison, formulas and text. The factory decides for itself (\"make 64 and stop\", \"start the line when the store has under a hundred\") without a wall of redstone.",
+	]
+	quest.260BE6FE99990291.title: "Packages Onto Trains"
+	quest.260BE6FE99990291.quest_desc: [
+		"Packagers PSI Compat: the packager now works with the portable storage interface. Put a packager next to the interface at a station and packages load into the train or ship by themselves and unload at the other end. Tick the task when the first package arrives.",
+	]
+	quest.22AA07129E9399F4.title: "Cardboard Air Mail"
+	quest.22AA07129E9399F4.quest_desc: [
+		"Create More: Package Couriers. The location transmitter (it takes a precision mechanism) sets the address, and a plane of cardboard, sticks and a firework rocket carries the package there, even across the world. Each flight costs one plane, and the destination must be loaded.",
+	]
 	quest.21EFFCEDB0160E7F.title: "Item Hatch"
 	quest.21EFFCEDB0160E7F.quest_desc: [
 		"Place the hatch on a Vault or chest. Right-clicking it puts in the item in your hand, sneak + right-click everything except your hotbar.",
@@ -2047,7 +2063,7 @@
 	]
 	quest.33E4A92F201544B0.title: "Vendor"
 	quest.33E4A92F201544B0.quest_desc: [
-		"Everyone in the team is best at something: sell your goods to friends through vendors at stations.",
+		"A shop window for guests and a second guild. The main money loop is the orders of Ratibor, the Contract Exchange and the Guild Shop.",
 	]
 	quest.03BA26063AFC1037.title: "Cast Iron Cannon"
 	quest.03BA26063AFC1037.quest_desc: [
@@ -2607,6 +2623,14 @@
 	quest.49DC399AE57E1357.quest_desc: [
 		"Four wheels, an engine and a steering wheel. Team goal: drive to a neighbouring base.",
 	]
+	quest.76741AB2DB8FDC24.title: "Engines to Choose From"
+	quest.76741AB2DB8FDC24.quest_desc: [
+		"Create Simulated Additions: two new engines for cars and ships. The I2 has half the power of the portable engine and burns half the fuel, for long trips. The Mid-Drive passes rotation through a cogwheel straight into machines. Both stand upright and have a neutral gear.",
+	]
+	quest.0AE76A4A1F5E5875.title: "The V4 Engine"
+	quest.0AE76A4A1F5E5875.quest_desc: [
+		"The V4 has twice the power of the portable engine and twice the appetite. It takes a precision mechanism: the heart of heavy trucks and big ships.",
+	]
 	quest.659D384023611DEA.title: "Swivels and Winches"
 	quest.659D384023611DEA.quest_desc: [
 		"A swivel bearing hitches a trailer, a winch lifts loads and tows.",
@@ -3073,7 +3097,7 @@
 		" ",
 		"",
 		" ",
-		"Everyone starts with 8 hearts. 10, 15, 35, 50, 75, 100, 135, 165, 210, 250, 310 and 360 points each add a heart, up to 20. Stages bring kitchen ranks, from Kitchen Boy to Kitchen Legend, and coins. A Crystal Heart (9 fragments from mineshaft, buried treasure, jungle temple and bastion chests) gives one more heart on right click.",
+		"Everyone starts with 8 hearts. 10, 15, 35, 50, 75, 100, 135, 165, 210, 250, 310 and 360 points each add a heart, so the kitchen gives up to 20. Stages bring kitchen ranks, from Kitchen Boy to Kitchen Legend, and coins. A Crystal Heart (9 fragments from mineshaft, buried treasure, jungle temple and bastion chests) gives one more heart on right click, up to 30 hearts in total.",
 		" ",
 		"",
 		" ",
@@ -3408,11 +3432,7 @@
 	]
 	quest.19FF6DD1272E94B3.title: "Your Own Shop"
 	quest.19FF6DD1272E94B3.quest_desc: [
-		"A Vendor sells your goods to other players for coins. Sneak + right-click to configure it.",
-		" ",
-		"",
-		" ",
-		"The reward for the vendor is in Era 4 (the Vendor quest).",
+		"A shop window for guests and a second guild. The main money loop is the orders of Ratibor, the Contract Exchange and the Guild Shop.",
 	]
 	quest.22559023B528869C.title: "Pay to Pass"
 	quest.22559023B528869C.quest_desc: [
@@ -3424,7 +3444,11 @@
 	]
 	quest.3D99FF00DB2F6952.title: "Marketplace"
 	quest.3D99FF00DB2F6952.quest_desc: [
-		"Open a market row and sell your friends what your factories make.",
+		"A shop window for guests and a second guild. The main money loop is the orders of Ratibor, the Contract Exchange and the Guild Shop.",
+	]
+	quest.67D9ABAF14E330D2.title: "A Bank in Your Pocket"
+	quest.67D9ABAF14E330D2.quest_desc: [
+		"Numismatics Utils: a pocket bank terminal keeps the guild account with you, and the bank meter shows the balance on a board through a Display Link.",
 	]
 	quest.78389CE2CC3C1B88.title: "Trade Empire"
 	quest.78389CE2CC3C1B88.quest_desc: [
@@ -3854,6 +3878,34 @@
 	quest.50E7AADD08CBF41A.title: "Sniffer Egg"
 	quest.50E7AADD08CBF41A.quest_desc: [
 		"A sniffer digs up ancient seeds.",
+	]
+	quest.1FD0F5EB02DB1221.title: "Warp Scrolls"
+	quest.1FD0F5EB02DB1221.quest_desc: [
+		"A jump to any waystone you have found: dungeon trips without the long way back.",
+	]
+	quest.52C7EC24FD6D705B.title: "Blaze Rods"
+	quest.52C7EC24FD6D705B.quest_desc: [
+		"For the burners and mixers of the brass era when there is no time for the Nether.",
+	]
+	quest.579B2A9A778E3A89.title: "Ender Pearls"
+	quest.579B2A9A778E3A89.quest_desc: [
+		"For eyes of ender, portals and linked machines.",
+	]
+	quest.0E8E5554BB9CDBEE.title: "Slimeballs"
+	quest.0E8E5554BB9CDBEE.quest_desc: [
+		"Super glue, sticky pistons and Create machines.",
+	]
+	quest.441BC84085DF87C7.title: "Colour Film"
+	quest.441BC84085DF87C7.quest_desc: [
+		"For the camera: photos of the first ships, trains and victories for the guild chronicle.",
+	]
+	quest.4FD6CC8FE2D47798.title: "Armour Trims"
+	quest.4FD6CC8FE2D47798.quest_desc: [
+		"So the guild is known from afar.",
+	]
+	quest.4E1DB2D72C90862F.title: "Music Disc"
+	quest.4E1DB2D72C90862F.quest_desc: [
+		"For the station tavern.",
 	]
 	quest.40C185F50B5A122B.title: "Heart of the Sea"
 	quest.40C185F50B5A122B.quest_desc: [
@@ -6003,7 +6055,7 @@
 		" ",
 		"",
 		" ",
-		"Illager Invasion: the Invoker is a mini-boss. Its primal essence makes the imbuing table that enchants beyond the caps.",
+		"Illager Invasion: the Invoker is a mini-boss. Its primal essence makes the imbuing table that enchants beyond the caps. Find a Labyrinth: once you enter it, the Invoker appears at the top of its tower (once per Labyrinth; it also lives in rare woodland mansions).",
 		" ",
 		"",
 		" ",
@@ -6413,11 +6465,15 @@
 		" ",
 		"",
 		" ",
-		"The Legendary Monsters space station and its master. Its shards make annihilator armour, trophy tier T6.",
+		"The Legendary Monsters space station and its master. Its shards make annihilator armour, trophy tier T6. It does not appear by itself: insert an Eye Crystal into the station's Teleport Machine; the crystal drops from the Annihilation Pursuer guarding it.",
 		" ",
 		"",
 		" ",
 		"Chronicle: \"On the islands of the End stands a foreign station, made of metal like our rocket but built long before us. So someone before us also tried to leave their land for the sky. The Obliterator guards it still, though there has long been no one left to fly away in it.\"",
+		" ",
+		"",
+		" ",
+		"§6Explorer's Compass:§r Space Station (Legendary Monsters).",
 	]
 	quest.7B292058E97E10D1.title: "The Cataclysm Retinue"
 	quest.7B292058E97E10D1.quest_desc: [
@@ -6434,6 +6490,23 @@
 		"",
 		" ",
 		"§6Explorer's Compass (any of them):§r L_Ender's Cataclysm 1.21.1: Ancient Factory, Acropolis.",
+	]
+	quest.1A3606DE377422AB.title: "The Oil Rig"
+	quest.1A3606DE377422AB.quest_desc: [
+		"Create: Let The Adventure Begin. An old Predecessor rig with Create machines inside to study and take apart. This mod's structures appear only in parts of the world nobody has visited yet.",
+		" ",
+		"",
+		" ",
+		"§6Explorer's Compass:§r Oil Rig (Create Let The Adventure Begin).",
+	]
+	task.080F54847E7695E1.title: "Find the illager king's castle"
+	quest.1870C23D9ADA41AA.title: "The King's Castle"
+	quest.1870C23D9ADA41AA.quest_desc: [
+		"A castle where the illager king holds court: Create machines behind the walls, a treasury at the top. The king is a strong foe, go as a group. Look in birch and dark forests, away from settled land.",
+		" ",
+		"",
+		" ",
+		"§6Explorer's Compass (any of them):§r Create Let The Adventure Begin: Kings Castle, Thecastle.",
 	]
 	quest.03BA46A98823FEDC.title: "Monster Hunter"
 	quest.03BA46A98823FEDC.quest_desc: [
@@ -6561,7 +6634,7 @@
 		" ",
 		"",
 		" ",
-		"The lord of flame from the Burning Arena in the Nether.",
+		"The lord of flame from the Burning Arena in the Nether. It does not appear by itself: place Burning Ashes (dropped by the Ignited Revenants of the arena) on the Altar of Fire.",
 		" ",
 		"",
 		" ",
@@ -6577,7 +6650,7 @@
 		" ",
 		"",
 		" ",
-		"A mechanical boss from the Ancient Factory.",
+		"A mechanical boss from the Ancient Factory. It sleeps until woken: right-click it with a Nether Star, so bring one.",
 		" ",
 		"",
 		" ",
@@ -6593,7 +6666,7 @@
 		" ",
 		"",
 		" ",
-		"A deep-sea nightmare from the Sunken City. Bring water breathing.",
+		"A deep-sea nightmare from the Sunken City. Bring water breathing. It is summoned at the Altar of Abyss in the city with an Abyssal Sacrifice, an expensive craft (heart of the sea, diamond, emerald, iron, gold and amethyst blocks and more), so prepare it in advance.",
 		" ",
 		"",
 		" ",
@@ -6701,7 +6774,7 @@
 		" ",
 		"",
 		" ",
-		"Commands a pirate ship.",
+		"Commands the pirates on the Kraken Ship. Careful: once the captain and his crew fall, a storm begins and the Kraken (tier B4) rises from the deep. Not ready for it? Leave right after the captain.",
 		" ",
 		"",
 		" ",

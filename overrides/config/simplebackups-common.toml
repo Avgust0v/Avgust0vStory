@@ -19,7 +19,7 @@ fullBackupTimer = 1440
 #The max amount of backup files to keep.
 # Default: 10
 # Range: 1 ~ 32767
-backupsToKeep = 12
+backupsToKeep = 25
 #The time between two backups in minutes
 #5 = each 5 minutes
 #60 = each hour
@@ -43,7 +43,7 @@ maxDiskSize = "15 GB"
 #Used to define the output path.
 outputPath = "simplebackups"
 #Create backups, even if nobody is online
-noPlayerBackups = false
+noPlayerBackups = true
 #How many backups should be created after the last player left? Set to 0 to disable.
 # Default: 1
 # Range: > 0

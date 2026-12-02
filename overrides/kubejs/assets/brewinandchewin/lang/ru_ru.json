@@ -1,3 +1,9 @@
 {
- "tag.damage_type.brewinandchewin.triggers_raging": "Вызывает ярость"
+ "tag.damage_type.brewinandchewin.triggers_raging": "Вызывает ярость",
+ "brewinandchewin.container.keg.cold": "Холодно",
+ "brewinandchewin.container.keg.hot": "Горячо",
+ "brewinandchewin.container.keg.normal": "Нормально",
+ "brewinandchewin.container.keg.warm": "Тепло",
+ "item.brewinandchewin.bloody_mary": "Кровавая Мэри",
+ "item.brewinandchewin.pale_jane": "Бледная Джейн"
 }

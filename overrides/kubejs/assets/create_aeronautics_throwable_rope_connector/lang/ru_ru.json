@@ -1,0 +1,18 @@
+{
+ "item.create_aeronautics_throwable_rope_connector.rope_connector_launcher": "Канатомёт",
+ "jade.create_aeronautics_throwable_rope_connector.ammo_label": "Боеприпасы: ",
+ "jade.create_aeronautics_throwable_rope_connector.connected": "Подключено",
+ "jade.create_aeronautics_throwable_rope_connector.disconnected": "Отключено",
+ "jade.create_aeronautics_throwable_rope_connector.empty": "Боеприпасы: нет",
+ "message.create_aeronautics_throwable_rope_connector.dock_connected": "Док подключён",
+ "message.create_aeronautics_throwable_rope_connector.dock_missed": "Крепление не попало в цель",
+ "message.create_aeronautics_throwable_rope_connector.dock_prepared": "Док выбран. Используйте подготовленное крепление на свободной канатной лебёдке.",
+ "message.create_aeronautics_throwable_rope_connector.dock_unavailable": "Соединитель верёвки недоступен",
+ "message.create_aeronautics_throwable_rope_connector.mounted_controls": "%1$s: выстрел | %2$s: отсоединить | %3$s + %2$s: снять якорь | %4$s: слезть | Боеприпасы: %5$s",
+ "message.create_aeronautics_throwable_rope_connector.mounted_remove_denied": "Этот якорь нельзя снять",
+ "tooltip.create_aeronautics_throwable_rope_connector.launcher_redocking": "Выстрелите верёвочным креплением в существующий соединитель, чтобы пристыковаться заново",
+ "tooltip.create_aeronautics_throwable_rope_connector.mounted_rope_launcher.mounted_dismount": "Находясь в установке, нажмите %s, чтобы слезть",
+ "tooltip.create_aeronautics_throwable_rope_connector.mounted_rope_launcher.mounted_fire": "Находясь в установке, нажмите %s, чтобы выстрелить",
+ "tooltip.create_aeronautics_throwable_rope_connector.mounted_rope_launcher.mounted_release": "Находясь в установке, нажмите %s, чтобы отсоединить крепление и оставить якорь",
+ "tooltip.create_aeronautics_throwable_rope_connector.mounted_rope_launcher.mounted_remove": "Находясь в установке, удерживайте %1$s и нажмите %2$s, чтобы отсоединить крепление и снять якорь"
+}

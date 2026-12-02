@@ -1,0 +1,4 @@
+{
+ "sable_beyond.create.mechanical_arm.points_removed_distant_sublevel": "Выбранных точек взаимодействия удалено: %1$s — их подуровень слишком далеко, чтобы манипулятор мог до него дотянуться.",
+ "sable_beyond.create.mechanical_arm.points_removed_distant_sublevel_and_range": "Выбранных точек взаимодействия удалено: %1$s — они вне зоны досягаемости или находятся на подуровне, до которого манипулятор не может дотянуться."
+}

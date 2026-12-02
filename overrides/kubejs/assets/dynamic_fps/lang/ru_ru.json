@@ -1,0 +1,6 @@
+{
+ "toast.dynamic_fps.error": "Ошибка батареи Dynamic FPS",
+ "toast.dynamic_fps.http_error": "Не удалось загрузить библиотеку",
+ "toast.dynamic_fps.no_library": "Загрузка библиотеки отключена",
+ "toast.dynamic_fps.no_support": "Компьютер не поддерживается"
+}

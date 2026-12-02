@@ -9,5 +9,8 @@
  "subtitles.endermanoverhaul.entity.flower_fields_enderman.death": "Эндермен цветочных полей умирает",
  "subtitles.endermanoverhaul.entity.flower_fields_enderman.hurt": "Эндермен цветочных полей ранен",
  "tooltip.endermanoverhaul.ancient_pearl_1": "Призывает дружелюбного эндермена, который сражается за вас",
- "tooltip.endermanoverhaul.ancient_pearl_2": "ПКМ крадучись по призванному эндермену, чтобы забрать жемчужину"
+ "tooltip.endermanoverhaul.ancient_pearl_2": "ПКМ крадучись по призванному эндермену, чтобы забрать жемчужину",
+ "entity.endermanoverhaul.axolotl_pet_enderman": "Питомец-эндермен: аксолотль",
+ "entity.endermanoverhaul.end_enderman": "Эндермен Края",
+ "entity.endermanoverhaul.hammerhead_pet_enderman": "Питомец-эндермен: акула-молот"
 }

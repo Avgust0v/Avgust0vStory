@@ -55,5 +55,17 @@
  "notice.click": "Перейти на сайт MakeShip",
  "notice.no.more": "Больше не показывать уведомления",
  "notice.open.browser": "Перейти на сайт MakeShip",
- "notice.no.more.text": "Уведомления отключены. Их можно снова включить в конфигурации."
+ "notice.no.more.text": "Уведомления отключены. Их можно снова включить в конфигурации.",
+ "block.cataclysm.altar_of_abyss": "Алтарь глубины",
+ "block.cataclysm.goddess_statue": "Статуя божества",
+ "effect.cataclysm.abyssal_burn": "Ожог глубины",
+ "effect.cataclysm.abyssal_curse": "Проклятие глубины",
+ "entity.cataclysm.bolt_strike": "Болтовой удар",
+ "entity.cataclysm.drowned_host": "Утопленник-хозяин",
+ "entity.cataclysm.ender_guardian_bullet": "Снаряд эндер-стража",
+ "item.cataclysm.abyss_eye": "Око глубины",
+ "item.cataclysm.abyssal_sacrifice": "Подношение глубине",
+ "item.cataclysm.gauntlet_of_guard": "Перчатка эндер-хранителя",
+ "item.cataclysm.gauntlet_of_maelstrom": "Перчатка мальстрёма",
+ "item.cataclysm.monstrous_eye": "Око чудища"
 }

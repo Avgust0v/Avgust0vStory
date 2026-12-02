@@ -7,5 +7,22 @@
  "create_central_kitchen.ponder.portionable_foods.header": "Автоматизация с Create: порции",
  "create_central_kitchen.ponder.portionable_foods.text_1": "Механические руки могут брать порции с пиршеств и куски пирогов",
  "create_central_kitchen.ponder.portionable_foods.text_2": "Последняя порция остаётся на месте",
- "create_central_kitchen.ponder.portionable_foods.text_3": "Новое целое блюдо может заменить её и вернуть последнюю порцию"
+ "create_central_kitchen.ponder.portionable_foods.text_3": "Новое целое блюдо может заменить её и вернуть последнюю порцию",
+ "create_central_kitchen.ponder.cultural_delights_portioning.header": "Автоматизация пармиджаны из баклажанов",
+ "create_central_kitchen.ponder.cultural_delights_portioning.text_1": "Механические руки могут брать порционные блюда на тарелках без подачи мисок",
+ "create_central_kitchen.ponder.cultural_delights_portioning.text_2": "Последняя порция остаётся, пока её не заменит новое целое блюдо",
+ "create_central_kitchen.ponder.festive_delight_chicken.header": "Автоматическая (не совсем) праздничная курица",
+ "create_central_kitchen.ponder.festive_delight_chicken.text_1": "Механические руки забирают четыре порции на тарелках и оставляют последние остатки",
+ "create_central_kitchen.ponder.group.dragon_leg": "Драконья нога",
+ "create_central_kitchen.ponder.group.festive_chicken": "Праздничная курица",
+ "create_central_kitchen.ponder.group.pancakes": "Стопки блинов",
+ "create_central_kitchen.ponder.group.portionable_foods": "Пиршества и пироги",
+ "create_central_kitchen.ponder.hearth_and_harvest_cask.text_1": "Коробки принимаются, только если содержат ровно один полный рецепт бочки",
+ "create_central_kitchen.ponder.hearth_and_harvest_cask.text_2": "Панель рецепта запрашивает одну соль и три отдельных ингредиента «сырое мясо».",
+ "create_central_kitchen.ponder.hearth_and_harvest_cask.text_3": "Распаковка атомарна, и каждый повторяющийся ингредиент занимает свой входной слот",
+ "create_central_kitchen.ponder.hearth_and_harvest_cask.text_4": "Затем бочка использует обычное время выдержки в 1200 тиков и обычные правила обработки",
+ "create_central_kitchen.ponder.hearth_and_harvest_cask.text_5": "Механические руки игнорируют ингредиенты выдержки и извлекают только готовый результат",
+ "create_central_kitchen.ponder.rustic_delight_pancakes.header": "Автоматизация стопок блинов",
+ "create_central_kitchen.ponder.rustic_delight_pancakes.text_1": "Механические руки могут брать блины из любой стопки с начинкой",
+ "create_central_kitchen.ponder.rustic_delight_pancakes.text_2": "Добавляются только подходящие блины, до стопки из двенадцати"
 }

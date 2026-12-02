@@ -1,3 +1,18 @@
 {
- "key.categories.ponder": "Ponder"
+ "key.categories.ponder": "Ponder",
+ "analogaudio.ponder.radio_display_link.header": "Дисплеи радио",
+ "analogaudio.ponder.radio_display_link.text_1": "Передатчик информации покажет название и длительность, пока играет аудио.",
+ "analogaudio.ponder.radio_intro.header": "Использование радио",
+ "analogaudio.ponder.radio_intro.text_1": "Радио воспроизводит аудио с кассет.",
+ "analogaudio.ponder.radio_mechanical_arms.header": "Радио и механические руки",
+ "analogaudio.ponder.radio_mechanical_arms.text_1": "Механические руки также могут вставлять кассеты в радио и извлекать их.",
+ "analogaudio.ponder.radio_redstone.header": "Радио и редстоун",
+ "analogaudio.ponder.radio_redstone.text_1": "Радио выдаёт сигнал редстоуна, зависящий от длительности воспроизводимого аудио.",
+ "analogaudio.ponder.speaker_display_link.header": "Дисплеи динамика",
+ "analogaudio.ponder.speaker_display_link.text_1": "Передатчик информации покажет имя игрока, пока он говорит.",
+ "analogaudio.ponder.speaker_intro.header": "Использование динамиков",
+ "analogaudio.ponder.speaker_intro.text_1": "Динамики воспроизводят голоса из раций на той же частоте.",
+ "analogaudio.ponder.speaker_intro.text_2": "Частоту динамика можно увидеть, посмотрев на него.",
+ "analogaudio.ponder.speaker_redstone.header": "Динамики и редстоун",
+ "analogaudio.ponder.speaker_redstone.text_1": "Динамики выдают сигнал редстоуна, когда говорит игрок."
 }

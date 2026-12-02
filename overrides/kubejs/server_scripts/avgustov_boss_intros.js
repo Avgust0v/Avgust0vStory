@@ -69,19 +69,22 @@ const AV_CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag');
 
 const AV_GEAR_HINT = { T0: 'кожа, дерево', T1: 'железо, кольчуга', T2: 'латунь', T3: 'алмаз и подобная',
   T4: 'стальные латы', T5: 'незерит', T6: 'трофейная' };
-ServerEvents.tick(function (e) {
-  var s = e.server;
-  if (s.tickCount % 40 !== 0) return;
-  s.players.forEach(function (p) {
-    if (p.isSpectator()) return;
-    var near = p.level.getEntities(p, p.boundingBox.inflate(40));
+// 1.4.0 (02.12.2026 audit A8): the scan took EVERY entity in 81x81 blocks around each player every 2 s (items, orbs, frames,
+// contraptions, ship parts) and resolved each id through the registry; now only mobs are fetched, the id is KubeJS's own
+// type string, and each player is checked on their own tick, so four players do not all land on the same server tick.
+const AV_Mob = Java.loadClass('net.minecraft.world.entity.Mob');
+PlayerEvents.tick(function (e) {
+  var p = e.player, s = p.server;
+  if (p.tickCount % 40 !== 0 || p.isSpectator()) return;
+  {
+    var near = p.level.getEntitiesOfClass(AV_Mob, p.boundingBox.inflate(40));
     if (near.isEmpty()) return;
     var pd = p.persistentData;
     if (!pd.contains('av_boss_seen')) pd.put('av_boss_seen', new AV_CompoundTag());
     var seen = pd.getCompound('av_boss_seen');
     near.forEach(function (ent) {
       if (!ent.isAlive()) return;
-      var id = String(AV_EntityType.getKey(ent.getType()));
+      var id = String(ent.type);
       var b = AV_BOSSES[id];
       // 1.1-dev.11j: boss ladder from avgustov_bosses.js (AVBS, shared server-script scope)
       var tb = (typeof AVBS !== 'undefined') ? AVBS[id] : null;
@@ -106,5 +109,5 @@ ServerEvents.tick(function (e) {
         if (tb.clim === 'cold') s.runCommandSilent('tellraw ' + n + ' ' + JSON.stringify([{ text: 'Холод: ', color: 'aqua', bold: true }, { text: 'пришейте к броне тёплую подкладку («согревающая ремизная нить», стол для шитья), возьмите горячую еду.', color: 'gold' }]));
       }
     });
-  });
+  }
 });

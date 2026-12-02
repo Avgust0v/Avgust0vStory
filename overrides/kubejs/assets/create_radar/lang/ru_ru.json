@@ -135,5 +135,9 @@
  "create_radar.monitor.button.center.tooltip": "Центрировать вид на этом мониторе",
  "create_radar.monitor.button.ship_lock": "Привязка к кораблю",
  "create_radar.monitor.button.ship_lock.tooltip": "Привязать вид к этому подуровню",
- "create_radar.monitor.ship_lock_unavailable": "Привязка к кораблю недоступна"
+ "create_radar.monitor.ship_lock_unavailable": "Привязка к кораблю недоступна",
+ "create_radar.guided_fuze.linked_monitor": "Привязанный сетевой контроллер: ",
+ "item.create_radar.ident_filter_item": "Фильтр идентификации",
+ "item.create_radar.radar_filter_item": "Фильтр обнаружения",
+ "item.create_radar.target_filter_item": "Фильтр наведения"
 }

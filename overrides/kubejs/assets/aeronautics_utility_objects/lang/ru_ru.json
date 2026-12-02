@@ -1,0 +1,18 @@
+{
+ "block.aeronautics_utility_objects.brass_hydraulic_hinge_head": "Латунная гидравлическая шарнирная головка",
+ "item.aeronautics_utility_objects.brass_hydraulic_hinge_head": "Латунная гидравлическая шарнирная головка",
+ "item.aeronautics_utility_objects.giant_hydraulic_rod": "Гигантский гидравлический шток",
+ "item.aeronautics_utility_objects.hydraulic_hinge_head": "Андезитовая гидравлическая шарнирная головка",
+ "setting.aeronautics_utility_objects.giant_hydraulic_flow": "Расход клапана",
+ "setting.aeronautics_utility_objects.giant_hydraulic_pressure": "Давление подачи",
+ "setting.aeronautics_utility_objects.hinge_angle_range": "Диапазон углового ограничения",
+ "setting.aeronautics_utility_objects.hinge_negative_limit": "Отрицательный предел",
+ "setting.aeronautics_utility_objects.hinge_positive_limit": "Положительный предел",
+ "setting.aeronautics_utility_objects.hinge_total_travel": "Полный ход: %s°",
+ "tooltip.aeronautics_utility_objects.brass_hydraulic_hinge_head_hint": "Латунный гидравлический шарнир с настраиваемыми угловыми ограничениями.",
+ "tooltip.aeronautics_utility_objects.brass_hydraulic_hinge_head_range": "Нажмите ПКМ, чтобы задать минимальный и максимальный угол поворота.",
+ "tooltip.aeronautics_utility_objects.gui.giant_hydraulic_flow.1": "Ограничивает объём масла, проходящего через распределительный клапан, и напрямую ограничивает скорость цилиндра.",
+ "tooltip.aeronautics_utility_objects.gui.giant_hydraulic_flow.2": "При 40 л/мин сохраняется номинальная скорость; меньший расход замедляет запуск, реверс и ход.",
+ "tooltip.aeronautics_utility_objects.gui.giant_hydraulic_pressure.1": "Ограничивает максимальное давление подачи и усилие цилиндра.",
+ "tooltip.aeronautics_utility_objects.gui.giant_hydraulic_pressure.2": "Чрезмерная нагрузка естественным образом замедляет или останавливает цилиндр."
+}

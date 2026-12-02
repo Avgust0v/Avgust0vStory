@@ -133,6 +133,7 @@
 					xp: 50
 				}
 				{
+					count: 3
 					id: "207FA63B14DCB412"
 					item: {
 						count: 1
@@ -203,6 +204,7 @@
 					xp: 50
 				}
 				{
+					count: 3
 					id: "67BB63E41E3D247B"
 					item: {
 						count: 1
@@ -254,6 +256,7 @@
 					xp: 50
 				}
 				{
+					count: 3
 					id: "71620990754272AC"
 					item: {
 						count: 1
@@ -314,6 +317,7 @@
 					xp: 50
 				}
 				{
+					count: 3
 					id: "0C5DDE6D3EF0609F"
 					item: {
 						count: 1
@@ -365,6 +369,7 @@
 					xp: 50
 				}
 				{
+					count: 3
 					id: "5CEECA089BDBAAF8"
 					item: {
 						count: 1
@@ -416,6 +421,7 @@
 					xp: 50
 				}
 				{
+					count: 3
 					id: "7F5784FA1645F59D"
 					item: {
 						count: 1
@@ -476,7 +482,7 @@
 					xp: 100
 				}
 				{
-					count: 2
+					count: 6
 					id: "26F66E72D9F941A9"
 					item: {
 						count: 1
@@ -537,7 +543,7 @@
 					xp: 100
 				}
 				{
-					count: 2
+					count: 6
 					id: "280A2383A0A65A1F"
 					item: {
 						count: 1
@@ -598,7 +604,7 @@
 					xp: 100
 				}
 				{
-					count: 2
+					count: 6
 					id: "29AECBFF90ADC3B3"
 					item: {
 						count: 1
@@ -659,7 +665,7 @@
 					xp: 100
 				}
 				{
-					count: 2
+					count: 6
 					id: "686B69F656B4C084"
 					item: {
 						count: 1
@@ -720,7 +726,7 @@
 					xp: 100
 				}
 				{
-					count: 2
+					count: 6
 					id: "15B05D712198F071"
 					item: {
 						count: 1
@@ -781,7 +787,7 @@
 					xp: 100
 				}
 				{
-					count: 2
+					count: 6
 					id: "12FD8EB343522795"
 					item: {
 						count: 1
@@ -842,7 +848,7 @@
 					xp: 200
 				}
 				{
-					count: 4
+					count: 12
 					id: "42DA567B96886D77"
 					item: {
 						count: 1
@@ -903,7 +909,7 @@
 					xp: 200
 				}
 				{
-					count: 4
+					count: 12
 					id: "64EDD799CB4CF502"
 					item: {
 						count: 1
@@ -964,7 +970,7 @@
 					xp: 200
 				}
 				{
-					count: 4
+					count: 12
 					id: "4F061AC307F1AC64"
 					item: {
 						count: 1
@@ -1025,7 +1031,7 @@
 					xp: 200
 				}
 				{
-					count: 4
+					count: 12
 					id: "45E1D5CD38B59F2D"
 					item: {
 						count: 1
@@ -1086,7 +1092,7 @@
 					xp: 200
 				}
 				{
-					count: 4
+					count: 12
 					id: "3789DD7354F4AE61"
 					item: {
 						count: 1
@@ -1147,7 +1153,7 @@
 					xp: 200
 				}
 				{
-					count: 4
+					count: 12
 					id: "5E1A9CE89D7C895C"
 					item: {
 						count: 1
@@ -1208,6 +1214,7 @@
 					xp: 400
 				}
 				{
+					count: 3
 					id: "3B773957E44B92BC"
 					item: {
 						count: 1
@@ -1268,6 +1275,7 @@
 					xp: 400
 				}
 				{
+					count: 3
 					id: "78D4F59CF4FFD2CE"
 					item: {
 						count: 1
@@ -1319,6 +1327,7 @@
 					xp: 400
 				}
 				{
+					count: 3
 					id: "46438D35E6EC5187"
 					item: {
 						count: 1
@@ -1379,6 +1388,7 @@
 					xp: 400
 				}
 				{
+					count: 3
 					id: "158C42F0C0876BDC"
 					item: {
 						count: 1
@@ -1439,6 +1449,7 @@
 					xp: 400
 				}
 				{
+					count: 3
 					id: "6895F9D880813CEB"
 					item: {
 						count: 1

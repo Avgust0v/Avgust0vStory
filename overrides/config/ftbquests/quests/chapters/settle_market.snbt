@@ -75,7 +75,7 @@
 				}
 			]
 			x: 0.0d
-			y: -3.5d
+			y: -5.25d
 		}
 		{
 			can_repeat: true
@@ -107,7 +107,7 @@
 				}
 			]
 			x: 1.5d
-			y: -3.25d
+			y: -5.0d
 		}
 		{
 			can_repeat: true
@@ -139,7 +139,7 @@
 				}
 			]
 			x: 2.75d
-			y: -2.5d
+			y: -4.5d
 		}
 		{
 			can_repeat: true
@@ -170,8 +170,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: -1.0d
+			x: 4.0d
+			y: -3.5d
 		}
 		{
 			can_repeat: true
@@ -201,8 +201,8 @@
 					type: "item"
 				}
 			]
-			x: 3.5d
-			y: 0.25d
+			x: 4.75d
+			y: -2.25d
 		}
 		{
 			can_repeat: true
@@ -233,8 +233,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.75d
+			x: 5.25d
+			y: -0.75d
 		}
 		{
 			can_repeat: true
@@ -265,8 +265,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 3.0d
+			x: 5.25d
+			y: 0.75d
 		}
 		{
 			can_repeat: true
@@ -297,7 +297,251 @@
 					type: "item"
 				}
 			]
-			x: 0.75d
+			x: 4.75d
+			y: 2.25d
+		}
+		{
+			can_repeat: true
+			dependencies: ["169ACB71D2B05BC1"]
+			icon: {
+				id: "waystones:warp_scroll"
+			}
+			id: "1FD0F5EB02DB1221"
+			rewards: [
+				{
+					count: 2
+					id: "57887138F97137EF"
+					item: {
+						count: 1
+						id: "waystones:warp_scroll"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "4E3D58ECEFB9200A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["169ACB71D2B05BC1"]
+			icon: {
+				id: "minecraft:blaze_rod"
+			}
+			id: "52C7EC24FD6D705B"
+			rewards: [
+				{
+					count: 8
+					id: "65DB46C9136B4CCB"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "0458F8307DA958DB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 2.75d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["169ACB71D2B05BC1"]
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "579B2A9A778E3A89"
+			rewards: [
+				{
+					count: 8
+					id: "6C90C2B001119631"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "6BDAE7646225C4FC"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["169ACB71D2B05BC1"]
+			icon: {
+				id: "minecraft:slime_ball"
+			}
+			id: "0E8E5554BB9CDBEE"
+			rewards: [
+				{
+					count: 16
+					id: "259128C2E01B68BB"
+					item: {
+						count: 1
+						id: "minecraft:slime_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					id: "75F7D793EE862610"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 5.25d
+		}
+		{
+			can_repeat: true
+			dependencies: ["169ACB71D2B05BC1"]
+			icon: {
+				id: "exposure:color_film"
+			}
+			id: "441BC84085DF87C7"
+			rewards: [
+				{
+					count: 2
+					id: "144C8635B0FBA578"
+					item: {
+						count: 1
+						id: "exposure:color_film"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 2L
+					id: "7944ED112C571176"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["169ACB71D2B05BC1"]
+			icon: {
+				id: "minecraft:wayfinder_armor_trim_smithing_template"
+			}
+			id: "4FD6CC8FE2D47798"
+			rewards: [
+				{
+					id: "32F18C0B3B99B68A"
+					item: {
+						count: 1
+						id: "minecraft:wayfinder_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					id: "5270AD899EEA222D"
+					item: {
+						count: 1
+						id: "minecraft:shaper_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+				{
+					id: "75A2F970F9182B3F"
+					item: {
+						count: 1
+						id: "minecraft:raiser_armor_trim_smithing_template"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "0848878BC2BC4D3D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: -2.75d
+			y: 4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["169ACB71D2B05BC1"]
+			icon: {
+				id: "minecraft:music_disc_pigstep"
+			}
+			id: "4E1DB2D72C90862F"
+			rewards: [
+				{
+					id: "5A3953A40A7AEA79"
+					item: {
+						count: 1
+						id: "minecraft:music_disc_pigstep"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 3L
+					id: "5C38824DD80B0CB4"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			x: -4.0d
 			y: 3.5d
 		}
 		{
@@ -328,8 +572,8 @@
 					type: "item"
 				}
 			]
-			x: -0.75d
-			y: 3.5d
+			x: -4.75d
+			y: 2.25d
 		}
 		{
 			can_repeat: true
@@ -360,8 +604,8 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 3.0d
+			x: -5.25d
+			y: 0.75d
 		}
 		{
 			can_repeat: true
@@ -399,8 +643,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 1.75d
+			x: -5.25d
+			y: -0.75d
 		}
 		{
 			can_repeat: true
@@ -431,8 +675,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: 0.25d
+			x: -4.75d
+			y: -2.25d
 		}
 		{
 			can_repeat: true
@@ -463,8 +707,8 @@
 					type: "item"
 				}
 			]
-			x: -3.5d
-			y: -1.0d
+			x: -4.0d
+			y: -3.5d
 		}
 		{
 			can_repeat: true
@@ -496,7 +740,7 @@
 				}
 			]
 			x: -2.75d
-			y: -2.5d
+			y: -4.5d
 		}
 		{
 			can_repeat: true
@@ -528,7 +772,7 @@
 				}
 			]
 			x: -1.5d
-			y: -3.25d
+			y: -5.0d
 		}
 	]
 	tags: ["grp_settle"]

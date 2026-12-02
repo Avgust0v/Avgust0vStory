@@ -1,7 +1,7 @@
 // AvgustovStory 1.1: hall of fame scoreboards (IMPROVEMENT_PLAN E), shown on Create display boards via
 // Display Link -> source "Scoreboard". Filled by the pack's own systems:
 //   av_dishes  - different dishes tasted (avgustov_kitchen_hearts.js)
-//   av_hearts  - current hearts: 8 at start, up to 20 (avgustov_kitchen_hearts.js)
+//   av_hearts  - current hearts: 8 at start, up to 30 (avgustov_kitchen_hearts.js)
 //   av_bosses  - structure guardians defeated nearby (avgustov_boss_intros.js)
 //   av_hours   - hours played (from the vanilla play_time stat, updated every minute)
 //   av_deaths  - deaths

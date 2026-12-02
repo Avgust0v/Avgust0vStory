@@ -12,5 +12,6 @@
  "createpropulsion.advanced_tilt_adapter.tooltip.shared": "Обе стороны используют один предел угла.",
  "createpropulsion.advanced_tilt_adapter.tooltip.independent": "У каждой стороны свой предел угла.",
  "block.createpropulsion.platinum_fluid_vessel": "Платиновый жидкостный резервуар",
- "createpropulsion.platinum_fluid_vessel.tooltip.summary": "Хранит жидкости как медный жидкостный резервуар, но с удвоенной вместимостью на блок."
+ "createpropulsion.platinum_fluid_vessel.tooltip.summary": "Хранит жидкости как медный жидкостный резервуар, но с удвоенной вместимостью на блок.",
+ "block.createpropulsion.stirling_engine": "Двигатель Стирлинга"
 }

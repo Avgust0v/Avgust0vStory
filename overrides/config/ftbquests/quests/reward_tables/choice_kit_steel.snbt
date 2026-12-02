@@ -12,19 +12,19 @@
 			}
 		}
 		{
-			count: 8
+			count: 16
 			id: "6EE17A0F035986AD"
 			item: {
 				count: 1
-				id: "tfmg:heavy_plate"
+				id: "tfmg:lead_ingot"
 			}
 		}
 		{
-			count: 4
+			count: 16
 			id: "5BC812EDD6DFDFBC"
 			item: {
 				count: 1
-				id: "tfmg:steel_mechanism"
+				id: "tfmg:nickel_ingot"
 			}
 		}
 		{

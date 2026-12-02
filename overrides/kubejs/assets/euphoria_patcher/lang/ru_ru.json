@@ -1,0 +1,6 @@
+{
+ "euphoria_patcher.shader_error.copy": "Копировать данные",
+ "euphoria_patcher.shader_error.failed": "Не удалось скомпилировать шейдерпак! Сообщите об ошибке разработчику шейдеров. %s",
+ "euphoria_patcher.shader_error.report": "Сообщите разработчику шейдеров здесь: %s",
+ "euphoria_patcher.shader_error.report.link": "Сообщить в Discord"
+}

@@ -3,8 +3,8 @@
 //
 // Gourmet points (user, 20.11.2026): every new dish (food restoring 4+ hunger points) gives points by complexity:
 // 1 simple (furnace, campfire, 1-2 ingredients), 2 prepared (cutting board, 3-4 ingredients), 3 fine (cooking pot,
-// Create machines, kegs, winery, feasts). Hearts: start 8, +1 at each of AV_KD_MILESTONES (10 ... 360 points), max 20.
-// A Crystal Heart (Legendary Survival Overhaul item; 9 fragments) gives +1 heart on right click.
+// Create machines, kegs, winery, feasts). Hearts: start 8, +1 at each of AV_KD_MILESTONES (10 ... 360 points), up to 20;
+// a Crystal Heart (Legendary Survival Overhaul item; 9 fragments) gives +1 heart on right click. Max 30 in all (1.3.2, user: «порог с 20 поднять до 30»; was 20).
 // A death takes 1 heart, never below 8; the heart comes back for as many points of different dishes (known ones count)
 // as the last stage took, or with a Crystal Heart.
 // Model: hearts = 8 + stages + delta, stages = max(stages by points, m_floor). m_floor keeps the hearts earned under
@@ -20,7 +20,7 @@
 // State: server persistent data by player UUID, av_kitchen/<uuid> = tasted dishes, av_hearts/<uuid> = the rest.
 const AV_KITCHEN_OLD_MILESTONES = [5, 10, 20, 30, 45, 60, 80, 100, 125, 150, 180, 210];
 const AV_KITCHEN_MIN_NUTRITION = 4;
-const AV_HEARTS_START = 8, AV_HEARTS_MAX = 20;
+const AV_HEARTS_START = 8, AV_HEARTS_MAX = 30;
 const AV_DIET_LEN = 10, AV_BORED = 8, AV_FEAST_RANGE = 16;
 const AV_GROUPS = [
   { bit: 1, name: 'мясо, рыба, яйца' }, { bit: 2, name: 'овощи и фрукты' }, { bit: 4, name: 'хлеб и злаки' },

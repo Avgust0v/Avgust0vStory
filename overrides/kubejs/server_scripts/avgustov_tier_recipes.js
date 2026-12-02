@@ -24,7 +24,9 @@ ServerEvents.recipes(event => {
   // 1. netherite after steel
   event.remove({ id: 'minecraft:netherite_ingot' })
   event.remove({ id: /^createmetalwork:mixing\/alloying\/molten_netherite/ })
-  C.mixing('minecraft:netherite_ingot', ['4x minecraft:netherite_scrap', '2x minecraft:gold_ingot', '2x #c:ingots/steel']).superheated().id(id('netherite_ingot'))
+  // 1.3.2 (30.11.2026): '2x #c:ingots/steel' was read as a FLUID tag by KubeJS Create (live recipe: 6 items + 1 fluid),
+  // so the basin waited for a fluid that does not exist. Item tags go in as Ingredient.of, one entry per item.
+  C.mixing('minecraft:netherite_ingot', ['4x minecraft:netherite_scrap', '2x minecraft:gold_ingot', Ingredient.of('#c:ingots/steel'), Ingredient.of('#c:ingots/steel')]).superheated().id(id('netherite_ingot'))
 
   // 2. diamond armour + precision mechanism
   const D = 'minecraft:diamond', P = 'create:precision_mechanism'
@@ -71,4 +73,11 @@ ServerEvents.recipes(event => {
     leggings: ['gothic_leggings', 'kastenbrust_leggings'], boots: ['gothic_boots', 'kastenbrust_boots'] }
   for (const [piece, bases] of Object.entries(plate)) for (const b of bases)
     event.smithing('minecraft:netherite_' + piece, 'minecraft:netherite_upgrade_smithing_template', 'magistuarmory:' + b, 'minecraft:netherite_ingot').id(id('plate_to_netherite_' + b))
+
+  // 8. 1.3.2 (02.12.2026 audit): Create MF's refined radiance tool assembly (brass era, normal heat) rolled a NETHERITE
+  // sword / pickaxe / axe / shovel about 1 time in 11 (results 100 radiance tool : 10 netherite : 1 iron), and the
+  // netherite sword opens 76 Fantasy Weapons (T5) — far before steel. The netherite roll now gives the iron tool.
+  for (const [t, rid] of [['sword', 'refined_radiance_sword_recipe'], ['axe', 'refined_radiance_axe_recipe'],
+      ['shovel', 'refined_radiance_shovel_recipe'], ['pickaxe', 'refinedradiancepickaxerecipe']])
+    event.replaceOutput({ id: 'create_mf:' + rid }, 'minecraft:netherite_' + t, 'minecraft:iron_' + t)
 })

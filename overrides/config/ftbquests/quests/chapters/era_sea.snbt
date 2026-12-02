@@ -578,6 +578,7 @@
 			}
 			id: "256ACAE55CD48615"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "67B41FA35421DFC1"

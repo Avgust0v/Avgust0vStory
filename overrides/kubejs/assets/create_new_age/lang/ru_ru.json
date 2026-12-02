@@ -4,5 +4,6 @@
  "create.create_new_age.street_light.light_level": "Уровень освещения",
  "create.tooltip.create_new_age.per_light_level": "за уровень освещения",
  "create_new_age.subtitle.geiger_counter": "Щелчки счётчика Гейгера",
- "effect.create_new_age.radiation_poisoning": "Лучевая болезнь"
+ "effect.create_new_age.radiation_poisoning": "Лучевая болезнь",
+ "block.create_new_age.stirling_engine": "Двигатель Стирлинга"
 }

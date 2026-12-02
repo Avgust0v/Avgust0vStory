@@ -93,7 +93,7 @@
 				}
 			]
 			x: 4.0d
-			y: 1.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["47001A59A0B89240"]
@@ -121,8 +121,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 3.75d
+			x: 6.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["7D00AA26CB9675C7"]
@@ -136,7 +136,6 @@
 			]
 			tasks: [
 				{
-					count: 4L
 					id: "4116A43D0153EF52"
 					item: {
 						count: 1
@@ -145,8 +144,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 5.0d
+			x: 8.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["47001A59A0B89240"]
@@ -183,7 +182,7 @@
 				}
 			]
 			x: 6.0d
-			y: 0.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["4A376E246EDCEF5F"]
@@ -213,7 +212,7 @@
 				}
 			]
 			x: 8.0d
-			y: 0.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["47001A59A0B89240"]
@@ -238,7 +237,7 @@
 				}
 			]
 			x: 6.0d
-			y: 2.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["2A794F41BE8008BD"]
@@ -291,7 +290,7 @@
 				}
 			]
 			x: 10.0d
-			y: 0.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["5EB3BA9F3F56F287"]
@@ -314,7 +313,7 @@
 				}
 			]
 			x: 4.0d
-			y: -3.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["04395D536ED14639"]
@@ -347,7 +346,7 @@
 				}
 			]
 			x: 6.0d
-			y: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4C51493BC599030A"]
@@ -357,6 +356,16 @@
 					id: "7270FEFD80DBC68E"
 					type: "xp"
 					xp: 30
+				}
+				{
+					count: 2
+					id: "7542524CA27B7A78"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [
@@ -371,7 +380,7 @@
 				}
 			]
 			x: 8.0d
-			y: -5.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3E53F78D09A3DDFA"]
@@ -401,7 +410,7 @@
 				}
 			]
 			x: 10.0d
-			y: -3.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["633ACAF83A600B2C"]
@@ -424,7 +433,7 @@
 				}
 			]
 			x: 12.0d
-			y: -3.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["633ACAF83A600B2C"]
@@ -448,7 +457,7 @@
 				}
 			]
 			x: 12.0d
-			y: -2.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["2D4BC9494DB51701"]
@@ -474,7 +483,7 @@
 				}
 			]
 			x: 14.0d
-			y: -2.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["2D4BC9494DB51701"]
@@ -499,7 +508,7 @@
 				}
 			]
 			x: 14.0d
-			y: -1.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3E53F78D09A3DDFA"]
@@ -522,7 +531,7 @@
 				}
 			]
 			x: 10.0d
-			y: -7.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["0E5275852E2AAD12"]
@@ -546,7 +555,7 @@
 				}
 			]
 			x: 12.0d
-			y: -7.5d
+			y: -1.25d
 		}
 		{
 			dependencies: ["6354043329D0CFB6"]
@@ -556,6 +565,16 @@
 					id: "42D5804B851F5B1A"
 					type: "xp"
 					xp: 50
+				}
+				{
+					count: 4
+					id: "06D7816B6350DD31"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [
@@ -570,7 +589,7 @@
 				}
 			]
 			x: 14.0d
-			y: -7.5d
+			y: -1.25d
 		}
 		{
 			dependencies: ["2DACD5528C14659D"]
@@ -595,7 +614,7 @@
 				}
 			]
 			x: 14.0d
-			y: -8.75d
+			y: -2.5d
 		}
 		{
 			dependencies: ["5EB3BA9F3F56F287"]
@@ -685,7 +704,7 @@
 				}
 			]
 			x: 2.0d
-			y: 1.25d
+			y: -1.25d
 		}
 		{
 			dependencies: ["4A376E246EDCEF5F"]
@@ -718,7 +737,7 @@
 				}
 			]
 			x: 8.0d
-			y: 1.25d
+			y: 7.5d
 		}
 		{
 			dependencies: ["47001A59A0B89240"]
@@ -743,7 +762,7 @@
 				}
 			]
 			x: 6.0d
-			y: 1.25d
+			y: 5.0d
 		}
 		{
 			dependencies: ["3F3291A1E5618CAF"]
@@ -776,8 +795,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 5.0d
+			x: 10.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["129EDEAB9BEC1992"]
@@ -801,8 +820,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 5.0d
+			x: 12.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0E5275852E2AAD12"]
@@ -835,7 +854,7 @@
 				}
 			]
 			x: 12.0d
-			y: -10.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["6C7148B5AEC81857"]
@@ -860,7 +879,7 @@
 				}
 			]
 			x: 14.0d
-			y: -11.25d
+			y: -5.0d
 		}
 		{
 			dependencies: ["6C7148B5AEC81857", "5A9546D215D8FE04"]
@@ -894,7 +913,7 @@
 				}
 			]
 			x: 14.0d
-			y: -10.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["2DACD5528C14659D"]
@@ -929,7 +948,7 @@
 				}
 			]
 			x: 16.0d
-			y: -7.5d
+			y: -1.25d
 		}
 		{
 			dependencies: ["0E5275852E2AAD12"]
@@ -964,7 +983,7 @@
 				}
 			]
 			x: 12.0d
-			y: -6.25d
+			y: -2.5d
 		}
 		{
 			dependencies: ["633ACAF83A600B2C"]
@@ -990,7 +1009,112 @@
 				}
 			]
 			x: 12.0d
-			y: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4A376E246EDCEF5F"]
+			icon: {
+				id: "extra_gauges:logic_gauge"
+			}
+			id: "63F6ED4251729B4C"
+			optional: true
+			rewards: [
+				{
+					id: "28E6F31718CE004F"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2A8EB729D85D0C80"
+					item: {
+						count: 1
+						id: "extra_gauges:logic_gauge"
+					}
+					type: "item"
+				}
+				{
+					id: "0C229F95504869CF"
+					item: {
+						count: 1
+						id: "extra_gauges:counter_gauge"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["4A376E246EDCEF5F"]
+			icon: {
+				id: "create:portable_storage_interface"
+			}
+			id: "260BE6FE99990291"
+			optional: true
+			rewards: [
+				{
+					id: "506D8A86EA0DE41B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 2L
+					id: "204694BBC0AD017F"
+					item: {
+						count: 1
+						id: "create:portable_storage_interface"
+					}
+					type: "item"
+				}
+				{
+					id: "6324B794E3ED756D"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 6.25d
+		}
+		{
+			dependencies: ["4A376E246EDCEF5F"]
+			icon: {
+				id: "cmpackagecouriers:cardboard_plane"
+			}
+			id: "22AA07129E9399F4"
+			optional: true
+			rewards: [
+				{
+					id: "59BD34D46C476757"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "46B8B2403516BFA3"
+					item: {
+						count: 1
+						id: "cmpackagecouriers:location_transmitter"
+					}
+					type: "item"
+				}
+				{
+					id: "11D248426D5F5110"
+					item: {
+						count: 1
+						id: "cmpackagecouriers:cardboard_plane"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["5EB3BA9F3F56F287"]
@@ -1015,7 +1139,7 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["4A376E246EDCEF5F"]
@@ -1039,8 +1163,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -1.25d
+			x: 6.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["7D00AA26CB9675C7"]
@@ -1064,8 +1188,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 3.75d
+			x: 8.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["4559634BDE43CF11", "633ACAF83A600B2C", "2DACD5528C14659D"]
@@ -1079,6 +1203,14 @@
 					id: "1CFBD63FFC9C9C3E"
 					type: "xp"
 					xp: 200
+				}
+				{
+					id: "360777B0189EEDE0"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
 				}
 				{
 					count: 8

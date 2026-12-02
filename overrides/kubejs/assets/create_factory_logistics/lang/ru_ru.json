@@ -8,5 +8,7 @@
  "create_factory_logistics.ponder.ae_interface.text_6": "Доставленные сюда коробки распаковываются в ME-сеть",
  "item.create_factory_logistics.composite_package": "Составная коробка",
  "entity.create_factory_logistics.composite_package": "Составная коробка",
- "create.item_attributes.is_fluid_no_nbt.inverted": "не %1$s (без NBT)"
+ "create.item_attributes.is_fluid_no_nbt.inverted": "не %1$s (без NBT)",
+ "create.item_attributes.is_fluid_no_nbt": "это %1$s (без NBT)",
+ "create.item_attributes.is_fluid.inverted": "это не %1$s"
 }

@@ -1,0 +1,7 @@
+{
+ "death.attack.additional": "%1$s был убит",
+ "death.attack.additional.item": "%1$s был убит с помощью %2$s",
+ "item.magistuarmory.bronze_ingot": "Бронзовый слиток",
+ "item.magistuarmory.silver_ingot": "Серебряный слиток",
+ "item.magistuarmory.tin_ingot": "Оловянный слиток"
+}

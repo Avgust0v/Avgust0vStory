@@ -1,0 +1,12 @@
+{
+ "item.create_mf.refined_radiance_axe": "Топор из изящного сияния",
+ "item.create_mf.refined_radiance_pickaxe": "Кирка из изящного сияния",
+ "item.create_mf.refined_radiance_sword": "Меч из изящного сияния",
+ "item.create_mf.refined_radiance_shovel": "Лопата из изящного сияния",
+ "item.create_mf.incomplete_refined_radiance_axe": "Незавершённый топор из изящного сияния",
+ "item.create_mf.incomplete_refined_radiance_pickaxe": "Незавершённая кирка из изящного сияния",
+ "item.create_mf.incomplete_refined_radiance_sword": "Незавершённый меч из изящного сияния",
+ "item.create_mf.incomplete_refined_radiance_shovel": "Незавершённая лопата из изящного сияния",
+ "item.create_mf.refined_radiance_storage": "Хранилище изящного сияния",
+ "item.create_mf.gravitron": "Гравитрон"
+}

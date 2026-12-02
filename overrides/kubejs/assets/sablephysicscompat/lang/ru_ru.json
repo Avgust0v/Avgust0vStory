@@ -1,0 +1,5 @@
+{
+ "block.sablephysicscompat.example_block": "Пример блока",
+ "item.sablephysicscompat.example_item": "Пример предмета",
+ "itemGroup.sablephysicscompat": "Вкладка примера мода"
+}

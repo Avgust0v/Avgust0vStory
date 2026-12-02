@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "AvgustovStory",
-  "version": "1.3.1",
+  "version": "1.4.0",
   "author": "Avgustov",
   "overrides": "overrides",
   "files": [
@@ -2380,7 +2380,7 @@
     },
     {
       "projectID": 819030,
-      "fileID": 8888016,
+      "fileID": 8259877,
       "required": true,
       "isLocked": false
     },
@@ -2549,6 +2549,66 @@
     {
       "projectID": 1543480,
       "fileID": 8365098,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1263228,
+      "fileID": 9859888,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1516421,
+      "fileID": 9932508,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1541699,
+      "fileID": 8221986,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1526820,
+      "fileID": 8772300,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1007872,
+      "fileID": 9528944,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1259651,
+      "fileID": 9924661,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1319223,
+      "fileID": 9358758,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1339392,
+      "fileID": 8757462,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 871755,
+      "fileID": 9529806,
+      "required": true,
+      "isLocked": false
+    },
+    {
+      "projectID": 1300292,
+      "fileID": 9928627,
       "required": true,
       "isLocked": false
     }

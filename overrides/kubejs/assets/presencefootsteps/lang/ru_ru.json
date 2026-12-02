@@ -1,0 +1,20 @@
+{
+ "menu.pf.disable_mod": "Отключить все звуки",
+ "menu.pf.exclusive_mode.off": "Эксклюзивный режим: Выкл",
+ "menu.pf.exclusive_mode.on": "Эксклюзивный режим: Вкл",
+ "menu.pf.footwear.off": "Обувь: Выкл",
+ "menu.pf.footwear.on": "Обувь: Вкл",
+ "menu.pf.group.debugging": "Отладка",
+ "menu.pf.group.footsteps": "Шаги",
+ "menu.pf.group.sound_packs": "Наборы звуков",
+ "menu.pf.group.volume": "Громкость",
+ "menu.pf.report.acoustics": "Выгрузить акустику",
+ "menu.pf.volume.foliage": "Растительность: %s%%",
+ "menu.pf.volume.foliage.tooltip": "Меняет громкость звуков при ходьбе по растениям и высокой траве.",
+ "menu.pf.volume.hostile_entities": "Враждебные существа: %d%%",
+ "menu.pf.volume.hostile_entities.tooltip": "Меняет громкость шагов врагов.",
+ "menu.pf.volume.passive_entities": "Мирные существа: %d%%",
+ "menu.pf.volume.passive_entities.tooltip": "Меняет громкость шагов животных.",
+ "pf.default_sounds.missing": "Наборы звуков не найдены. Откройте ресурспаки и включите %s, чтобы начать.",
+ "subtitles.pf.fire_flames": "Огонь шипит"
+}

@@ -12,5 +12,7 @@
  "enchantment.dungeons_arise.lolths_curse": "Проклятие Ллос",
  "enchantment.dungeons_arise.lolths_curse.desc": "Даёт шанс восстановить здоровье при атаке врагов, но из их тел могут вылезти пауки. Урон членистоногим отражается на владельца.",
  "enchantment.dungeons_arise.ensnaring": "Опутывание",
- "enchantment.dungeons_arise.ensnaring.desc": "Даёт шанс наложить сильное замедление при ударе по врагу и призывает клыки, атакующие всех монстров вокруг него."
+ "enchantment.dungeons_arise.ensnaring.desc": "Даёт шанс наложить сильное замедление при ударе по врагу и призывает клыки, атакующие всех монстров вокруг него.",
+ "advancement.dungeons_arise.find_monastery.desc": "Найди монастырь",
+ "advancement.dungeons_arise.find_monastery.title": "Тихое место"
 }

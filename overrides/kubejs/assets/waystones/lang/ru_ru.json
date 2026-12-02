@@ -95,5 +95,7 @@
  "waystones.configuration.teleports.enableDurability": "Включить прочность",
  "waystones.configuration.teleports.enableDurability.tooltip": "Установите false, чтобы камни перемещения не теряли прочность.",
  "waystones.configuration.compatibility.fixVanillaTeleportBug": "Исправить ванильную ошибку телепортации",
- "waystones.configuration.compatibility.fixVanillaTeleportBug.tooltip": "Установите true, чтобы применять исправление пакета телепортации Waystones ко всем телепортациям существ, включая ванильные и из других модов."
+ "waystones.configuration.compatibility.fixVanillaTeleportBug.tooltip": "Установите true, чтобы применять исправление пакета телепортации Waystones ко всем телепортациям существ, включая ванильные и из других модов.",
+ "container.waystones.waystone_settings": "Изменить %s",
+ "gui.waystones.manage_groups.limit_reached": "Достигнут предел групп"
 }

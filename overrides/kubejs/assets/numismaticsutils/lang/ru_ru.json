@@ -1,0 +1,9 @@
+{
+  "itemGroup.numismaticsutils": "Numismatics Utils",
+  "item.numismaticsutils.bank_meter": "Банковский счётчик",
+  "item.numismaticsutils.portable_bank_terminal": "Карманный банковский терминал",
+  "gui.numismaticsutils.bank_meter": "¤ %s",
+  "info.numismaticsutils.balance": "Баланс: ¤ %s",
+  "curios.identifier.card": "Карта",
+  "curios.identifier.bank_meter": "Банковский счётчик"
+}

@@ -1,0 +1,15 @@
+{
+ "itemGroup.newShieldVariants": "Новые щиты!",
+ "item.new_shield_variants.blaze_shield": "Щит ифрита",
+ "item.new_shield_variants.diamond_shield": "Алмазный щит",
+ "item.new_shield_variants.dragon_head_shield": "Щит с головой дракона",
+ "item.new_shield_variants.ender_shield": "Щит Края",
+ "item.new_shield_variants.fire_charge_shield": "Щит с огненным шаром",
+ "item.new_shield_variants.gold_shield": "Золотой щит",
+ "item.new_shield_variants.iron_shield": "Железный щит",
+ "item.new_shield_variants.netherite_shield": "Незеритовый щит",
+ "item.new_shield_variants.redstone_shield": "Редстоуновый щит",
+ "item.new_shield_variants.shulker_shield": "Шалкеровый щит",
+ "item.new_shield_variants.stone_shield": "Каменный щит",
+ "item.new_shield_variants.tnt_shield": "Динамитный щит"
+}

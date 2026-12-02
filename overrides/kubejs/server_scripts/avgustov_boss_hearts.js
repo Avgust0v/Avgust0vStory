@@ -16,6 +16,15 @@ const AV_BH_FRAGMENTS = ['cataclysm:ender_golem', 'minecraft:elder_guardian',
 const AV_BH_EntityType = Java.loadClass('net.minecraft.world.entity.EntityType');
 const AV_BH_CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag');
 
+// 1.4.0 (02.12.2026 audit E7): the name went out as getString() on the server — always English ("Первая победа над Ferrous
+// Wroughtnaut"). A translatable component lets each client show the name in its own language; a custom name stays as is.
+function avbhName(ent, id) {
+  try {
+    if (ent.hasCustomName()) return { text: String(ent.getCustomName().getString()), color: 'yellow' };
+    return { translate: String(ent.getType().getDescriptionId()), fallback: id, color: 'yellow' };
+  } catch (x) { return { text: id, color: 'yellow' }; }
+}
+
 EntityEvents.death(function (e) {
   var ent = e.entity;
   if (ent.isPlayer() || !e.server) return;
@@ -37,7 +46,7 @@ EntityEvents.death(function (e) {
     done.putBoolean(id, true);
     var n = p.username;
     s.runCommandSilent('give ' + n + (heart ? ' legendarysurvivaloverhaul:heart_container 1' : ' legendarysurvivaloverhaul:heart_fragment 3'));
-    s.runCommandSilent('tellraw ' + n + ' ' + JSON.stringify([{ text: 'Первая победа над ', color: 'light_purple' }, { text: (function () { try { return String(ent.getDisplayName().getString()); } catch (x) { return id; } })(), color: 'yellow' },
+    s.runCommandSilent('tellraw ' + n + ' ' + JSON.stringify([{ text: 'Первая победа над ', color: 'light_purple' }, avbhName(ent, id),
       { text: heart ? ': Кристальное сердце (ПКМ — +1 сердце).' : ': 3 осколка Кристального сердца (9 осколков — сердце).', color: 'light_purple' }]));
   });
 });

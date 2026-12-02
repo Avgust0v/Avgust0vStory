@@ -1,4 +1,9 @@
 {
  "advancements.mutantmonsters.root.description": "Мутировавшие существа и чудовища, с которыми придётся сразиться. Победите вы или погибнете?",
- "advancements.mutantmonsters.root.title": "Mutant Monsters"
+ "advancements.mutantmonsters.root.title": "Mutant Monsters",
+ "entity.mutantmonsters.mutant_creeper": "Мутант-крипер",
+ "entity.mutantmonsters.mutant_enderman": "Мутант-эндермен",
+ "entity.mutantmonsters.mutant_skeleton": "Мутант-скелет",
+ "entity.mutantmonsters.mutant_snow_golem": "Мутант-снежный голем",
+ "entity.mutantmonsters.mutant_zombie": "Мутант-зомби"
 }

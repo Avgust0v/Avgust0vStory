@@ -1,7 +1,7 @@
 {
   "fire": {
     "fire_extinguish": true,
-    "fire_spreading": false,
+    "fire_spreading": true,
     "lava_fire_on_sublevel": false
   },
   "flowingFluid": {

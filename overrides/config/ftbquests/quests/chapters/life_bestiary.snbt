@@ -992,6 +992,7 @@
 			}
 			id: "2A49C2B7547DB685"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "4CB4A0A7AD9B5DE8"
@@ -1017,6 +1018,7 @@
 			}
 			id: "2686668689286D25"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "77077F20DE7A6B24"

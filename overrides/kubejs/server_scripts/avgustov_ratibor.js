@@ -11,24 +11,43 @@ var RTB_DAY = 86400000;
 function rtbWeek() { return Math.floor((Date.now() + 3 * 3600000 - 4 * RTB_DAY) / (7 * RTB_DAY)); }
 function rtbRnd(a, b) { var x = Math.sin(a * 12.9898 + b * 78.233 + 1.618) * 43758.5453; return x - Math.floor(x); }
 // one order per tier; never the same order two weeks running
+// 1.4.0 (02.12.2026 audit A9): the old "not the same as last week" check compared with last week's RAW roll, not with the
+// order last week really got, so an order could still run two or three weeks in a row (ro_belts in weeks 2989-2991, about
+// 12 repeats a year). Now each tier's sequence is walked from a fixed week, every week checked against the previous
+// week's actual order — the same answer whenever it is computed.
+var RTB_EPOCH = 2960;
 function rtbPick(w) {
   var out = [];
   for (var t = 0; t < RATIBOR_TIERS.length; t++) {
     var pool = RATIBOR_ORDERS.filter(function (o) { return o.tier === t; });
     if (!pool.length) continue;
-    var i = Math.floor(rtbRnd(w, t) * pool.length), prev = Math.floor(rtbRnd(w - 1, t) * pool.length);
-    if (pool.length > 1 && i === prev) i = (i + 1) % pool.length;
+    var prev = -1, i = 0;
+    for (var k = Math.min(RTB_EPOCH, w); k <= w; k++) {
+      i = Math.floor(rtbRnd(k, t) * pool.length);
+      if (pool.length > 1 && i === prev) i = (i + 1) % pool.length;
+      prev = i;
+    }
     out.push(pool[i]);
   }
   return out;
 }
+// 1.3.2 (02.12.2026): the team used to come from getOrCreateTeamData(p), which KubeJS cannot call (ambiguous between the
+// Entity and UUID overloads), so it always fell back to the player: in week 2969 each of the four reset the guild's orders
+// at their first login (server log 30.11: 00:00, 15:41, 20:13, 21:33). Now the FTB team id comes from FTB Teams itself.
+var RTB_TEAMS = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI');
 function rtbTeam(p) {
-  try { return String(RTB_SQF.INSTANCE.getOrCreateTeamData(p).getTeamId()); } catch (err) { return 'p_' + String(p.uuid); }
+  try {
+    var team = RTB_TEAMS.api().getManager().getTeamForPlayer(p);
+    if (team.isPresent()) return String(team.get().getId());
+  } catch (err) { console.warn('[ratibor] team of ' + p.username + ': ' + err); }
+  return 'p_' + String(p.uuid);
 }
 // returns true when the player's team got this week's board now
 function rtbApply(p, w) {
-  var s = p.server, pd = s.persistentData, key = 'rtb_' + rtbTeam(p);
+  var s = p.server, pd = s.persistentData, key = 'rtb_' + rtbTeam(p), old = 'rtb_p_' + String(p.uuid);
   if (pd.contains(key) && pd.getInt(key) === w) return false;
+  // the week the old per-player keys already handed out: keep it, do not reset the guild once more
+  if (key !== old && pd.contains(old) && pd.getInt(old) === w) { pd.putInt(key, w); return false; }
   var n = p.username;
   RATIBOR_ORDERS.forEach(function (o) {
     s.runCommandSilent('ftbquests change_progress ' + n + ' reset ' + o.id);
@@ -50,6 +69,8 @@ PlayerEvents.loggedIn(function (e) {
   var p = e.player, s = p.server;
   // after FTB Quests has synced the player's team data
   s.scheduleInTicks(60, function () {
+    // 1.4.0 (audit A10): a player who left within these 3 s would get the week written with no board applied
+    if (p.isRemoved() || s.getPlayerList().getPlayer(p.uuid) == null) return;
     try { var w = rtbWeek(); if (rtbApply(p, w)) rtbTell(s, p.username, w); } catch (err) { console.warn('[ratibor] login: ' + err); }
   });
 });

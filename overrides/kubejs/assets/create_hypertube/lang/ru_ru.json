@@ -7,5 +7,11 @@
  "create_hypertube.ponder.splitter.text_5": "В режиме «Центр» путешественники всегда направляются в переднюю трубу.",
  "create_hypertube.ponder.splitter.text_6": "Навесной детектор редстоуна может переключать оба принудительных режима.",
  "key.hypertube.tube_escape": "Выход из гипертрубы",
- "key.categories.hypertube": "Create: Hypertube"
+ "key.categories.hypertube": "Create: Hypertube",
+ "hypertube.hud.splitter.forced": "Принудительный маршрут",
+ "hypertube.hud.splitter.front": "Прямо",
+ "hypertube.hud.splitter.left": "Налево",
+ "hypertube.hud.splitter.right": "Направо",
+ "item.create_hypertube.hypertube_funnel.tooltip.placement": "Нельзя поставить в мире.",
+ "item.create_hypertube.hypertube_funnel.tooltip.recipe": "Используется только как ингредиент для крафта."
 }

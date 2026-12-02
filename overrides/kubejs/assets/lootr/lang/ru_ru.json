@@ -1,0 +1,14 @@
+{
+ "lootr.commands.summon": "Создан Lootr %s в точке %s по таблице добычи %s.",
+ "lootr.message.invalid_table": "Ошибка в моде [%s], а не в Lootr! Таблица добычи этого контейнера [%s] не существует или не смогла загрузиться. Сообщите об этом автору мода, а не Lootr.",
+ "lootr.message.should_sneak2": "Чтобы всё равно сломать блок, ломайте его, пригнувшись.",
+ "lootr.toast.decay.complete": "Контейнер распался!",
+ "lootr.toast.decay.message": "Осталось секунд: %s.",
+ "lootr.toast.decay.ongoing": "Контейнер распадается!",
+ "lootr.toast.decay.start": "Контейнер распадается!",
+ "lootr.toast.refresh.complete": "Контейнер обновлён!",
+ "lootr.toast.refresh.complete_message": "Доступны новые предметы!",
+ "lootr.toast.refresh.message": "Осталось секунд: %s.",
+ "lootr.toast.refresh.ongoing": "Контейнер обновляется!",
+ "lootr.toast.refresh.start": "Контейнер обновляется!"
+}

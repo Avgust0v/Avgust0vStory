@@ -1,0 +1,10 @@
+{
+ "block.block_factorys_bosses.dragon_skull": "Череп Эшлорда",
+ "entity.block_factorys_bosses.dragon_guard_sword": "Страж Эшлорда",
+ "entity.block_factorys_bosses.kraken": "Кракен, Неракисс",
+ "entity.block_factorys_bosses.rift": "Разлом Хелвара",
+ "entity.block_factorys_bosses.yeti": "Йети, Скор",
+ "item.block_factorys_bosses.ice_gauntlet": "Перчатка Скора",
+ "item.block_factorys_bosses.knight_sword": "Меч Хелвара",
+ "item.block_factorys_bosses.sandworm_gauntlet": "Перчатка Сирока"
+}

@@ -128,5 +128,12 @@
  "ftbquests.event.move_chapter_across": "Переместить %s «%s» -> %s «%s»",
  "ftbquests.event.move_object": "Переместить %s «%s» %s",
  "ftbquests.event.move_movable": "Переместить %s «%s»",
- "ftbquests.event.update_translation": "Обновить перевод %s %s «%s»"
+ "ftbquests.event.update_translation": "Обновить перевод %s %s «%s»",
+ "ftbquests.image.aspect": "Подсказка соотношения сторон",
+ "ftbquests.image.click_action_data.tooltip": "• Открыть URI: ссылка http://, https:// или file:/// • Перейти к квесту: ID квеста — используйте пункт контекстного меню «Копировать ID квеста» • Выполнить команду: команда, которая будет выполнена на сервере • Отправить пользовательское событие: аргумент ID (namespace:path) для слушателей CustomClickEvent • Показать рецепты предмета: ID предмета • Показать страницу документации: <mod>,<book-id>[,<page-id>[,<anchor>]]",
+ "ftbquests.quest_link.hide_dependency_lines": "Скрыть линии зависимостей",
+ "ftbquests.quest_link.hide_dependency_lines.tooltip": "Управляет отображением линий зависимостей, ведущих к этой ссылке. По умолчанию: как у связанного квеста",
+ "ftbquests.task.ftbquests.custom.recipe_focus": "Предмет для показа рецептов",
+ "ftbquests.task.ftbquests.custom.recipe_focus.tooltip": "Если поле не пусто, при нажатии на задание рецепты этого предмета будут показаны в активном моде просмотра рецептов. Может пригодиться, если у этого особого задания есть связанный предмет",
+ "ftbquests.task.ftbquests.item.convert_tag": "Преобразовать в фильтр по тегу «%s»"
 }

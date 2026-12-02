@@ -5,6 +5,68 @@ const AV_SK_KILL_TASKS = {"illagerinvasion:invoker":["3111017D60A2A756","4BE62FF
 const AV_SK_ADV = {"cataclysm:ignis":"cataclysm:kill_ignis","cataclysm:the_harbinger":"cataclysm:kill_harbinger","cataclysm:the_leviathan":"cataclysm:kill_leviathan","cataclysm:netherite_monstrosity":"cataclysm:kill_monstrosity","cataclysm:ender_guardian":"cataclysm:kill_ender_guardian","cataclysm:ancient_remnant":"cataclysm:kill_remnant","cataclysm:maledictus":"cataclysm:kill_maledictus","cataclysm:scylla":"cataclysm:kill_scylla","cataclysm:ender_golem":"cataclysm:kill_ender_golem"};
 const AV_SK_RESUMMON = {"cataclysm:the_harbinger":"у Возродителя боссов на месте его гибели — нужно Око меха","cataclysm:ender_guardian":"у Возродителя боссов на месте его гибели — нужно Око пустоты","cataclysm:scylla":"у Возродителя боссов на месте её гибели — нужно Око шторма","cataclysm:ancient_remnant":"у Возродителя боссов на месте его гибели — нужно Око пустыни","cataclysm:netherite_monstrosity":"у Возродителя боссов на месте его гибели — нужно Око чудовища","cataclysm:ignis":"на Огненном алтаре — нужен Пылающий пепел","cataclysm:the_leviathan":"на Глубинном алтаре — нужно Жертвоприношение бездне","cataclysm:maledictus":"у Проклятого надгробия"};
 const AV_SK_EntityType = Java.loadClass('net.minecraft.world.entity.EntityType');
+const AV_SK_ALL_BOSSES = ['cataclysm:ignis', 'cataclysm:the_leviathan', 'cataclysm:the_harbinger', 'cataclysm:ender_guardian', 'cataclysm:maledictus', 'cataclysm:ancient_remnant', 'cataclysm:netherite_monstrosity', 'cataclysm:scylla'];
+// 1.3.2 (29.11.2026): only quests the guild already has open are credited. Before, a boss killed while its quest was still
+// locked (e.g. the Sculptor before the Umvuthi) got its task forced to full progress, FTB Quests did not complete it because
+// of the lock, and it never looks at a full task again — later kills and the Sculptor's trial changed nothing. Team Opening
+// had 9 boss quests stuck like that (server data 29.11). Such tasks are repaired (reset + complete) at login and after kills.
+const AV_SK_SQF = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile');
+var avskCache = { key: null, tasks: {} };
+// FTB Quests ids are 64-bit and lose their low bits as JS numbers, so tasks are looked up by their hex code string
+function avskTask(hex) {
+  var file = AV_SK_SQF.INSTANCE;
+  if (file == null) return null;
+  var key = String(file.hashCode());
+  if (avskCache.key !== key) {
+    var wanted = {}, found = {};
+    for (var k in AV_SK_KILL_TASKS) AV_SK_KILL_TASKS[k].forEach(function (t) { wanted[t] = true; });
+    file.getAllTasks().forEach(function (t) { var c = String(t.getCodeString()).toUpperCase(); if (wanted[c]) found[c] = t; });
+    avskCache = { key: key, tasks: found };
+  }
+  return avskCache.tasks[hex] || null;
+}
+// 1.3.2 (02.12.2026): getOrCreateTeamData(player) does not work from KubeJS: the call is "ambiguous" between the Entity and
+// the UUID overloads (KubeJS can turn an entity into its UUID), every credit and repair failed with an error since 29.11
+// (server log 01-02.12). The guild's data is looked up by the FTB team id instead (a UUID, one overload).
+const AV_SK_TEAMS = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI');
+function avskTeamData(p) {
+  var team = AV_SK_TEAMS.api().getManager().getTeamForPlayer(p);
+  return team.isPresent() ? AV_SK_SQF.INSTANCE.getOrCreateTeamData(team.get().getId()) : null;
+}
+// Boss quests are "flexible" since 1.3.2 (build.js): a kill before the quest opens is kept as full progress and FTB Quests
+// completes it when the quests before it are done. Full progress + dependencies not done = waiting, not stuck.
+// 'done' | 'locked' (linear quest, not open) | 'waiting' (kept until the quest opens) | 'credited' | 'error'
+function avskCredit(s, p, hex, repairOnly) {
+  try {
+    var task = avskTask(hex), td = avskTeamData(p);
+    if (task == null || td == null) return 'error';
+    if (td.isCompleted(task)) return 'done';
+    var quest = task.getQuest();
+    if (!td.canStartTasks(quest)) return 'locked';
+    var full = td.getProgress(task) >= task.getMaxProgress(), open = td.areDependenciesComplete(quest);
+    if (full && !open) return repairOnly ? 'done' : 'waiting';
+    if (repairOnly && !full) return 'done';
+    // a full task does not react to "complete": take it back to zero first, then complete it
+    if (td.getProgress(task) > 0) s.runCommandSilent('ftbquests change_progress ' + p.username + ' reset ' + hex);
+    s.runCommandSilent('ftbquests change_progress ' + p.username + ' complete ' + hex);
+    if (full) console.info('[shared-kills] repaired stuck task ' + hex + ' for the guild of ' + p.username);
+    return open ? 'credited' : 'waiting';
+  } catch (err) {
+    console.error('[shared-kills] ' + hex + ' for ' + p.username + ': ' + err);
+    return 'error';
+  }
+}
+function avskAllDone(p, tasks) {
+  if (!tasks) return true;
+  try {
+    var td = avskTeamData(p);
+    return td != null && tasks.every(function (hex) { var t = avskTask(hex); return t != null && td.isCompleted(t); });
+  } catch (err) { console.warn('[shared-kills] state of ' + p.username + ': ' + err); return true; }
+}
+function avskRepair(p) {
+  for (var k in AV_SK_KILL_TASKS) AV_SK_KILL_TASKS[k].forEach(function (hex) { avskCredit(p.server, p, hex, true); });
+}
+PlayerEvents.loggedIn(function (e) { avskRepair(e.player); });
 EntityEvents.death(function (e) {
   var ent = e.entity;
   if (ent.isPlayer()) return;
@@ -13,16 +75,39 @@ EntityEvents.death(function (e) {
   if (!tasks && !adv) return;
   var s = e.server;
   var dim = String(ent.level.dimension);
-  var names = [];
+  // 02.12.2026 audit: the chat line said "credited to everyone" on every death of a listed mob, also when nothing was
+  // credited (quest already done, or an error), and each such death repaired all 58 tasks for everyone nearby — chat
+  // spam and needless work for the common mobs of single-kill quests. Now only real changes are told and repaired.
+  var credited = [], locked = [], waiting = [], near = [], ps = [], before = [], changed = [];
   s.players.forEach(function (p) {
     if (String(p.level.dimension) !== dim || p.isSpectator() || p.distanceToSqr(ent) > 64 * 64) return;
-    var n = p.username;
-    names.push(n);
-    (tasks || []).forEach(function (t) { s.runCommandSilent('ftbquests change_progress ' + n + ' complete ' + t); });
-    if (adv) s.runCommandSilent('advancement grant ' + n + ' only ' + adv);
+    ps.push(p); near.push(p.username); before.push(avskAllDone(p, tasks));
   });
-  if (!names.length) return;
-  var msg = [{ text: 'Победа засчитана всем, кто был рядом: ', color: 'green' }, { text: names.join(', '), color: 'yellow' }];
-  if (AV_SK_RESUMMON[id]) msg.push({ text: '. Другая группа сможет призвать этого стража снова ' + AV_SK_RESUMMON[id] + '.', color: 'gray' });
-  names.forEach(function (n) { s.runCommandSilent('tellraw ' + n + ' ' + JSON.stringify(msg)); });
+  if (!ps.length) return;
+  ps.forEach(function (p) {
+    var n = p.username;
+    (tasks || []).forEach(function (t) {
+      var r = avskCredit(s, p, t, false);
+      if (r === 'locked' && locked.indexOf(n) < 0) locked.push(n);
+      if (r === 'waiting' && waiting.indexOf(n) < 0) waiting.push(n);
+      if (r === 'error') console.warn('[shared-kills] ' + id + ': task ' + t + ' not credited to ' + n);
+    });
+    if (adv) s.runCommandSilent('advancement grant ' + n + ' only ' + adv);
+    // 1.4.0 (audit B5): "Стражи свободны" (g_all) waits for cataclysm:kill_all_bosses, whose criteria (one per guardian,
+    // named by its entity id) only count the player who landed the last hit, so a group of four almost never got it
+    if (AV_SK_ALL_BOSSES.indexOf(id) >= 0) s.runCommandSilent('advancement grant ' + n + ' only cataclysm:kill_all_bosses ' + id);
+  });
+  // guild mates share one quest progress: whoever's guild went from "not done" to "done" with this kill was credited
+  ps.forEach(function (p, i) { if (tasks && !before[i] && avskAllDone(p, tasks)) { credited.push(p.username); changed.push(p); } });
+  var told = credited.concat(waiting.filter(function (n) { return credited.indexOf(n) < 0; }));
+  near.forEach(function (n) {
+    var m = [];
+    if (told.length) m.push({ text: 'Победа засчитана в квест: ', color: 'green' }, { text: told.join(', '), color: 'yellow' }, { text: '.', color: 'green' });
+    if (waiting.indexOf(n) >= 0) m.push({ text: ' Квест на этого босса у вашей гильдии ещё закрыт: победа запомнена и засчитается сама, когда будут пройдены предыдущие квесты главы.', color: 'gold' });
+    else if (locked.indexOf(n) >= 0) m.push({ text: ' Квест на этого босса у вашей гильдии ещё закрыт (сначала предыдущие квесты главы), поэтому в квест победа не записана.', color: 'gold' });
+    if (AV_SK_RESUMMON[id]) m.push({ text: (m.length ? ' ' : '') + 'Другая группа сможет призвать этого стража снова ' + AV_SK_RESUMMON[id] + '.', color: 'gray' });
+    if (m.length) s.runCommandSilent('tellraw ' + n + ' ' + JSON.stringify(m));
+  });
+  // a credited kill may have opened another boss quest whose task got stuck earlier; FTB Quests completes this one first
+  if (changed.length) s.scheduleInTicks(40, function () { changed.forEach(function (p) { if (!p.isRemoved()) avskRepair(p); }); });
 });

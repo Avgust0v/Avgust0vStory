@@ -80,6 +80,7 @@
 				id: "cataclysm:the_incinerator"
 			}
 			id: "09B61BBAF2CBA24F"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "29F494DE15099DA6"
@@ -134,6 +135,7 @@
 				id: "cataclysm:witherite_ingot"
 			}
 			id: "1F31CC93666C13D9"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "5FE780EF64C7164C"

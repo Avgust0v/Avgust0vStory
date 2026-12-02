@@ -18,6 +18,7 @@
 var AV_BOIL_MIN = 5;         // LSO degrees of the block under the cauldron
 var AV_BOIL_DRINK = [3, 1];  // hydration and saturation of one sip (LSO water_cauldron gives 3 hydration)
 var AV_BOIL = null;
+var AV_BOIL_ERRS = 0;
 
 function avBoilApi() {
   if (AV_BOIL !== null) return AV_BOIL;
@@ -114,7 +115,8 @@ NativeEvents.onEvent(Java.loadClass('net.neoforged.bus.api.EventPriority').HIGHE
     try {
       avBoilClick(api, e);
     } catch (err) {
-      console.warn('[avgustov] boiling off after an error: ' + err);
-      AV_BOIL = false;
+      // 1.4.0 (audit A4): one failed click no longer switches boiling off for everyone until a restart
+      AV_BOIL_ERRS = (typeof AV_BOIL_ERRS === 'number' ? AV_BOIL_ERRS : 0) + 1;
+      if (AV_BOIL_ERRS === 1 || AV_BOIL_ERRS % 100 === 0) console.warn('[avgustov] boiling: error #' + AV_BOIL_ERRS + ': ' + err);
     }
   });

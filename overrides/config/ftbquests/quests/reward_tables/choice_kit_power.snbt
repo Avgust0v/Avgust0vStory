@@ -4,7 +4,7 @@
 	order_index: 27
 	rewards: [
 		{
-			count: 8
+			count: 24
 			id: "5B2F8B8981159218"
 			item: {
 				count: 1
@@ -25,14 +25,6 @@
 			item: {
 				count: 1
 				id: "createaddition:connector"
-			}
-		}
-		{
-			count: 4
-			id: "43EE662A295C5330"
-			item: {
-				count: 1
-				id: "create_new_age:generator_coil"
 			}
 		}
 	]

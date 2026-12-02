@@ -5,6 +5,8 @@
 // - party scaling: on each hit by a player the boss counts players within 64 blocks (cap 4); if more than before, max
 //   health gets +35% per extra player (modifier avgustov:party_scaling) and the current health keeps its share;
 // - guns (ntgl:* damage, arrows): per-attacker damage-per-second cap; explosions and cannon shells: per-hit cap;
+//   rapid Create Big Cannons fire (machine gun, autocannon, grapeshot, shrapnel, flak): per-hit cap AND a per-second
+//   cap of 2x dps (02.12.2026 audit: before, every bullet under the per-hit cap went through, no matter how many);
 //   Cataclysm bosses keep their own caps (shared by all attackers), so no dps cap and no party scaling for them;
 // - out: multiplier on the damage a boss deals to players, the lever for attacks that ignore ATTACK_DAMAGE.
 // Every hook is wrapped in try/catch: an error inside a NeoForge damage event would be thrown from entity ticking and
@@ -22,74 +24,74 @@ const AVBS_Incoming = Java.loadClass('net.neoforged.neoforge.event.entity.living
 const AVBS_PARTY_ID = AVBS_RL.fromNamespaceAndPath('avgustov', 'party_scaling');
 // entity -> {tier, gear, hp, atk (null = mod's own), armor, dps (0 = none), hit (0 = none), party, out, cfg, clim (hot/cold lair)}
 const AVBS = {
-  "minecraft:elder_guardian":{"tier":"B1","gear":"T0","hp":120,"atk":6,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "minecraft:ravager":{"tier":"B1","gear":"T0","hp":120,"atk":6,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "rottencreatures:dead_beard":{"tier":"B1","gear":"T0","hp":140,"atk":6,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "mutantmonsters:mutant_zombie":{"tier":"B1","gear":"T0","hp":150,"atk":6,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "mutantmonsters:mutant_skeleton":{"tier":"B1","gear":"T0","hp":150,"atk":6,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "mutantmonsters:mutant_creeper":{"tier":"B1","gear":"T0","hp":120,"atk":null,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "friendsandfoes:wildfire":{"tier":"B1","gear":"T0","hp":120,"atk":6,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":"hot"},
-  "legendary_monsters:warped_fungussus":{"tier":"B1","gear":"T0","hp":120,"atk":null,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "upgrade_aquatic:great_thrasher":{"tier":"B1","gear":"T0","hp":120,"atk":6,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":"cold"},
-  "archaion:deepslate_sentinel":{"tier":"B1","gear":"T0","hp":140,"atk":6,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "mowziesmobs:umvuthi":{"tier":"B1","gear":"T0","hp":160,"atk":null,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "mowziesmobs:sculptor":{"tier":"B1","gear":"T0","hp":160,"atk":null,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "mowziesmobs:naga":{"tier":"B1","gear":"T0","hp":120,"atk":null,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "block_factorys_bosses:pirate_captain":{"tier":"B1","gear":"T0","hp":120,"atk":6,"armor":2,"dps":14,"hit":20,"party":true,"out":1,"cfg":false,"clim":""},
-  "block_factorys_bosses:sandworm":{"tier":"B2","gear":"T1","hp":240,"atk":9,"armor":4,"dps":17,"hit":25,"party":true,"out":1,"cfg":true,"clim":"hot"},
-  "block_factorys_bosses:yeti":{"tier":"B2","gear":"T1","hp":240,"atk":9,"armor":4,"dps":17,"hit":25,"party":true,"out":1,"cfg":true,"clim":"cold"},
-  "legendary_monsters:dune_sentinel":{"tier":"B2","gear":"T1","hp":240,"atk":null,"armor":4,"dps":17,"hit":25,"party":true,"out":0.7,"cfg":false,"clim":"hot"},
-  "legendary_monsters:overgrown_colossus":{"tier":"B2","gear":"T1","hp":240,"atk":null,"armor":4,"dps":17,"hit":25,"party":true,"out":0.7,"cfg":false,"clim":""},
-  "legendary_monsters:frostbitten_golem":{"tier":"B2","gear":"T1","hp":240,"atk":null,"armor":4,"dps":17,"hit":25,"party":true,"out":0.7,"cfg":false,"clim":"cold"},
-  "legendary_monsters:skeletosaurus":{"tier":"B2","gear":"T1","hp":240,"atk":null,"armor":4,"dps":17,"hit":25,"party":true,"out":0.75,"cfg":false,"clim":""},
-  "legendary_monsters:beheaded_knight":{"tier":"B2","gear":"T1","hp":200,"atk":null,"armor":4,"dps":17,"hit":25,"party":true,"out":1,"cfg":false,"clim":""},
-  "legendary_monsters:resurrected_knight":{"tier":"B2","gear":"T1","hp":200,"atk":null,"armor":4,"dps":17,"hit":25,"party":true,"out":1,"cfg":false,"clim":""},
-  "mowziesmobs:frostmaw":{"tier":"B2","gear":"T1","hp":240,"atk":null,"armor":4,"dps":17,"hit":25,"party":true,"out":1,"cfg":false,"clim":"cold"},
-  "mowziesmobs:ferrous_wroughtnaut":{"tier":"B2","gear":"T1","hp":240,"atk":null,"armor":4,"dps":17,"hit":25,"party":true,"out":1,"cfg":false,"clim":""},
-  "cataclysm:kobolediator":{"tier":"B2","gear":"T1","hp":200,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":"hot"},
-  "cataclysm:amethyst_crab":{"tier":"B2","gear":"T1","hp":240,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":""},
-  "cataclysm:wadjet":{"tier":"B2","gear":"T1","hp":200,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":"hot"},
-  "cataclysm:coralssus":{"tier":"B2","gear":"T1","hp":200,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":""},
-  "cataclysm:the_prowler":{"tier":"B2","gear":"T1","hp":220,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":""},
-  "cataclysm:aptrgangr":{"tier":"B2","gear":"T1","hp":220,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":"cold"},
-  "cataclysm:clawdian":{"tier":"B2","gear":"T1","hp":240,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":""},
-  "aquamirae:captain_cornelia":{"tier":"B2","gear":"T1","hp":300,"atk":null,"armor":4,"dps":17,"hit":25,"party":true,"out":1,"cfg":false,"clim":"cold"},
-  "illagerinvasion:invoker":{"tier":"B2","gear":"T1","hp":260,"atk":null,"armor":4,"dps":17,"hit":25,"party":true,"out":1,"cfg":false,"clim":""},
-  "block_factorys_bosses:infernal_dragon":{"tier":"B3","gear":"T2","hp":450,"atk":14,"armor":6,"dps":20,"hit":30,"party":true,"out":1,"cfg":true,"clim":""},
-  "block_factorys_bosses:underworld_knight":{"tier":"B3","gear":"T2","hp":450,"atk":14,"armor":6,"dps":20,"hit":30,"party":true,"out":1,"cfg":true,"clim":"hot"},
-  "bosses_of_mass_destruction:lich":{"tier":"B3","gear":"T2","hp":450,"atk":null,"armor":6,"dps":20,"hit":30,"party":true,"out":1,"cfg":false,"clim":"cold"},
-  "bosses_of_mass_destruction:void_blossom":{"tier":"B3","gear":"T2","hp":450,"atk":null,"armor":6,"dps":20,"hit":30,"party":true,"out":1,"cfg":false,"clim":""},
-  "bosses_of_mass_destruction:gauntlet":{"tier":"B3","gear":"T2","hp":450,"atk":null,"armor":6,"dps":20,"hit":30,"party":true,"out":1,"cfg":false,"clim":"hot"},
-  "minecraft:wither":{"tier":"B3","gear":"T2","hp":450,"atk":null,"armor":6,"dps":20,"hit":30,"party":true,"out":1,"cfg":false,"clim":""},
-  "legendary_monsters:withered_abomination":{"tier":"B3","gear":"T2","hp":320,"atk":null,"armor":6,"dps":20,"hit":30,"party":true,"out":1,"cfg":false,"clim":"hot"},
-  "legendary_monsters:lava_eater":{"tier":"B3","gear":"T2","hp":320,"atk":null,"armor":6,"dps":20,"hit":30,"party":true,"out":1.2,"cfg":false,"clim":"hot"},
-  "livingthings:nether_knight":{"tier":"B3","gear":"T2","hp":300,"atk":14,"armor":6,"dps":20,"hit":30,"party":true,"out":1,"cfg":false,"clim":"hot"},
-  "livingthings:ancient_blaze":{"tier":"B3","gear":"T2","hp":450,"atk":null,"armor":6,"dps":20,"hit":30,"party":true,"out":1,"cfg":false,"clim":"hot"},
-  "legendary_monsters:cloud_golem":{"tier":"B3","gear":"T2","hp":450,"atk":null,"armor":6,"dps":20,"hit":30,"party":true,"out":1,"cfg":false,"clim":""},
-  "cataclysm:ancient_remnant":{"tier":"B4","gear":"T3","hp":650,"atk":null,"armor":8,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":"hot"},
-  "cataclysm:the_leviathan":{"tier":"B4","gear":"T3","hp":650,"atk":null,"armor":8,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":""},
-  "cataclysm:scylla":{"tier":"B4","gear":"T3","hp":650,"atk":null,"armor":8,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":""},
-  "block_factorys_bosses:kraken":{"tier":"B4","gear":"T3","hp":650,"atk":20,"armor":8,"dps":25,"hit":35,"party":true,"out":1,"cfg":true,"clim":""},
-  "legendary_monsters:posessed_paladin":{"tier":"B4","gear":"T3","hp":650,"atk":null,"armor":8,"dps":25,"hit":35,"party":true,"out":1.1,"cfg":false,"clim":""},
-  "legendary_monsters:ancient_guardian":{"tier":"B4","gear":"T3","hp":400,"atk":null,"armor":8,"dps":25,"hit":35,"party":true,"out":0.85,"cfg":false,"clim":""},
-  "cataclysm:netherite_monstrosity":{"tier":"B5","gear":"T4","hp":1000,"atk":null,"armor":10,"dps":0,"hit":0,"party":false,"out":1.1,"cfg":false,"clim":"hot"},
-  "archaion:last_of_deepslate":{"tier":"B5","gear":"T4","hp":1000,"atk":null,"armor":10,"dps":30,"hit":40,"party":true,"out":0.6,"cfg":false,"clim":""},
-  "cataclysm:ender_golem":{"tier":"B5","gear":"T4","hp":500,"atk":27,"armor":10,"dps":0,"hit":0,"party":false,"out":1,"cfg":false,"clim":""},
-  "minecraft:ender_dragon":{"tier":"B5","gear":"T4","hp":600,"atk":null,"armor":10,"dps":30,"hit":40,"party":true,"out":1.3,"cfg":false,"clim":""},
-  "bosses_of_mass_destruction:obsidilith":{"tier":"B5","gear":"T4","hp":1000,"atk":null,"armor":10,"dps":30,"hit":40,"party":true,"out":1,"cfg":false,"clim":""},
-  "legendary_monsters:shulker_mimic":{"tier":"B5","gear":"T4","hp":500,"atk":null,"armor":10,"dps":30,"hit":40,"party":true,"out":1.4,"cfg":false,"clim":""},
-  "legendary_monsters:endersent":{"tier":"B5","gear":"T4","hp":500,"atk":null,"armor":10,"dps":30,"hit":40,"party":true,"out":1.4,"cfg":false,"clim":""},
-  "deeperdarker:stalker":{"tier":"B5","gear":"T4","hp":500,"atk":27,"armor":10,"dps":30,"hit":40,"party":true,"out":1,"cfg":false,"clim":""},
-  "mutantmonsters:mutant_enderman":{"tier":"B5","gear":"T4","hp":450,"atk":null,"armor":10,"dps":30,"hit":40,"party":true,"out":1,"cfg":false,"clim":""},
-  "cataclysm:the_harbinger":{"tier":"B6","gear":"T5","hp":1500,"atk":null,"armor":12,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":""},
-  "cataclysm:ignis":{"tier":"B6","gear":"T5","hp":1500,"atk":null,"armor":12,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":"hot"},
-  "cataclysm:maledictus":{"tier":"B6","gear":"T5","hp":1500,"atk":null,"armor":12,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":"cold"},
-  "cataclysm:ender_guardian":{"tier":"B6","gear":"T5","hp":1500,"atk":null,"armor":12,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":""},
-  "minecraft:warden":{"tier":"B6","gear":"T5","hp":900,"atk":34,"armor":12,"dps":35,"hit":45,"party":true,"out":1,"cfg":false,"clim":""},
-  "unusualend:enderblob_queen":{"tier":"B6","gear":"T5","hp":900,"atk":null,"armor":12,"dps":35,"hit":45,"party":true,"out":3,"cfg":false,"clim":""},
-  "unusualend:endstone_golem":{"tier":"B6","gear":"T5","hp":900,"atk":34,"armor":12,"dps":35,"hit":45,"party":true,"out":1,"cfg":false,"clim":""},
-  "legendary_monsters:the_obliterator":{"tier":"B6","gear":"T5","hp":1500,"atk":null,"armor":12,"dps":35,"hit":45,"party":true,"out":1.5,"cfg":false,"clim":""},
-  "legendary_monsters:annihilation_pursuer":{"tier":"B6","gear":"T5","hp":700,"atk":null,"armor":12,"dps":35,"hit":45,"party":true,"out":1.5,"cfg":false,"clim":""}
+  "minecraft:elder_guardian":{"tier":"B1","gear":"T0","hp":156,"atk":6,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "minecraft:ravager":{"tier":"B1","gear":"T0","hp":156,"atk":6,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "rottencreatures:dead_beard":{"tier":"B1","gear":"T0","hp":182,"atk":6,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "mutantmonsters:mutant_zombie":{"tier":"B1","gear":"T0","hp":195,"atk":6,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "mutantmonsters:mutant_skeleton":{"tier":"B1","gear":"T0","hp":195,"atk":6,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "mutantmonsters:mutant_creeper":{"tier":"B1","gear":"T0","hp":156,"atk":null,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "friendsandfoes:wildfire":{"tier":"B1","gear":"T0","hp":156,"atk":6,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":"hot"},
+  "legendary_monsters:warped_fungussus":{"tier":"B1","gear":"T0","hp":156,"atk":null,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "upgrade_aquatic:great_thrasher":{"tier":"B1","gear":"T0","hp":156,"atk":6,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":"cold"},
+  "archaion:deepslate_sentinel":{"tier":"B1","gear":"T0","hp":182,"atk":6,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "mowziesmobs:umvuthi":{"tier":"B1","gear":"T0","hp":208,"atk":null,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "mowziesmobs:sculptor":{"tier":"B1","gear":"T0","hp":208,"atk":null,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "mowziesmobs:naga":{"tier":"B1","gear":"T0","hp":156,"atk":null,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "block_factorys_bosses:pirate_captain":{"tier":"B1","gear":"T0","hp":156,"atk":6,"armor":2,"dps":18,"hit":20,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "block_factorys_bosses:sandworm":{"tier":"B2","gear":"T1","hp":312,"atk":9,"armor":4,"dps":22,"hit":25,"party":true,"out":1.25,"cfg":true,"clim":"hot"},
+  "block_factorys_bosses:yeti":{"tier":"B2","gear":"T1","hp":312,"atk":9,"armor":4,"dps":22,"hit":25,"party":true,"out":1.25,"cfg":true,"clim":"cold"},
+  "legendary_monsters:dune_sentinel":{"tier":"B2","gear":"T1","hp":312,"atk":null,"armor":4,"dps":22,"hit":25,"party":true,"out":0.88,"cfg":false,"clim":"hot"},
+  "legendary_monsters:overgrown_colossus":{"tier":"B2","gear":"T1","hp":312,"atk":null,"armor":4,"dps":22,"hit":25,"party":true,"out":0.88,"cfg":false,"clim":""},
+  "legendary_monsters:frostbitten_golem":{"tier":"B2","gear":"T1","hp":312,"atk":null,"armor":4,"dps":22,"hit":25,"party":true,"out":0.88,"cfg":false,"clim":"cold"},
+  "legendary_monsters:skeletosaurus":{"tier":"B2","gear":"T1","hp":312,"atk":null,"armor":4,"dps":22,"hit":25,"party":true,"out":0.94,"cfg":false,"clim":""},
+  "legendary_monsters:beheaded_knight":{"tier":"B2","gear":"T1","hp":260,"atk":null,"armor":4,"dps":22,"hit":25,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "legendary_monsters:resurrected_knight":{"tier":"B2","gear":"T1","hp":260,"atk":null,"armor":4,"dps":22,"hit":25,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "mowziesmobs:frostmaw":{"tier":"B2","gear":"T1","hp":312,"atk":null,"armor":4,"dps":22,"hit":25,"party":true,"out":1.25,"cfg":false,"clim":"cold"},
+  "mowziesmobs:ferrous_wroughtnaut":{"tier":"B2","gear":"T1","hp":312,"atk":null,"armor":4,"dps":22,"hit":25,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "cataclysm:kobolediator":{"tier":"B2","gear":"T1","hp":260,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":"hot"},
+  "cataclysm:amethyst_crab":{"tier":"B2","gear":"T1","hp":312,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":""},
+  "cataclysm:wadjet":{"tier":"B2","gear":"T1","hp":260,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":"hot"},
+  "cataclysm:coralssus":{"tier":"B2","gear":"T1","hp":260,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":""},
+  "cataclysm:the_prowler":{"tier":"B2","gear":"T1","hp":286,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":""},
+  "cataclysm:aptrgangr":{"tier":"B2","gear":"T1","hp":286,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":"cold"},
+  "cataclysm:clawdian":{"tier":"B2","gear":"T1","hp":312,"atk":9,"armor":4,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":""},
+  "aquamirae:captain_cornelia":{"tier":"B2","gear":"T1","hp":390,"atk":null,"armor":4,"dps":22,"hit":25,"party":true,"out":1.25,"cfg":false,"clim":"cold"},
+  "illagerinvasion:invoker":{"tier":"B2","gear":"T1","hp":338,"atk":null,"armor":4,"dps":22,"hit":25,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "block_factorys_bosses:infernal_dragon":{"tier":"B3","gear":"T2","hp":585,"atk":14,"armor":6,"dps":26,"hit":30,"party":true,"out":1.25,"cfg":true,"clim":""},
+  "block_factorys_bosses:underworld_knight":{"tier":"B3","gear":"T2","hp":585,"atk":14,"armor":6,"dps":26,"hit":30,"party":true,"out":1.25,"cfg":true,"clim":"hot"},
+  "bosses_of_mass_destruction:lich":{"tier":"B3","gear":"T2","hp":585,"atk":null,"armor":6,"dps":26,"hit":30,"party":true,"out":1.25,"cfg":false,"clim":"cold"},
+  "bosses_of_mass_destruction:void_blossom":{"tier":"B3","gear":"T2","hp":585,"atk":null,"armor":6,"dps":26,"hit":30,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "bosses_of_mass_destruction:gauntlet":{"tier":"B3","gear":"T2","hp":585,"atk":null,"armor":6,"dps":26,"hit":30,"party":true,"out":1.25,"cfg":false,"clim":"hot"},
+  "minecraft:wither":{"tier":"B3","gear":"T2","hp":585,"atk":null,"armor":6,"dps":26,"hit":30,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "legendary_monsters:withered_abomination":{"tier":"B3","gear":"T2","hp":416,"atk":null,"armor":6,"dps":26,"hit":30,"party":true,"out":1.25,"cfg":false,"clim":"hot"},
+  "legendary_monsters:lava_eater":{"tier":"B3","gear":"T2","hp":416,"atk":null,"armor":6,"dps":26,"hit":30,"party":true,"out":1.5,"cfg":false,"clim":"hot"},
+  "livingthings:nether_knight":{"tier":"B3","gear":"T2","hp":390,"atk":14,"armor":6,"dps":26,"hit":30,"party":true,"out":1.25,"cfg":false,"clim":"hot"},
+  "livingthings:ancient_blaze":{"tier":"B3","gear":"T2","hp":585,"atk":null,"armor":6,"dps":26,"hit":30,"party":true,"out":1.25,"cfg":false,"clim":"hot"},
+  "legendary_monsters:cloud_golem":{"tier":"B3","gear":"T2","hp":585,"atk":null,"armor":6,"dps":26,"hit":30,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "cataclysm:ancient_remnant":{"tier":"B4","gear":"T3","hp":845,"atk":null,"armor":8,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":"hot"},
+  "cataclysm:the_leviathan":{"tier":"B4","gear":"T3","hp":845,"atk":null,"armor":8,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":""},
+  "cataclysm:scylla":{"tier":"B4","gear":"T3","hp":845,"atk":null,"armor":8,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":""},
+  "block_factorys_bosses:kraken":{"tier":"B4","gear":"T3","hp":845,"atk":20,"armor":8,"dps":33,"hit":35,"party":true,"out":1.25,"cfg":true,"clim":""},
+  "legendary_monsters:posessed_paladin":{"tier":"B4","gear":"T3","hp":845,"atk":null,"armor":8,"dps":33,"hit":35,"party":true,"out":1.38,"cfg":false,"clim":""},
+  "legendary_monsters:ancient_guardian":{"tier":"B4","gear":"T3","hp":520,"atk":null,"armor":8,"dps":33,"hit":35,"party":true,"out":1.06,"cfg":false,"clim":""},
+  "cataclysm:netherite_monstrosity":{"tier":"B5","gear":"T4","hp":1300,"atk":null,"armor":10,"dps":0,"hit":0,"party":false,"out":1.38,"cfg":false,"clim":"hot"},
+  "archaion:last_of_deepslate":{"tier":"B5","gear":"T4","hp":1300,"atk":null,"armor":10,"dps":39,"hit":40,"party":true,"out":0.75,"cfg":false,"clim":""},
+  "cataclysm:ender_golem":{"tier":"B5","gear":"T4","hp":650,"atk":27,"armor":10,"dps":0,"hit":0,"party":false,"out":1.25,"cfg":false,"clim":""},
+  "minecraft:ender_dragon":{"tier":"B5","gear":"T4","hp":780,"atk":null,"armor":10,"dps":39,"hit":40,"party":true,"out":1.63,"cfg":false,"clim":""},
+  "bosses_of_mass_destruction:obsidilith":{"tier":"B5","gear":"T4","hp":1300,"atk":null,"armor":10,"dps":39,"hit":40,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "legendary_monsters:shulker_mimic":{"tier":"B5","gear":"T4","hp":650,"atk":null,"armor":10,"dps":39,"hit":40,"party":true,"out":1.75,"cfg":false,"clim":""},
+  "legendary_monsters:endersent":{"tier":"B5","gear":"T4","hp":650,"atk":null,"armor":10,"dps":39,"hit":40,"party":true,"out":1.75,"cfg":false,"clim":""},
+  "deeperdarker:stalker":{"tier":"B5","gear":"T4","hp":650,"atk":27,"armor":10,"dps":39,"hit":40,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "mutantmonsters:mutant_enderman":{"tier":"B5","gear":"T4","hp":585,"atk":null,"armor":10,"dps":39,"hit":40,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "cataclysm:the_harbinger":{"tier":"B6","gear":"T5","hp":1950,"atk":null,"armor":12,"dps":0,"hit":0,"party":false,"out":1.56,"cfg":false,"clim":""},
+  "cataclysm:ignis":{"tier":"B6","gear":"T5","hp":1950,"atk":null,"armor":12,"dps":0,"hit":0,"party":false,"out":1.56,"cfg":false,"clim":"hot"},
+  "cataclysm:maledictus":{"tier":"B6","gear":"T5","hp":1950,"atk":null,"armor":12,"dps":0,"hit":0,"party":false,"out":1.56,"cfg":false,"clim":"cold"},
+  "cataclysm:ender_guardian":{"tier":"B6","gear":"T5","hp":1950,"atk":null,"armor":12,"dps":0,"hit":0,"party":false,"out":1.56,"cfg":false,"clim":""},
+  "minecraft:warden":{"tier":"B6","gear":"T5","hp":1170,"atk":34,"armor":12,"dps":46,"hit":45,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "unusualend:enderblob_queen":{"tier":"B6","gear":"T5","hp":1170,"atk":null,"armor":12,"dps":46,"hit":45,"party":true,"out":3.75,"cfg":false,"clim":""},
+  "unusualend:endstone_golem":{"tier":"B6","gear":"T5","hp":1170,"atk":34,"armor":12,"dps":46,"hit":45,"party":true,"out":1.25,"cfg":false,"clim":""},
+  "legendary_monsters:the_obliterator":{"tier":"B6","gear":"T5","hp":1950,"atk":null,"armor":12,"dps":46,"hit":45,"party":true,"out":1.88,"cfg":false,"clim":""},
+  "legendary_monsters:annihilation_pursuer":{"tier":"B6","gear":"T5","hp":910,"atk":null,"armor":12,"dps":46,"hit":45,"party":true,"out":1.88,"cfg":false,"clim":""}
 };
 var AVBS_OOPS = {};
 const avbsOops = function (where, err) { if (!AVBS_OOPS[where]) { AVBS_OOPS[where] = true; console.error('[avgustov] boss hook ' + where + ' failed: ' + err); } };
@@ -131,8 +133,25 @@ EntityEvents.spawned(function (e) {
   } catch (err) { avbsOops('spawn', err); }
 });
 
-// per boss+attacker gun damage in the current second: key -> [second, sum]
+// per boss+attacker damage over the last 20 game ticks: key -> [[tick, amount], ...]
+// 02.12.2026: KubeJS exposes Level.getGameTime() as getTime() (KubeJS LevelMixin @RemapForJS), so the window now counts
+// game ticks: with the real clock a lagging server (2-11 s behind in the logs) let 20/TPS times the cap through, and a
+// fixed second let up to 2x through at its edge. Stale keys are swept every 200 hits.
 const AVBS_WINDOW = {};
+const AVBS_RAPID_CANNON = { 'createbigcannons:machine_gun_fire': 1, 'createbigcannons:machine_gun_fire_in_water': 1,
+  'createbigcannons:cannon_projectile': 1, 'createbigcannons:grapeshot': 1, 'createbigcannons:shrapnel': 1, 'createbigcannons:flak': 1 };
+var avbsHits = 0;
+function avbsCap(key, now, cap, amount) {
+  var list = AVBS_WINDOW[key] || [], sum = 0, kept = [];
+  list.forEach(function (h) { if (now - h[0] < 20) { kept.push(h); sum += h[1]; } });
+  var room = Math.max(0, cap - sum); if (amount > room) amount = room;
+  if (amount > 0) kept.push([now, amount]);
+  AVBS_WINDOW[key] = kept;
+  if (++avbsHits % 200 === 0) for (var k in AVBS_WINDOW) {
+    var l = AVBS_WINDOW[k]; if (!l.length || now - l[l.length - 1][0] >= 20) delete AVBS_WINDOW[k];
+  }
+  return amount;
+}
 NativeEvents.onEvent(AVBS_Incoming, function (e) {
  try {
   var victim = e.getEntity(), src = e.getSource();
@@ -164,13 +183,13 @@ NativeEvents.onEvent(AVBS_Incoming, function (e) {
   }
   var amount = e.getAmount();
   var cannon = typeId.indexOf('createbigcannons:') === 0 || typeId === 'ntgl:explosive' || AVBS_EXPLOSION[typeId] === 1 || typeId.indexOf('explosion') >= 0;
+  var rapid = AVBS_RAPID_CANNON[typeId] === 1;
   var gun = !cannon && (typeId.indexOf('ntgl:') === 0 || avbsDirect(src) instanceof AVBS_Projectile);
   if (b.hit && cannon && amount > b.hit) amount = b.hit;
-  if (b.dps && gun) {
-    var key = victim.getStringUUID() + (attacker ? attacker.getStringUUID() : 'world'), sec = Math.floor(avbsLevel(victim).getGameTime() / 20);
-    var w = AVBS_WINDOW[key]; if (!w || w[0] !== sec) { w = [sec, 0]; AVBS_WINDOW[key] = w; }
-    var room = Math.max(0, b.dps - w[1]); if (amount > room) amount = room;
-    w[1] += amount;
+  if (b.dps && (gun || rapid)) {
+    // 1.3.2: getStringUUID() is not visible to KubeJS (threw on the Void Blossom); the uuid property is.
+    var key = String(victim.uuid) + (attacker ? String(attacker.uuid) : 'world') + (rapid ? 'c' : '');
+    amount = avbsCap(key, Number(avbsLevel(victim).getTime()), rapid ? 2 * b.dps : b.dps, amount);
   }
   if (amount !== e.getAmount()) e.setAmount(amount);
  } catch (err) { avbsOops('damage', err); }

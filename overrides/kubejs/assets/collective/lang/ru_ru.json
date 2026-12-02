@@ -1,0 +1,10 @@
+{
+ "collective.collective.gui.foldertooltip": "Открыть папку ./config/serilum/.",
+ "collective.collective.gui.tooltips": "Подсказки конфигурации: %s",
+ "item.spiritcompanions.empty_spirit_lantern": "Пустой фонарь духа",
+ "item.spiritcompanions.spirit_bell": "Колокольчик духа",
+ "item.spiritcompanions.spirit_canister": "Ёмкость духа",
+ "item.spiritcompanions.spirit_collar": "Ошейник духа",
+ "item.spiritcompanions.spirit_lantern": "Фонарь духа",
+ "item.spiritcompanions.spirit_saddle": "Седло духа"
+}

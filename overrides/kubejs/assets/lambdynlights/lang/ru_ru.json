@@ -1,4 +1,10 @@
 {
  "lambdynlights.key.toggle_fps_dynamic_lighting": "Переключить освещение от первого лица",
- "lambdynlights.key.toggle_fps_dynamic_lighting.info": "Динамическое освещение от первого лица: %s"
+ "lambdynlights.key.toggle_fps_dynamic_lighting.info": "Динамическое освещение от первого лица: %s",
+ "lambdynlights.menu.support_me": "Поддержать автора!",
+ "lambdynlights.menu.support_me.tooltip": "Нравится мод? Вы можете поддержать меня, чтобы я продолжал создавать качественные моды!",
+ "lambdynlights.menu.tabs.dynamic_lights.entity.explanation": "Ниже можно отключить свет, создаваемый любой сущностью. Если установлен только %s, вы можете найти сущностей, которые обычно не излучают свет — они здесь на случай, если другой мод или набор ресурсов добавит им динамическое освещение. Их можно смело игнорировать.",
+ "lambdynlights.menu.tabs.dynamic_lights.entity.search.tooltip": "Поиск сущности. Можно искать по пространству имён, добавив префикс %s (например, %s). Чтобы найти сущностей с включённым или отключённым освещением, используйте ключевые слова %s и %s.",
+ "lambdynlights.menu.tabs.dynamic_lights.special": "Особые",
+ "lambdynlights.menu.tabs.performance": "Производительность"
 }

@@ -1,0 +1,12 @@
+{
+ "block.bits_n_bobs.industrial_truss": "Металлическая ферма",
+ "block.bits_n_bobs.industrial_truss_pipe": "Металлическая ферма с трубой",
+ "block.bits_n_bobs.industrial_truss_shaft": "Металлическая ферма с валом",
+ "block.bits_n_bobs.industrial_truss.tooltip.summary": "Можно использовать, чтобы _обшивать трубы и валы_.",
+ "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.invalid_cogwheel_type.cogwheel_chain_type.bits_n_bobs.belt": "Ременные приводы шестерён нужно устанавливать на шестерню с фланцем!",
+ "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.invalid_cogwheel_type.cogwheel_chain_type.bits_n_bobs.chain": "Цепные приводы шестерён нельзя устанавливать на эту шестерню!",
+ "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.invalid_cogwheel_type.cogwheel_chain_type.bits_n_bobs.rope": "Канатные приводы шестерён нужно устанавливать на шестерню с фланцем!",
+ "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.not_enough_material": "Недостаточно материалов для завершения цепи!",
+ "message.bits_n_bobs.cogwheel_chain.chain_addition_aborted.out_of_node_count": "Цепь шестерён превышает максимальное число узлов!",
+ "tooltip.bits_n_bobs.suppressed_cogwheel": "Эта деревянная шестерня скрыта из-за настроек Bits 'n' Bobs"
+}

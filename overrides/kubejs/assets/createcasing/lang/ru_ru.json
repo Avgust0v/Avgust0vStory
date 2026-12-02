@@ -32,5 +32,16 @@
  "item.createcasing.recaser.tooltip.condition2": "При нажатии клавиши выбора материала перекорпусатора",
  "item.createcasing.recaser.tooltip.summary": "Меняет стиль ваших блоков.",
  "createcasing.keyinfo.material_selector": "Выбор материала перекорпусатора",
- "createcasing.display_source.auto_clutch": "Настраиваемое сцепление"
+ "createcasing.display_source.auto_clutch": "Настраиваемое сцепление",
+ "block.createcasing.andesite_encased_mldeg_shaft": "Вал MLDEG в андезитовом корпусе",
+ "block.createcasing.brass_encased_mldeg_shaft": "Вал MLDEG в латунном корпусе",
+ "block.createcasing.copper_encased_mldeg_shaft": "Вал MLDEG в медном корпусе",
+ "block.createcasing.creative_encased_mldeg_shaft": "Вал MLDEG в творческом корпусе",
+ "block.createcasing.industrial_iron_encased_mldeg_shaft": "Вал MLDEG в блоке промышленного железа",
+ "block.createcasing.mldeg_shaft": "Вал MLDEG",
+ "block.createcasing.railway_encased_mldeg_shaft": "Вал MLDEG в железнодорожном корпусе",
+ "block.createcasing.refined_radiance_encased_mldeg_shaft": "Вал MLDEG в сияющем корпусе",
+ "block.createcasing.shadow_steel_encased_mldeg_shaft": "Вал MLDEG в теневом корпусе",
+ "block.createcasing.weathered_iron_encased_mldeg_shaft": "Вал MLDEG в состаренном блоке промышленного железа",
+ "block.createcasing.zinc_encased_mldeg_shaft": "Вал MLDEG в цинковом корпусе"
 }

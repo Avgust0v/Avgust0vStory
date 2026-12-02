@@ -268,11 +268,15 @@ EntityEvents.death(function (e) {
   try {
     var n = ent.username, type = '', atk = null, atkId = '';
     try { type = String(e.source.typeHolder().unwrapKey().get().location()); } catch (err) {}
-    try { atk = e.source.getEntity(); if (atk != null) atkId = String(AVF_EntityType.getKey(atk.getType())); } catch (err) {}
-    var line = null, boss = atk != null && !atk.isPlayer() && (AVF_BOSS_NS[atkId.split(':')[0]] || AVF_BOSS_VANILLA[atkId]);
+    // 1.3.2: getActual() is KubeJS's name for the attacker; getEntity() is not visible and threw silently, so mob lines never fired
+    try { atk = e.source.getActual(); } catch (err) {}
+    if (atk == null) try { atk = e.source.getEntity(); } catch (err) {}
+    try { if (atk != null) atkId = String(AVF_EntityType.getKey(atk.getType())); } catch (err) {}
+    // 1.4.0 (audit A12): bosses are the ones avgustov_bosses.js knows (AVBS), not every mob of a boss mod's namespace
+    var line = null, boss = atk != null && !atk.isPlayer() && ((typeof AVBS !== 'undefined' && AVBS[atkId]) || AVF_BOSS_VANILLA[atkId]);
     var atkName = atk != null ? String(atk.getName().getString()) : '';
     if (boss) {
-      line = avfPick(AVF_BOSS_LINES).replace(/%b/g, atkName);
+      line = avfPick(AVF_BOSS_LINES);
       avfGrant(s, n, 'boss_argument');
     } else if (atk != null && atk.isPlayer() && atkName !== n) {
       line = avfPick(AVF_PVP);
@@ -284,7 +288,6 @@ EntityEvents.death(function (e) {
       for (var k = 0; k < AVF_ATTACKER.length && !line && atk != null; k++) if (AVF_ATTACKER[k][0].test(atkId)) line = avfPick(AVF_ATTACKER[k][1]);
       if (!line) line = avfPick(AVF_GENERIC);
     }
-    line = line.replace(/%k/g, atkName);
     if (/^create:/.test(type)) avfGrant(s, n, 'engineer_thought');
     else if (/^minecraft:(fall|fly_into_wall|stalagmite)$/.test(type)) avfGrant(s, n, 'gravity');
     else if (type === 'minecraft:drown') avfGrant(s, n, 'river_wins');
@@ -294,7 +297,13 @@ EntityEvents.death(function (e) {
     var pd = ent.persistentData, d = (pd.contains('avf_deaths') ? pd.getInt('avf_deaths') : 0) + 1;
     pd.putInt('avf_deaths', d);
     if (d >= 25) avfGrant(s, n, 'veteran');
-    var msg = JSON.stringify([{ text: '✎ ', color: 'dark_gray' }, { text: line.replace(/%s/g, n), color: 'gray', italic: true }]);
+    // 1.4.0 (audit E7): the attacker's name is a translatable component, so the chat shows it in Russian, not as the
+    // server's English getString()
+    var nameC = { text: atkName, color: 'gray', italic: true };
+    try { if (atk != null && !atk.isPlayer() && !atk.hasCustomName()) nameC = { translate: String(atk.getType().getDescriptionId()), fallback: atkName, color: 'gray', italic: true }; } catch (x) {}
+    var parts = [{ text: '✎ ', color: 'dark_gray' }];
+    line.replace(/%s/g, n).split(/%[bk]/).forEach(function (seg, ix) { if (ix > 0) parts.push(nameC); if (seg) parts.push({ text: seg, color: 'gray', italic: true }); });
+    var msg = JSON.stringify(parts);
     // after the vanilla death message, which is sent once this event returns
     s.scheduleInTicks(2, function () { s.runCommandSilent('tellraw @a ' + msg); });
   } catch (err) { console.warn('[fun] death quip failed: ' + err); }

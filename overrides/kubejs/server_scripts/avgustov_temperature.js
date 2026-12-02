@@ -27,6 +27,9 @@ var AV_TEMP_SHADE_MIN = 9;      // "Shade Time Modifier Threshold" (biome + seas
 var AV_TEMP_WET_DRY = [12, 20]; // dry target: full chill below the first, warm from the second
 var AV_TEMP_WET_FLOOR = [6, 16]; // lowest wet target at those two points (linear between, flat above)
 var AV_TEMP = null;             // loaded API, or false when a mod is missing
+// 1.4.0 (02.12.2026 audit A4): one error used to switch the ship warmth, shade, rain roof and bathing off for everyone until
+// a restart. Now an error pauses the fixes for a minute and is logged (the 1st and every 100th), then they run again.
+var AV_TEMP_ERRS = 0, AV_TEMP_PAUSE = 0;
 
 function avTempApi() {
   if (AV_TEMP !== null) return AV_TEMP;
@@ -173,13 +176,14 @@ ServerEvents.tick(function (e) {
   var tick = s.tickCount;
   if (tick % 10 !== 3) return;
   s.players.forEach(function (p) {
-    if (p.isSpectator() || AV_TEMP === false) return;
+    if (p.isSpectator() || AV_TEMP === false || tick < AV_TEMP_PAUSE) return;
     try {
       avTempWetUpdate(p);
       if (tick % 40 === 3) avTempUpdate(p);
     } catch (err) {
-      console.warn('[avgustov] temperature fixes off after an error for ' + p.username + ': ' + err);
-      AV_TEMP = false; // one warning instead of one every half second
+      AV_TEMP_ERRS++;
+      if (AV_TEMP_ERRS === 1 || AV_TEMP_ERRS % 100 === 0) console.warn('[avgustov] temperature fixes: error #' + AV_TEMP_ERRS + ' for ' + p.username + ': ' + err + ' (paused for a minute)');
+      AV_TEMP_PAUSE = tick + 1200;
     }
   });
 });

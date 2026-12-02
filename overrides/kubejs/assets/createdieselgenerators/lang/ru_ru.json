@@ -5,5 +5,8 @@
  "createdieselgenerators.hint.distiller_full": "Похоже, у этой _дистилляционной башни_ заполнен выходной бак. Убедитесь, что в каждом _баке_ достаточно места для продуктов.",
  "createdieselgenerators.hint.distiller_full.title": "Выходной бак заполнен",
  "item.createdieselgenerators.lighter.tooltip.behaviour3": "Меняет _облик_ зажигалки.",
- "item.createdieselgenerators.lighter.tooltip.condition3": "Если переименовать."
+ "item.createdieselgenerators.lighter.tooltip.condition3": "Если переименовать.",
+ "createdieselgenerators.actionbar.oil_scanner.oil_high": "%1$s Много нефти",
+ "createdieselgenerators.actionbar.oil_scanner.oil_low": "%1$s Немного нефти",
+ "createdieselgenerators.actionbar.oil_scanner.oil_none": "%1$s Нефти нет"
 }

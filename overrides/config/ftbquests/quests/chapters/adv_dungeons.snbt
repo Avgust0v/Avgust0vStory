@@ -16,6 +16,7 @@
 				id: "minecraft:compass"
 			}
 			id: "73B70C9E08960368"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "3193D79BD4135183"
@@ -42,6 +43,7 @@
 			}
 			id: "4CA7D0A34DE1C9AE"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "540D8CFBFC43270F"
@@ -70,8 +72,8 @@
 					value: 1L
 				}
 			]
-			x: -2.0d
-			y: -1.25d
+			x: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["73B70C9E08960368"]
@@ -80,6 +82,7 @@
 			}
 			id: "08C43B6F1875CA10"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "30A19204757E5B07"
@@ -105,6 +108,7 @@
 				id: "minecraft:crossbow"
 			}
 			id: "3EB6DEE93DB0986D"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "793E8487A081DE46"
@@ -121,7 +125,7 @@
 				}
 			]
 			x: 2.0d
-			y: 1.25d
+			y: -3.75d
 		}
 		{
 			dependencies: ["73B70C9E08960368"]
@@ -129,6 +133,7 @@
 				id: "create:track"
 			}
 			id: "6DCD9D06CBB4A147"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "089FECC7DF758F87"
@@ -153,6 +158,7 @@
 				id: "mowziesmobs:wrought_axe"
 			}
 			id: "19F7D886FBE8E1B8"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "767CF25737A1B94C"
@@ -179,7 +185,7 @@
 				}
 			]
 			x: 6.0d
-			y: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["3EB6DEE93DB0986D"]
@@ -188,6 +194,7 @@
 			}
 			id: "70316C8DA55A4226"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "67804D60BEEAB651"
@@ -205,7 +212,7 @@
 				}
 			]
 			x: 4.0d
-			y: 2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["3EB6DEE93DB0986D"]
@@ -213,6 +220,7 @@
 				id: "minecraft:white_banner"
 			}
 			id: "4FBE4C40EDF3B9D7"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "12E4F8658A04CE62"
@@ -229,7 +237,7 @@
 				}
 			]
 			x: 4.0d
-			y: 3.75d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4FBE4C40EDF3B9D7", "48BCF78DE9988978", "6ECC7C838BBEE14E"]
@@ -237,6 +245,7 @@
 				id: "illagerinvasion:primal_essence"
 			}
 			id: "7798BC3AAAB21479"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "006420DB05AE8E3A"
@@ -254,7 +263,7 @@
 				}
 			]
 			x: 6.0d
-			y: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7798BC3AAAB21479"]
@@ -279,7 +288,7 @@
 				}
 			]
 			x: 8.0d
-			y: 3.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["19F7D886FBE8E1B8", "6ECC7C838BBEE14E"]
@@ -287,6 +296,7 @@
 				id: "mowziesmobs:ice_crystal"
 			}
 			id: "1CE654B0FE286ED8"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "72CA1EC2ECBA8FBF"
@@ -304,7 +314,7 @@
 				}
 			]
 			x: 8.0d
-			y: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["4FBE4C40EDF3B9D7"]
@@ -312,6 +322,7 @@
 				id: "minecraft:blast_furnace"
 			}
 			id: "486992895F5AE103"
+			progression_mode: "flexible"
 			shape: "pentagon"
 			tasks: [
 				{
@@ -321,7 +332,7 @@
 				}
 			]
 			x: 6.0d
-			y: 7.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["486992895F5AE103"]
@@ -330,6 +341,7 @@
 			}
 			id: "43BCD5BEDAD97A28"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "7E90A472AC2F9859"
@@ -346,7 +358,7 @@
 				}
 			]
 			x: 8.0d
-			y: 7.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["3EB6DEE93DB0986D"]
@@ -354,6 +366,7 @@
 				id: "mowziesmobs:sol_visage"
 			}
 			id: "427CBF8A4DCC4604"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "63D50F7035E8F4E7"
@@ -371,7 +384,7 @@
 				}
 			]
 			x: 4.0d
-			y: 1.25d
+			y: -3.75d
 		}
 		{
 			dependencies: ["486992895F5AE103"]
@@ -380,6 +393,7 @@
 			}
 			id: "3D39AC590848515D"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "6D39AA31682AA980"
@@ -403,7 +417,7 @@
 				}
 			]
 			x: 4.0d
-			y: 7.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["486992895F5AE103"]
@@ -412,6 +426,7 @@
 			}
 			id: "279A7D44272088E3"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "1896BB0D8C24C8E2"
@@ -428,7 +443,7 @@
 				}
 			]
 			x: 8.0d
-			y: 6.25d
+			y: 2.5d
 		}
 		{
 			dependencies: ["279A7D44272088E3"]
@@ -437,6 +452,7 @@
 			}
 			id: "17D3428EAAF76613"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "42368C24066DF97D"
@@ -453,7 +469,7 @@
 				}
 			]
 			x: 10.0d
-			y: 6.25d
+			y: 2.5d
 		}
 		{
 			dependencies: ["427CBF8A4DCC4604"]
@@ -461,6 +477,7 @@
 				id: "mowziesmobs:earthrend_gauntlet"
 			}
 			id: "48BCF78DE9988978"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "623C208CDED1C22B"
@@ -478,7 +495,7 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["279A7D44272088E3"]
@@ -487,6 +504,7 @@
 			}
 			id: "3D7D3C0F8D30BBEC"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "7FC8C6AC84414336"
@@ -503,7 +521,7 @@
 				}
 			]
 			x: 10.0d
-			y: 5.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["73B70C9E08960368"]
@@ -512,6 +530,7 @@
 			}
 			id: "7FF8E2A4E5AA959C"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "50CE31C191340F24"
@@ -528,8 +547,8 @@
 					value: 1L
 				}
 			]
-			x: 2.0d
-			y: -1.25d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["73B70C9E08960368"]
@@ -538,6 +557,7 @@
 			}
 			id: "7FB7F3F4AC6AB52C"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "267ADD83F7A209B2"
@@ -582,6 +602,7 @@
 			}
 			id: "4456230050210D7E"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "7336AE6A44C2ABF1"
@@ -599,7 +620,7 @@
 				}
 			]
 			x: 4.0d
-			y: 6.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["73B70C9E08960368"]
@@ -608,6 +629,7 @@
 			}
 			id: "18C073B0C5E8D751"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "57AC24C853D6341B"
@@ -624,8 +646,8 @@
 					value: 1L
 				}
 			]
-			x: 0.0d
-			y: 2.5d
+			x: -2.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["48BCF78DE9988978", "6ECC7C838BBEE14E"]
@@ -634,6 +656,7 @@
 			}
 			id: "3EE25C32D1CB359C"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "7F6085B1CBA408E6"
@@ -660,6 +683,7 @@
 			}
 			id: "686148F36ABC3617"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "4345807F99E7CBC2"
@@ -677,7 +701,7 @@
 				}
 			]
 			x: 6.0d
-			y: 1.25d
+			y: -3.75d
 		}
 		{
 			dependencies: ["48BCF78DE9988978", "6ECC7C838BBEE14E"]
@@ -686,6 +710,7 @@
 			}
 			id: "2C8FF03B385BDEF7"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "7C44577719CBF9AF"
@@ -712,6 +737,7 @@
 			}
 			id: "2A65CFE61AEB1003"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "0571235050D6F715"
@@ -738,6 +764,7 @@
 			}
 			id: "0429C3D8CE8E46FD"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "04A6ABAC34D4BA67"
@@ -764,7 +791,7 @@
 				}
 			]
 			x: 8.0d
-			y: 1.25d
+			y: -3.75d
 		}
 		{
 			dependencies: ["0AC2981AA27F29AA", "0212EF427C731405"]
@@ -773,6 +800,7 @@
 			}
 			id: "04DC3BDA0C03A032"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "33DD32CB252D2BC4"
@@ -799,6 +827,7 @@
 			}
 			id: "1B7BA27E6BE00990"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "2F0A6315A81F0258"
@@ -835,6 +864,7 @@
 			}
 			id: "0EB4F8AFE6A5B3D1"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "0A746505FE1D2157"
@@ -851,7 +881,7 @@
 				}
 			]
 			x: 2.0d
-			y: -3.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["0EB4F8AFE6A5B3D1", "48BCF78DE9988978", "6ECC7C838BBEE14E"]
@@ -861,6 +891,7 @@
 			}
 			id: "4F8C62BD832D48F0"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "2378970870B1A4B9"
@@ -887,7 +918,7 @@
 				}
 			]
 			x: 6.0d
-			y: -5.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["73B70C9E08960368", "5DAF564C963FD05E"]
@@ -922,6 +953,7 @@
 			}
 			id: "65E465CE6ED0558B"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "2294063571C2C0FB"
@@ -938,7 +970,7 @@
 				}
 			]
 			x: 10.0d
-			y: 7.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["65E465CE6ED0558B", "5DAF564C963FD05E"]
@@ -947,6 +979,7 @@
 			}
 			id: "04A01F6009A3DC4F"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "23EC13629ADE5E88"
@@ -974,7 +1007,7 @@
 				}
 			]
 			x: 12.0d
-			y: 7.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["3EB6DEE93DB0986D"]
@@ -983,6 +1016,7 @@
 			}
 			id: "46682DFD209254EF"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "7A9E954A8E52FA32"
@@ -998,8 +1032,8 @@
 					type: "structure"
 				}
 			]
-			x: 4.0d
-			y: -2.5d
+			x: 2.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["46682DFD209254EF"]
@@ -1008,6 +1042,7 @@
 			}
 			id: "36A56701B93E88B5"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "3B3225FF9230277B"
@@ -1023,8 +1058,8 @@
 					type: "structure"
 				}
 			]
-			x: 6.0d
-			y: -3.75d
+			x: 4.0d
+			y: -6.25d
 		}
 		{
 			dependencies: ["4FBE4C40EDF3B9D7"]
@@ -1033,6 +1068,7 @@
 			}
 			id: "1629CA747584D1D0"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "074BD480477E3409"
@@ -1048,8 +1084,8 @@
 					type: "structure"
 				}
 			]
-			x: 6.0d
-			y: 5.0d
+			x: 4.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["7D9ACB82381CA35B"]
@@ -1058,6 +1094,7 @@
 			}
 			id: "6DDB148C9AF494AF"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "30B67BD0C66A65DC"
@@ -1073,7 +1110,7 @@
 					type: "structure"
 				}
 			]
-			x: 8.0d
+			x: 4.0d
 			y: 5.0d
 		}
 		{
@@ -1083,6 +1120,7 @@
 			}
 			id: "704E905ADFCB78A3"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "2ABE0ED9042609B0"
@@ -1098,8 +1136,8 @@
 					type: "structure"
 				}
 			]
-			x: 6.0d
-			y: 3.75d
+			x: 2.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["2C8FF03B385BDEF7", "0212EF427C731405"]
@@ -1108,6 +1146,7 @@
 			}
 			id: "0AC2981AA27F29AA"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "706548695F216247"
@@ -1134,6 +1173,7 @@
 			}
 			id: "7539F6D15BEECA36"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "2FBB59611EC8C9F4"
@@ -1151,7 +1191,7 @@
 				}
 			]
 			x: 10.0d
-			y: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0198B30433C0AD4D", "5DAF564C963FD05E"]
@@ -1160,6 +1200,7 @@
 			}
 			id: "296028D6BC6BA78D"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "4262FC3D7A5631AA"
@@ -1177,7 +1218,7 @@
 				}
 			]
 			x: 14.0d
-			y: 2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["48BCF78DE9988978", "6ECC7C838BBEE14E"]
@@ -1187,6 +1228,7 @@
 			}
 			id: "7B292058E97E10D1"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "1EA2801F232387A5"
@@ -1216,7 +1258,59 @@
 				}
 			]
 			x: 6.0d
-			y: 8.75d
+			y: -6.25d
+		}
+		{
+			dependencies: ["73B70C9E08960368"]
+			icon: {
+				id: "minecraft:black_concrete"
+			}
+			id: "1A3606DE377422AB"
+			optional: true
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "5DB7C54DFE67B056"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "5A5F1043056E7764"
+					structure: "create_ltab:oil_rig"
+					type: "structure"
+				}
+			]
+			x: -2.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["4FBE4C40EDF3B9D7"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "1870C23D9ADA41AA"
+			optional: true
+			progression_mode: "flexible"
+			rewards: [
+				{
+					id: "2C4231E4F401F6B9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "080F54847E7695E1"
+					structure: "#avgustov:ltab_castles"
+					type: "structure"
+				}
+			]
+			x: 6.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["19F7D886FBE8E1B8", "1CE654B0FE286ED8", "427CBF8A4DCC4604", "48BCF78DE9988978"]

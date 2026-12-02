@@ -622,6 +622,7 @@
 			}
 			id: "13C84087EA17B3D2"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "6580F50AA4038B8E"
@@ -647,6 +648,7 @@
 			}
 			id: "0AF94DACD04C9CCB"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "29C7728740401517"

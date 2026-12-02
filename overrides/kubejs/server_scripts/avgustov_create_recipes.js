@@ -24,7 +24,9 @@ ServerEvents.recipes(event => {
   // One "unit" of a tier is the same everywhere: the backpack tier costs 3 units, the storage tier 1 unit, because
   // Sophisticated Storage converts 1 backpack upgrade <-> 3 storage upgrades of the matching tier.
   const DIAMOND_UNIT = ['minecraft:diamond_block', PM, null]                                   // era 4
-  const STEEL_UNIT = ['minecraft:netherite_ingot', 'tfmg:steel_mechanism', 'create:sturdy_sheet', null] // era 5
+  // 1.4.0 (audit C4): a netherite BLOCK per unit (was an ingot): the tier-4 backpack upgrade cost 3 netherite against 72 on
+  // the crafting table; now 27 + steel mechanisms and sturdy sheets, still well under the table, as the plan wants
+  const STEEL_UNIT = ['minecraft:netherite_block', 'tfmg:steel_mechanism', 'create:sturdy_sheet', null] // era 5
   event.remove({ id: 'sophisticatedbackpacks:stack_upgrade_tier_3' })
   assemble('sophisticatedbackpacks:stack_upgrade_tier_3', 'sophisticatedbackpacks:stack_upgrade_tier_2', DIAMOND_UNIT, 3, null, 'backpack_stack_tier_3')
   event.remove({ id: 'sophisticatedbackpacks:stack_upgrade_tier_4' })
@@ -129,7 +131,7 @@ ServerEvents.recipes(event => {
   // Mega Torch (no hostile spawns in a huge radius): its quest is era 1, so it is forged in a basin
   // by an unheated mixer, with lava instead of a crafting grid
   event.remove({ id: 'torchmaster:megatorch' })
-  C.mixing('torchmaster:megatorch', ['3x minecraft:torch', '2x minecraft:diamond', '2x minecraft:gold_block', '2x #minecraft:logs',
+  C.mixing('torchmaster:megatorch', ['3x minecraft:torch', '2x minecraft:diamond', '2x minecraft:gold_block', Ingredient.of('#minecraft:logs'), Ingredient.of('#minecraft:logs'), // 1.3.2: '2x #tag' was a fluid tag
     Fluid.of('minecraft:lava', 250)]).id(id('megatorch'))
 
   // ===================== Enchanting / beacon =====================

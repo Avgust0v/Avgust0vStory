@@ -1,0 +1,17 @@
+{
+ "gui.c.moon_phase.blood_moon": "Кровавая луна",
+ "gui.c.moon_phase.blue_moon": "Синяя луна",
+ "gui.c.moon_phase.first_quarter": "Первая четверть",
+ "gui.c.moon_phase.full_moon": "Полнолуние",
+ "gui.c.moon_phase.harvest_moon": "Урожайная луна",
+ "gui.c.moon_phase.new_moon": "Новолуние",
+ "gui.c.moon_phase.super_blood_moon": "Кровавая суперлуна",
+ "gui.c.moon_phase.super_blue_moon": "Синяя суперлуна",
+ "gui.c.moon_phase.super_harvest_moon": "Урожайная суперлуна",
+ "gui.c.moon_phase.super_moon": "Суперлуна",
+ "gui.c.moon_phase.third_quarter": "Последняя четверть",
+ "gui.c.moon_phase.waning_crescent": "Убывающий серп",
+ "gui.c.moon_phase.waning_gibbous": "Убывающая луна",
+ "gui.c.moon_phase.waxing_crescent": "Растущий серп",
+ "gui.c.moon_phase.waxing_gibbous": "Прибывающая луна"
+}

@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "create_ltab:kings_castle", "required": false },
+    { "id": "create_ltab:thecastle", "required": false }
+  ]
+}

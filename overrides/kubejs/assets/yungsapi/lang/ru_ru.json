@@ -1,0 +1,4 @@
+{
+ "dataPack.yungsapi.locate_replacer.description": "Скрывает заменённые ванильные структуры от модов, определяющих местоположение структур.",
+ "dataPack.yungsapi.locate_replacer.name": "Заменённые ванильные структуры YUNG's API"
+}

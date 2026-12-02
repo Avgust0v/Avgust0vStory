@@ -1,0 +1,19 @@
+{
+ "item.create_things_and_misc.brass_knife": "Латунный нож",
+ "item.create_things_and_misc.copper_knife": "Медный нож",
+ "item.create_things_and_misc.zinc_knife": "Цинковый нож",
+ "item.create_things_and_misc.spout_gun": "Ружьё-дозатор",
+ "item.create_things_and_misc.spout_gun_chocolate": "Ружьё-дозатор",
+ "item.create_things_and_misc.spout_gun_honey": "Ружьё-дозатор",
+ "item.create_things_and_misc.spout_gun_lava": "Ружьё-дозатор",
+ "item.create_things_and_misc.spout_gun_slime": "Ружьё-дозатор",
+ "item.create_things_and_misc.spout_gun_water": "Ружьё-дозатор",
+ "item.create_things_and_misc.stoup_gun_water": "Ружьё-дозатор",
+ "item.create_things_and_misc.sticky_boots_boots": "Липкие ботинки",
+ "item.create_things_and_misc.blaze_ballon_fire": "Пушка огненных шаров",
+ "item.create_things_and_misc.mending_rune": "Руна починки",
+ "item.create_things_and_misc.neon_tube": "Неоновая трубка",
+ "item.create_addon.spout_gun": "Ружьё-дозатор",
+ "item.create_addon.spout_gun_lava": "Ружьё-дозатор",
+ "item.create_addon.stoup_gun_water": "Ружьё-дозатор"
+}

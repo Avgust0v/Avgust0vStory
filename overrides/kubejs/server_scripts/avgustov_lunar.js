@@ -63,8 +63,12 @@ EntityEvents.death(function (e) {
   if (lunKind === 'blood' && ent.isPlayer()) { delete lunSurvivors[ent.username]; return; }
   if (lunKind !== 'blood' && lunKind !== 'super') return;
   try {
-    var atk = e.source.getEntity();
-    if (atk == null || !atk.isPlayer() || !lunInOverworld(atk)) return;
+    // 1.3.2: DamageSource.getEntity() is not visible to KubeJS scripts (TypeError on the live server); getActual() is its KubeJS name
+    var atk = null;
+    try { atk = e.source.getActual(); } catch (x) {}
+    if (atk == null) try { atk = e.source.getEntity(); } catch (x) {}
+    // 1.4.0 (audit A11): deployers (FakePlayer) do not count
+    if (atk == null || !atk.isPlayer() || atk instanceof Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer') || !lunInOverworld(atk)) return;
     var type = String(LUN_EntityType.getKey(ent.getType()));
     if (lunKind === 'blood' && ent.isMonster()) lunCount(atk, 'lun_blood_kills', 20, 'blood_hunt');
     if (lunKind === 'super' && /slime/.test(type) && !/magma/.test(type)) lunCount(atk, 'lun_slimes', 8, 'slime_moon');

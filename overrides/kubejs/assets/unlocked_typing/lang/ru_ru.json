@@ -27,5 +27,6 @@
  "unlocked_typing.formatting.strikethrough": "Зачёркнутый",
  "unlocked_typing.formatting.underline": "Подчёркнутый",
  "unlocked_typing.formatting.italic": "Курсив",
- "unlocked_typing.formatting.reset": "Сброс"
+ "unlocked_typing.formatting.reset": "Сброс",
+ "unlocked_typing.preformattedTextTitle": "Исходный текст с «§»:"
 }

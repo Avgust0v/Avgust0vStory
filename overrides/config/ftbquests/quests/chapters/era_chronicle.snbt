@@ -88,7 +88,7 @@
 				}
 			]
 			x: 2.0d
-			y: 0.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["4C9138ED290F5D61", "66ED7F7448F796FE"]
@@ -121,7 +121,7 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["136D243046ECF770", "21255BCC44ED797D"]
@@ -160,8 +160,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
-			y: -1.25d
+			x: 4.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["1208C18957072236", "78B5B9A254BDDA39"]
@@ -169,6 +169,7 @@
 				id: "minecraft:prismarine_bricks"
 			}
 			id: "6D0EBADDF753515D"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "2AE985603007912C"
@@ -191,8 +192,8 @@
 					type: "structure"
 				}
 			]
-			x: 8.0d
-			y: -1.25d
+			x: 6.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6D0EBADDF753515D", "465941E135A689AB"]
@@ -231,8 +232,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: -1.25d
+			x: 8.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6C2B55B818AC4F67", "37C7E988DD06B6B3"]
@@ -240,6 +241,7 @@
 				id: "minecraft:blast_furnace"
 			}
 			id: "5080490B94FDC787"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "5D251B197B569ED0"
@@ -262,7 +264,7 @@
 					type: "structure"
 				}
 			]
-			x: 12.0d
+			x: 10.0d
 			y: -2.5d
 		}
 		{
@@ -302,7 +304,7 @@
 					type: "advancement"
 				}
 			]
-			x: 14.0d
+			x: 12.0d
 			y: -2.5d
 		}
 		{
@@ -335,7 +337,7 @@
 					type: "advancement"
 				}
 			]
-			x: 16.0d
+			x: 14.0d
 			y: -2.5d
 		}
 		{
@@ -368,8 +370,8 @@
 					type: "advancement"
 				}
 			]
-			x: 18.0d
-			y: -1.25d
+			x: 16.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["672FF7EFC7AFD2A5", "5DAF564C963FD05E"]
@@ -401,8 +403,8 @@
 					type: "advancement"
 				}
 			]
-			x: 20.0d
-			y: -1.25d
+			x: 18.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["16BD5124B9B1A7B0", "141E0EDDF78B547B"]
@@ -425,8 +427,8 @@
 					type: "dimension"
 				}
 			]
-			x: 22.0d
-			y: -1.25d
+			x: 20.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["69D2D4983CD65590"]
@@ -467,8 +469,8 @@
 					type: "dimension"
 				}
 			]
-			x: 24.0d
-			y: -1.25d
+			x: 22.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["136D243046ECF770", "6ECC7C838BBEE14E"]
@@ -503,7 +505,7 @@
 				}
 			]
 			x: 6.0d
-			y: 0.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["1208C18957072236", "5DAF564C963FD05E"]
@@ -537,8 +539,8 @@
 					type: "advancement"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 6.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["6D0EBADDF753515D", "49C8E1C2CB9DF78F"]
@@ -572,8 +574,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 8.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["337D7CB8797BD211", "49C8E1C2CB9DF78F"]
@@ -607,8 +609,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 10.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["6C2B55B818AC4F67", "5DAF564C963FD05E"]
@@ -642,8 +644,8 @@
 					type: "advancement"
 				}
 			]
-			x: 12.0d
-			y: -1.25d
+			x: 10.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["6ECC7C838BBEE14E", "1208C18957072236"]
@@ -652,6 +654,7 @@
 			}
 			id: "1DBA801D2FF722F8"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "194F87261D641DFF"
@@ -668,8 +671,8 @@
 					value: 1L
 				}
 			]
-			x: 8.0d
-			y: -2.5d
+			x: 6.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["07049344D99E519F", "49C8E1C2CB9DF78F"]
@@ -703,8 +706,8 @@
 					type: "advancement"
 				}
 			]
-			x: 16.0d
-			y: -1.25d
+			x: 14.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["4CE27C1BF38E94F4", "5DAF564C963FD05E"]
@@ -738,8 +741,8 @@
 					type: "advancement"
 				}
 			]
-			x: 18.0d
-			y: -2.5d
+			x: 16.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["283EB5A9AD5C1061", "789ADDE7463B48C8", "337D7CB8797BD211", "2E6AC0A4D2018FAC", "582020A541AB5D80", "3AD3A6725655B6D0", "672FF7EFC7AFD2A5", "16BD5124B9B1A7B0", "35534A134624A5B2"]
@@ -774,7 +777,7 @@
 					type: "advancement"
 				}
 			]
-			x: 26.0d
+			x: 24.0d
 			y: 0.0d
 		}
 		{
@@ -807,8 +810,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 18.0d
-			y: -3.75d
+			x: 16.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["64F9716A95B4C4F9"]
@@ -1020,7 +1023,7 @@
 				}
 			]
 			x: 2.0d
-			y: -1.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["64F9716A95B4C4F9"]
@@ -1029,6 +1032,7 @@
 			}
 			id: "2DF99D88266E4FD7"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "50FC489D4B96EB5F"
@@ -1115,7 +1119,7 @@
 				}
 			]
 			x: 6.0d
-			y: 1.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0B3E8C1A9FDC0C43"]
@@ -1155,7 +1159,7 @@
 				}
 			]
 			x: 8.0d
-			y: 1.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["382EC0DD56E92FE4"]
@@ -1197,7 +1201,43 @@
 				}
 			]
 			x: 10.0d
-			y: 1.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4C9138ED290F5D61"]
+			icon: {
+				id: "exposure:camera"
+			}
+			id: "3D0568F9348CB0F2"
+			optional: true
+			rewards: [
+				{
+					id: "7C073C9579830AFE"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7E2A41A9E4F52B44"
+					item: {
+						count: 1
+						id: "exposure:camera"
+					}
+					type: "item"
+				}
+				{
+					id: "37D1A7AC57319AAD"
+					item: {
+						count: 1
+						id: "exposure:color_film"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["427CBF8A4DCC4604", "48BCF78DE9988978", "70316C8DA55A4226", "1CE654B0FE286ED8", "3EE25C32D1CB359C", "686148F36ABC3617", "2C8FF03B385BDEF7", "5D39013E81828865", "6356E223E486C0C9", "483EF1AFDC5F8771", "189164932188DE72"]
@@ -1221,8 +1261,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 14.0d
-			y: -3.75d
+			x: 12.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["054F9E2CE961B8D8", "07049344D99E519F"]
@@ -1245,8 +1285,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 16.0d
-			y: -3.75d
+			x: 14.0d
+			y: -1.25d
 		}
 	]
 	tags: ["grp_eras"]

@@ -89,6 +89,7 @@
 				id: "minecraft:nether_bricks"
 			}
 			id: "38C48BE48BF9EED8"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "77F4865EF815CDE5"
@@ -105,7 +106,7 @@
 					value: 3L
 				}
 			]
-			x: -2.0d
+			x: 2.0d
 			y: -2.5d
 		}
 		{
@@ -164,7 +165,7 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: 2.0d
 			y: -3.75d
 		}
 		{
@@ -211,8 +212,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -3.75d
+			x: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2C8F1AF81F0DCA24"]
@@ -244,8 +245,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 6.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
@@ -277,7 +278,7 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
+			x: 8.0d
 			y: 2.5d
 		}
 		{
@@ -291,6 +292,16 @@
 					id: "4756286793B4BEA1"
 					type: "xp"
 					xp: 50
+				}
+				{
+					count: 16
+					id: "1471F0B275C743F7"
+					item: {
+						count: 1
+						id: "create:golden_sheet"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [
@@ -310,8 +321,8 @@
 					type: "advancement"
 				}
 			]
-			x: 8.0d
-			y: 1.25d
+			x: 10.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["017C54E1DE685462", "3A38D7ABE34F76A9"]
@@ -328,16 +339,23 @@
 			]
 			tasks: [
 				{
-					id: "5F76920F440AB187"
+					id: "13AB034AAED63A97"
 					item: {
 						count: 1
-						id: "create:incomplete_precision_mechanism"
+						id: "create:golden_sheet"
 					}
+					optional_task: true
 					type: "item"
 				}
+				{
+					advancement: "create:precision_mechanism"
+					criterion: ""
+					id: "5F76920F440AB187"
+					type: "advancement"
+				}
 			]
-			x: 10.0d
-			y: 2.5d
+			x: 12.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
@@ -354,7 +372,6 @@
 			]
 			tasks: [
 				{
-					count: 4L
 					id: "61D843254DB09E8C"
 					item: {
 						count: 1
@@ -363,7 +380,6 @@
 					type: "item"
 				}
 				{
-					count: 2L
 					id: "745FE885C719B7FE"
 					item: {
 						count: 1
@@ -381,7 +397,7 @@
 				}
 			]
 			x: 8.0d
-			y: -1.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2C8F1AF81F0DCA24"]
@@ -413,8 +429,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: -5.0d
+			x: 6.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["6E0A417E075574BC"]
@@ -439,7 +455,7 @@
 				}
 			]
 			x: 2.0d
-			y: 5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["6E0A417E075574BC"]
@@ -473,11 +489,12 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 6.25d
+			x: 2.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
+			hide_dependency_lines: true
 			id: "0BCBB280684C68BA"
 			tasks: [
 				{
@@ -496,8 +513,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 10.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["4DD982119AD237B9"]
@@ -530,8 +547,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -2.5d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6E0A417E075574BC"]
@@ -590,7 +607,7 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
+			x: 0.0d
 			y: 7.5d
 		}
 		{
@@ -629,7 +646,7 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
+			x: 0.0d
 			y: 8.75d
 		}
 		{
@@ -660,8 +677,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 8.75d
+			x: 2.0d
+			y: 6.25d
 		}
 		{
 			dependencies: ["53BE8C9A41875B8F"]
@@ -693,8 +710,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.0d
-			y: 6.25d
+			x: 2.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
@@ -726,8 +743,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.5d
+			x: 8.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
@@ -752,8 +769,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -3.75d
+			x: 10.0d
+			y: 6.25d
 		}
 		{
 			dependencies: ["3AADC189D9D3C63C"]
@@ -777,8 +794,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 5.0d
+			x: 2.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["4DD982119AD237B9"]
@@ -810,7 +827,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 8.0d
 			y: -1.25d
 		}
 		{
@@ -846,11 +863,10 @@
 				}
 			]
 			x: 2.0d
-			y: -6.25d
+			y: -1.25d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
-			hide_dependency_lines: true
 			id: "767F7D02C450CD1F"
 			rewards: [
 				{
@@ -869,11 +885,12 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -3.75d
+			x: 4.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
+			hide_dependency_lines: true
 			id: "424855176498ACCE"
 			optional: true
 			rewards: [
@@ -902,8 +919,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.25d
+			x: 10.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
@@ -935,8 +952,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 4.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
@@ -971,7 +988,7 @@
 				}
 			]
 			x: 6.0d
-			y: -6.25d
+			y: 8.75d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
@@ -1008,8 +1025,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: -1.25d
+			x: 8.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["4DD982119AD237B9"]
@@ -1042,7 +1059,7 @@
 				}
 			]
 			x: 10.0d
-			y: -2.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
@@ -1066,8 +1083,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -2.5d
+			x: 6.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
@@ -1105,8 +1122,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 4.0d
-			y: 3.75d
+			x: 6.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
@@ -1136,8 +1153,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
-			y: -2.5d
+			x: 4.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["7EB137A15A34CA8A"]
@@ -1171,8 +1188,8 @@
 					type: "advancement"
 				}
 			]
-			x: 6.0d
-			y: -5.0d
+			x: 8.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["2741FB41F86956F1", "0D46A4828275B515"]
@@ -1202,12 +1219,11 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 2.5d
+			x: 4.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["2741FB41F86956F1"]
-			hide_dependency_lines: true
 			icon: {
 				id: "create_connected:sequenced_pulse_generator"
 			}
@@ -1246,8 +1262,8 @@
 					type: "advancement"
 				}
 			]
-			x: 8.0d
-			y: -5.0d
+			x: 6.0d
+			y: 6.25d
 		}
 		{
 			dependencies: ["63072E52E756743B"]
@@ -1271,8 +1287,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 2.5d
+			x: 10.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["017C54E1DE685462", "0C96E1CE909DE153"]
@@ -1306,8 +1322,8 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 1.25d
+			x: 12.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["53BE8C9A41875B8F"]
@@ -1331,8 +1347,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 7.5d
+			x: 2.0d
+			y: 8.75d
 		}
 		{
 			dependencies: ["22DEBD5AC32E1906"]
@@ -1367,8 +1383,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 2.5d
+			x: 14.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["4DD982119AD237B9"]
@@ -1393,7 +1409,7 @@
 				}
 			]
 			x: 10.0d
-			y: 0.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["2C8F1AF81F0DCA24", "5991EF0C713904DB"]
@@ -1417,8 +1433,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -7.5d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2C8F1AF81F0DCA24", "3A9BEC7A42E89747"]
@@ -1443,7 +1459,7 @@
 				}
 			]
 			x: 4.0d
-			y: -3.75d
+			y: -2.5d
 		}
 		{
 			dependencies: ["7F825C603FF381F6", "2C8F1AF81F0DCA24"]
@@ -1483,11 +1499,11 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -5.0d
+			x: 6.0d
+			y: -1.25d
 		}
 		{
-			dependencies: ["5ABB19465B46C3BE", "0212EF427C731405", "5DAF564C963FD05E"]
+			dependencies: ["5ABB19465B46C3BE", "5DAF564C963FD05E"]
 			id: "19AEE9552BB3EE24"
 			optional: true
 			rewards: [
@@ -1524,8 +1540,8 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: -1.25d
+			x: 8.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["09F002BF6428A02A", "22DEBD5AC32E1906", "4DD982119AD237B9"]
@@ -1539,6 +1555,14 @@
 					id: "552E6F03A6BD9EA7"
 					type: "xp"
 					xp: 150
+				}
+				{
+					id: "3DF773D41217CD98"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
 				}
 				{
 					count: 16
@@ -1585,7 +1609,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 14.0d
+			x: 16.0d
 			y: 0.0d
 		}
 	]

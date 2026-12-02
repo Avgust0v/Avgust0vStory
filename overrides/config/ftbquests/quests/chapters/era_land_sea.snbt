@@ -177,7 +177,71 @@
 				}
 			]
 			x: 6.0d
-			y: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["738D3A3801D55CBF"]
+			icon: {
+				id: "create_simulated_additions:ckbgi_2_engine"
+			}
+			id: "76741AB2DB8FDC24"
+			optional: true
+			rewards: [
+				{
+					id: "444F74DFDF8CC1B9"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2F56DF5C6A00C842"
+					item: {
+						count: 1
+						id: "create_simulated_additions:ckbgi_2_engine"
+					}
+					type: "item"
+				}
+				{
+					id: "2001B55C5F1B50FE"
+					item: {
+						count: 1
+						id: "create_simulated_additions:ckbg_mid_drive_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["76741AB2DB8FDC24"]
+			icon: {
+				id: "create_simulated_additions:ckbgv_4_engine"
+			}
+			id: "0AE76A4A1F5E5875"
+			optional: true
+			rewards: [
+				{
+					id: "6FAE7A19D9E13D08"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3782521ECB8909B4"
+					item: {
+						count: 1
+						id: "create_simulated_additions:ckbgv_4_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["49DC399AE57E1357"]
@@ -216,7 +280,7 @@
 				}
 			]
 			x: 8.0d
-			y: 1.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["49DC399AE57E1357"]
@@ -261,7 +325,7 @@
 				}
 			]
 			x: 6.0d
-			y: -2.5d
+			y: 3.75d
 		}
 		{
 			dependencies: ["1BD56EAA43EB5EBD"]
@@ -294,7 +358,7 @@
 				}
 			]
 			x: 8.0d
-			y: -3.75d
+			y: 5.0d
 		}
 		{
 			dependencies: ["62B835803C5DFED9"]
@@ -387,7 +451,7 @@
 				}
 			]
 			x: 8.0d
-			y: -1.25d
+			y: 2.5d
 		}
 	]
 	tags: ["grp_transport"]

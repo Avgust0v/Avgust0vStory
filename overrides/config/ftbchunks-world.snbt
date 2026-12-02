@@ -115,7 +115,9 @@
 		# Default will check this setting for each team
 		# Default: "check"
 		# Valid values: "check", "deny", "allow"
-		fake_players: "check"
+		# AvgustovStory 1.3.2 (30.11.2026): allow. Deployers placed by the schematicannon have no owner and act as the
+		# nameless "Deployer", so "check" (team setting off) silently cancelled their block placing in the guild's own claims.
+		fake_players: "allow"
 		
 		# Maximum time in days to keep logs of prevented fakeplayer access to a team's claims.
 		# Default: 7

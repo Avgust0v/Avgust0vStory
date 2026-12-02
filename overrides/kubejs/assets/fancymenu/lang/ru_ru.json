@@ -1,0 +1,12 @@
+{
+ "fancymenu.actions.blocks.else": "ИНАЧЕ",
+ "fancymenu.actions.blocks.else_if": "ИНАЧЕ ЕСЛИ (%s)",
+ "fancymenu.actions.blocks.for_each": "ДЛЯ КАЖДОЙ ЗАПИСИ В (%s)",
+ "fancymenu.actions.blocks.while": "ПОКА (%s)",
+ "fancymenu.overlay.debug.cpu": "§lЦП:§r %s",
+ "fancymenu.overlay.debug.memory": "§lПамять:§r %1$s (%2$s)",
+ "fancymenu.overlay.menu_bar.help.wiki": "Документация/вики FancyMenu",
+ "fancymenu.placeholders.error.text_too_long": "§c§lОШИБКА: §rТекст слишком длинный для замены заполнителей! Максимум символов: %s.",
+ "fancymenu.placeholders.pi": "§oпи §r(математика)",
+ "fancymenu.requirements.categories.gui": "Интерфейс"
+}

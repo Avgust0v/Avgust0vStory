@@ -1,0 +1,20 @@
+{
+ "block.pipeorgans.bassoon_extension": "Удлинитель фагота",
+ "block.pipeorgans.chamade_extension": "Удлинитель шамада",
+ "block.pipeorgans.krummhorn_extension": "Удлинитель крумгорна",
+ "block.pipeorgans.tierce_extension": "Удлинитель терции",
+ "item.pipeorgans.incomplete_bassoon": "Незавершённый фагот",
+ "pipeorgans.ponder.keyboard_relay_setup.header": "Настройка и использование клавиатурного реле",
+ "pipeorgans.ponder.keyboard_relay_setup.text_1": "Клавиатурное реле позволяет играть на органе в реальном времени с помощью MIDI-клавиатуры",
+ "pipeorgans.ponder.keyboard_relay_setup.text_2": "Настроить его можно, нажав клавишу «%s»...",
+ "pipeorgans.ponder.keyboard_relay_setup.text_3": "...затем выбрав свою MIDI-клавиатуру и нажав на значок сохранения",
+ "pipeorgans.ponder.keyboard_relay_setup.text_4": "Задать редстоуновую частоту для конкретного MIDI-канала можно, нажав ПКМ с зажатым Shift и положив предмет в нужный слот",
+ "pipeorgans.ponder.keyboard_relay_setup.text_5": "Активируйте его нажатием ПКМ",
+ "pipeorgans.ponder.keyboard_relay_setup.text_6": "Теперь все ноты, которые вы играете на MIDI-клавиатуре...",
+ "pipeorgans.ponder.keyboard_relay_setup.text_7": "...будут запускать соответствующие редстоуновые передатчики сигнала!",
+ "pipeorgans.ponder.note_link_cap.header": "Настройка нотных передатчиков с помощью планшета",
+ "pipeorgans.ponder.note_link_cap.text_1": "Как и с редстоуновыми передатчиками сигнала, с помощью планшета можно копировать настройки между нотными передатчиками",
+ "pipeorgans.ponder.note_link_cap.text_4": "Если изменять настройки нотного передатчика, держа планшет в другой руке, настройки скопируются автоматически",
+ "pipeorgans.ponder.note_link_cap.text_6": "Следующий нотный передатчик, который вы поставите с этим планшетом в руке, будет на полутон выше",
+ "pipeorgans.ponder.note_link_cap.text_9": "Либо можно присесть, чтобы следующий нотный передатчик был на полутон ниже"
+}

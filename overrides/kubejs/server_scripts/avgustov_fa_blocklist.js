@@ -10,6 +10,12 @@ const AVG_FA_BLOCKED = [
   'zombified_pig', 'zombified_rabbit', 'melon_golem', 'duck'
 ]
 
+// 1.4.0 (02.12.2026 audit A7): cancelling EntityEvents.spawned also cancels mobs loaded from disk, and for those KubeJS 2101
+// cannot tell the difference — on boottest that left ghost entities in the lookup (bird_density.js, 1.3.1). The mob is
+// now removed one tick after it joins, which is safe for fresh spawns and saved mobs alike.
 AVG_FA_BLOCKED.forEach(name => {
-  EntityEvents.spawned('earthmobsmod:' + name, event => event.cancel())
+  EntityEvents.spawned('earthmobsmod:' + name, event => {
+    const ent = event.entity
+    event.level.server.scheduleInTicks(1, () => { if (!ent.isRemoved()) ent.discard() })
+  })
 })

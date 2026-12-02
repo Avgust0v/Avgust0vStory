@@ -1,0 +1,11 @@
+{
+ "death.attack.cbc_equally_opposite.cannon_blast_burn": "%1$s сгорел дотла",
+ "death.attack.cbc_equally_opposite.cannon_blast_gas": "%1$s оказался не в том месте",
+ "death.attack.cbc_equally_opposite.cannon_blast_shock": "%1$s не выдержал избыточного давления",
+ "force_group.cbc_equally_opposite.impact": "Удар",
+ "force_group.cbc_equally_opposite.impact.desc": "Импульс от попадания снарядов Create Big Cannons в подуровень.",
+ "force_group.cbc_equally_opposite.recoil": "Отдача",
+ "force_group.cbc_equally_opposite.recoil.desc": "Импульс от выстрелов оружия Create Big Cannons с подуровня.",
+ "gamerule.cannonBlastDamage": "Урон от пушечного выброса",
+ "gamerule.cannonBlastDamage.description": "Могут ли газовые струи и ударные волны у дульного среза пушки напрямую наносить урон существам или поджигать их. Воздействие на существ и подуровни сохраняется, даже если значение false."
+}

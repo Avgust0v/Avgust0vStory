@@ -90,7 +90,8 @@ EntityEvents.death(function (e) {
   try {
     var m = e.entity; if (!m || !m.persistentData || !m.persistentData.getBoolean('avElite')) return;
     var killer = null; try { killer = e.source.getPlayer(); } catch (x) {}
-    if (!killer) return;
+    // 1.4.0 (audit A11): a Create deployer is a FakePlayer and farmed elite rewards with no player around
+    if (!killer || killer instanceof Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer')) return;
     var lvl = Math.max(1, Math.min(4, m.persistentData.getInt('avZone')));
     var pos = m.getX().toFixed(2) + ' ' + (m.getY() + 0.5).toFixed(2) + ' ' + m.getZ().toFixed(2);
     e.server.runCommandSilent('execute in minecraft:overworld run summon minecraft:experience_orb ' + pos + ' {Value:' + (8 * lvl) + '}');

@@ -353,6 +353,7 @@
 				id: "minecraft:trial_spawner"
 			}
 			id: "4C3524EDA359F682"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "06CA49655D509A9C"
@@ -464,6 +465,7 @@
 				id: "minecraft:nether_bricks"
 			}
 			id: "7D9ACB82381CA35B"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "2167BEEB792AAA1B"
@@ -507,6 +509,7 @@
 				id: "minecraft:gilded_blackstone"
 			}
 			id: "649777B977AB5A64"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "1B7644414D4E313B"
@@ -563,6 +566,7 @@
 				id: "minecraft:ender_eye"
 			}
 			id: "2689AE7493FD8B7D"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "2BDC2FA8544F965B"
@@ -613,6 +617,7 @@
 				id: "minecraft:elytra"
 			}
 			id: "69BD03EE3F98CBF1"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "7D4EA36EE28E3DAD"
@@ -655,6 +660,7 @@
 				id: "minecraft:sculk_shrieker"
 			}
 			id: "2E5781E0AB6080EC"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "368B61610764FB88"
@@ -722,6 +728,7 @@
 				id: "minecraft:prismarine_bricks"
 			}
 			id: "3155C400BA0020AF"
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "1550840DC916C23D"
@@ -772,6 +779,7 @@
 			}
 			id: "5DCF5F177B22169F"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "50456A81B6413645"
@@ -879,6 +887,7 @@
 			}
 			id: "35046B73B8850B23"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "629CC9F085413EC3"
@@ -904,6 +913,7 @@
 			}
 			id: "0860A224B4B7D61B"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "2C326B4F5F452D10"
@@ -929,6 +939,7 @@
 			}
 			id: "56E18D619505984F"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "01D6ABE355794A50"
@@ -954,6 +965,7 @@
 			}
 			id: "4073A19A4CE19B6C"
 			optional: true
+			progression_mode: "flexible"
 			rewards: [
 				{
 					id: "0DE5E68F00A266C2"

@@ -153,6 +153,16 @@
 					type: "xp"
 					xp: 80
 				}
+				{
+					count: 4
+					id: "7320BFFD20540301"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -238,6 +248,16 @@
 					id: "4B5CF635487179DF"
 					type: "xp"
 					xp: 60
+				}
+				{
+					count: 6
+					id: "6458899F97F04068"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [
@@ -357,6 +377,16 @@
 					id: "42792B9D23501F47"
 					type: "xp"
 					xp: 80
+				}
+				{
+					count: 8
+					id: "169831845F387D8A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [
@@ -832,7 +862,7 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["65AB2D5985F2AF66", "079ADB71CC3BAE2D", "2271B5353B3A159A"]
+			dependencies: ["65AB2D5985F2AF66", "079ADB71CC3BAE2D", "2271B5353B3A159A", "7F492D888B9BF134"]
 			hide_dependency_lines: true
 			icon: {
 				id: "tfmg:steel_casing"
@@ -843,6 +873,14 @@
 					id: "7AD1A561FBF827F8"
 					type: "xp"
 					xp: 300
+				}
+				{
+					id: "214C1DA99E437D2C"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
 				}
 				{
 					count: 4
