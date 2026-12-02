@@ -18,10 +18,9 @@ ServerEvents.recipes(event => {
   // Create Metalwork (audit 19.11): 90 mB molten iron + coal in a heated mixer gave 90 mB molten TFMG steel, which TFMG
   // casts into ingots, i.e. steel in the brass era without the blast furnace.
   event.remove({ id: 'createmetalwork:mixing/alloying/molten_steel_from_molten_iron_from_tfmg' })
-  // 1:1 conversions so each mod's own steel items still work in its own recipes
-  event.shapeless('createbigcannons:steel_ingot', ['tfmg:steel_ingot']).id('avgustovmc:steel/tfmg_to_cbc')
+  // 1:1 conversions back to TFMG steel for old items. 03.12: the TFMG -> CBC / Gunsmithing direction is gone — every recipe
+  // takes #c:ingots/steel now (avgustov_ore_unify.js), and one TFMG ingot in the grid gave three different items.
   event.shapeless('tfmg:steel_ingot', ['createbigcannons:steel_ingot']).id('avgustovmc:steel/cbc_to_tfmg')
-  event.shapeless('cgs:steel_ingot', ['tfmg:steel_ingot']).id('avgustovmc:steel/tfmg_to_cgs')
   event.shapeless('tfmg:steel_ingot', ['cgs:steel_ingot']).id('avgustovmc:steel/cgs_to_tfmg')
 
   // ---------- era 2: brass (needs a Blaze Burner -> Nether trip) ----------

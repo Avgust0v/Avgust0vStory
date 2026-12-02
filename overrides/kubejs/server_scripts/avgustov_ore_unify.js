@@ -26,10 +26,24 @@ var AVU_UNIFY = [
   ['c:plates/industrial_iron', 'createdeco:industrial_iron_sheet', ['createcasing:industrial_iron_sheet']],
   ['c:dusts/sulfur', 'cgs:sulfur', ['create_mf:sulfur', 'tfmg:sulfur_dust']],
   ['c:dusts/saltpeter', 'cgs:niter', ['tfmg:nitrate_dust']],
+  // 1.4.0 (03.12.2026, tools/recipe_health.js): the same 3x3 grid made a TFMG block or nugget or another mod's one, and nine
+  // steel nuggets made Epic Knights steel instead of TFMG steel (quests ask for TFMG steel). Steel scrap of Big Cannons stays.
+  ['c:ingots/steel', 'tfmg:steel_ingot', ['magistuarmory:steel_ingot', 'cgs:steel_ingot', 'createbigcannons:steel_ingot']],
+  ['c:nuggets/steel', 'tfmg:steel_nugget', ['magistuarmory:steel_nugget', 'cgs:steel_nugget']],
+  ['c:storage_blocks/steel', 'tfmg:steel_block', ['createbigcannons:steel_block', 'cgs:steel_block']],
+  ['c:storage_blocks/lead', 'tfmg:lead_block', ['cgs:lead_block']],
+  ['c:nuggets/lead', 'tfmg:lead_nugget', ['cgs:lead_nugget']],
+  ['c:storage_blocks/nickel', 'tfmg:nickel_block', ['creatingspace:nickel_block']],
+  ['c:nuggets/nickel', 'tfmg:nickel_nugget', ['creatingspace:nickel_nugget']],
+  ['c:storage_blocks/aluminum', 'tfmg:aluminum_block', ['creatingspace:aluminum_block']],
+  ['c:storage_blocks/cast_iron', 'tfmg:cast_iron_block', ['createbigcannons:cast_iron_block']],
+  ['c:nuggets/cast_iron', 'tfmg:cast_iron_nugget', ['createbigcannons:cast_iron_nugget']],
 ];
 
 ServerEvents.tags('item', event => {
   event.add('c:dusts/sulfur', 'create_mf:sulfur')
+  // 1.4.0: every replaced item is in its tag, so the old items in chests keep working where the recipe now asks for the tag
+  AVU_UNIFY.forEach(function (u) { u[2].forEach(function (other) { event.add(u[0], other) }) })
 })
 
 ServerEvents.recipes(event => {

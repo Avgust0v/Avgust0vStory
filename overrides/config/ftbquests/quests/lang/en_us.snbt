@@ -784,6 +784,10 @@
 		"§6How it works:§r Right-click a Create block to rotate it around the clicked face; sneak + right-click picks it up instantly. The wrench also flips a Mechanical Pump's arrow and a funnel, removes extra shafts from a belt and relocates assembled minecart and train contraptions.",
 		" ",
 		"§6Why:§r a misplaced block never needs breaking: machines are fixed in seconds.",
+		" ",
+		"",
+		" ",
+		"A golden sheet without a press: the Diesel Generators hammer (recipe and use in JEI), or come back once you have a mechanical press.",
 	]
 	chapter.4FD73A25E2DD2973.title: "&#B5B5B5Era 1. Andesite&r"
 	chapter.4FD73A25E2DD2973.subtitle: "Kinetics: wheels, millstones, presses, belts and the first moving machines."
@@ -1012,7 +1016,7 @@
 	]
 	quest.3FFA51A73031CEC3.title: "Rose Quartz"
 	quest.3FFA51A73031CEC3.quest_desc: [
-		"Quartz plus redstone in a mixer, then polished with sandpaper. Before the Nether quartz comes from diorite: a millstone grinds it into quartz (one block in ten), crushing wheels do better. Chests in structures also hold quartz. Redstone is washed out of gravel.",
+		"Quartz plus redstone in a mixer, then polished with sandpaper. Before the Nether quartz comes from diorite: a millstone grinds it into quartz (one block in ten), crushing wheels do better. Chests in structures also hold quartz. Redstone comes from ore: 4 tubes need 32.",
 		" ",
 		"",
 		" ",
@@ -1509,6 +1513,10 @@
 		"§6How it works:§r Place the two wheels one empty block apart on parallel axes and spin them towards each other so the top pulls inwards. Throw items on top or feed a Chute: the wheels take a whole stack at once and the output falls out below: put a Belt, Chute or chest there. Each wheel costs 8 su per RPM, so a pair at 128 RPM takes 2048 su. They also do every Millstone recipe.",
 		" ",
 		"§6Why:§r crushing ore (an ore block gives 1.75 crushed ore, a raw ore block 9) with experience and by-product metals, Cinder Flour, Powdered Obsidian, sand from gravel.",
+		" ",
+		"",
+		" ",
+		"Crushing wheels are made on a mechanical crafter.",
 	]
 	quest.3AADC189D9D3C63C.title: "Blaze Cake"
 	quest.3AADC189D9D3C63C.quest_desc: [
@@ -1547,6 +1555,10 @@
 	quest.53BE8C9A41875B8F.title: "Blaze Enchanter"
 	quest.53BE8C9A41875B8F.quest_desc: [
 		"A blaze burner fed with liquid XP enchants items on a belt — chosen enchantments, no randomness.",
+		" ",
+		"",
+		" ",
+		"The enchanter is made on a smithing table: Blaze Upgrade Smithing Template + blaze burner + enchanting table. The first template is found in Nether fortress and bastion chests, then it can be copied.",
 	]
 	quest.5373F9D80574BB87.title: "Blaze Forger"
 	quest.5373F9D80574BB87.quest_desc: [
@@ -1583,6 +1595,10 @@
 		"§6How it works:§r Right-click a ghast with the empty andesite chunk loader to capture it. Place the loader and give it rotation: while it spins, the chunk stays loaded; when rotation stops, the chunk unloads.",
 		" ",
 		"§6Why:§r your factory keeps running while you are away. Server rule: one static loader per player (see A Lag-Free Server).",
+		" ",
+		"",
+		" ",
+		"The loader itself is made on a mechanical crafter.",
 	]
 	quest.424855176498ACCE.title: "Goggle Helmet"
 	quest.424855176498ACCE.quest_desc: [
@@ -1836,12 +1852,15 @@
 	]
 	quest.0E5275852E2AAD12.title: "Energiser"
 	quest.0E5275852E2AAD12.quest_desc: [
-		"New Age: charges items with energy. Charged iron becomes magnetite. In AvgustovStory it needs a C&A capacitor.",
+		"New Age: charges items with energy. It charges iron and gold and needs both power and rotation: connect a generator and wires. In AvgustovStory it needs a C&A capacitor.",
 	]
 	quest.6354043329D0CFB6.title: "Magnetite"
+	quest.6354043329D0CFB6.quest_desc: [
+		"Magnetite is not crafted: it is an ore (magnetite) found in the Overworld from Y −20 to 60.",
+	]
 	quest.2DACD5528C14659D.title: "Generator Coils"
 	quest.2DACD5528C14659D.quest_desc: [
-		"Magnets spinning next to coils make a lot of energy: the New Age generator outclasses the C&A alternator.",
+		"The generator coil itself spins while the magnets stand still around it; carbon brushes take the power off, without them it gives nothing. It makes a lot of energy: the New Age generator outclasses the C&A alternator.",
 	]
 	quest.5A9546D215D8FE04.title: "New Age Motor"
 	quest.51CED7BB65034E92.title: "Vibrant Vaults"
@@ -2141,7 +2160,7 @@
 	]
 	quest.1D7583A7568D88A9.title: "Mainline"
 	quest.1D7583A7568D88A9.quest_desc: [
-		"Ride more than 5000 blocks in one trip — a mainline linking every team base.",
+		"Leave a train seat 5000+ blocks in a straight line from where you boarded (a ring line does not count) — a mainline linking every team base.",
 	]
 	quest.7C79A52036532CCA.title: "Portal Line"
 	quest.7C79A52036532CCA.quest_desc: [
@@ -2278,7 +2297,7 @@
 	]
 	quest.551BD18276D7EA22.title: "Blast Furnace"
 	quest.551BD18276D7EA22.quest_desc: [
-		"Fireproof brick walls, iron ore and coke fed from the top. See Ponder and JEI for sizes.",
+		"The TFMG blast furnace: output, hot air hatch, fireproof brick walls and reinforcements. Hot air comes from a blast stove with an air intake (fuel: furnace gas or creosote). Put in crushed or raw iron and flux (limesand), with coke as fuel. Out comes molten steel and slag. Sizes and layout are in Ponder.",
 	]
 	quest.5DAF564C963FD05E.title: "Steel"
 	quest.5DAF564C963FD05E.quest_desc: [
@@ -2304,13 +2323,9 @@
 	quest.65AB2D5985F2AF66.quest_desc: [
 		"Steel casing is steel applied to hardened planks: the base of TFMG machines.",
 	]
-	quest.0517763710403F2C.title: "Oil Scanner"
+	quest.0517763710403F2C.title: "Finding Oil"
 	quest.0517763710403F2C.quest_desc: [
-		"Oil sits in specific chunks. The scanner shows how rich a chunk is.",
-		" ",
-		"",
-		" ",
-		"Where the Predecessors pumped oil can be seen at their old rig (the Oil Rig quest in Dungeons).",
+		"TFMG oil lies in deposits underground. The surface scanner shows chunks with oil; the pumpjack goes above the deposit. (The Diesel Generators scanner looks for its own, different oil.)",
 	]
 	quest.6301E49FA9901CE0.title: "Pumpjack"
 	quest.6301E49FA9901CE0.quest_desc: [
@@ -2335,10 +2350,18 @@
 	quest.7D3924CA3CBB831F.title: "Plastic"
 	quest.7D3924CA3CBB831F.quest_desc: [
 		"Plastic sheets are cast from molten plastic; JEI shows the chain from distillation products. Circuit boards need plastic.",
+		" ",
+		"",
+		" ",
+		"Plastic, sulfuric acid and circuit etching are done in a chemical vat with an industrial mixer (the Chemical Vat and Industrial Mixer quests).",
 	]
 	quest.4664BA7269053B79.title: "Circuit Board"
 	quest.4664BA7269053B79.quest_desc: [
 		"Needed for TFMG engines and for the rocket controls.",
+		" ",
+		"",
+		" ",
+		"The board needs aluminium (electrolysis), electrolysis needs TFMG power, the generator needs a magnet. The first magnet without a voltmeter: lightning striking a magnetic alloy ingot (a lightning rod in a storm).",
 	]
 	quest.485F971FBE660B5F.title: "Aluminum"
 	quest.485F971FBE660B5F.quest_desc: [
@@ -2445,7 +2468,7 @@
 		" ",
 		"§6Explorer's Compass:§r Burning Arena (L_Ender's Cataclysm 1.21.1).",
 	]
-	quest.55CA5B20172A1007.title: "Ignitium"
+	quest.55CA5B20172A1007.title: "Ignitium Ingot"
 	quest.55CA5B20172A1007.quest_desc: [
 		"Needed for the netherite jetpack.",
 	]
@@ -2469,7 +2492,7 @@
 		" ",
 		"§6Explorer's Compass:§r Ancient Factory (L_Ender's Cataclysm 1.21.1).",
 	]
-	quest.7D8C648876D1BE98.title: "Witherite"
+	quest.7D8C648876D1BE98.title: "Witherite Ingot"
 	quest.7D8C648876D1BE98.quest_desc: [
 		"Needed for the Ore Excavation netherite drill.",
 	]
@@ -2563,6 +2586,10 @@
 	quest.09E687E6EA4026B2.title: "Orbit"
 	quest.09E687E6EA4026B2.quest_desc: [
 		"Fly the rocket into Earth orbit. Page 11 of the Chronicle of the Predecessors pays the reward for the first orbit.",
+		" ",
+		"",
+		" ",
+		"The rocket needs propellant: oxygen with methane or oxygen with hydrogen (hydrogen from water electrolysis in the mechanical electrolyzer). Without propellant and thrust it will not lift off; New Age nuclear fuel has nothing to do with it.",
 	]
 	quest.575ACA00F378EEF2.title: "The Moon"
 	quest.575ACA00F378EEF2.quest_desc: [
@@ -3094,7 +3121,7 @@
 	]
 	quest.20EB8AD3B1B3707C.title: "Cheese"
 	quest.20EB8AD3B1B3707C.quest_desc: [
-		"A cheese wheel matures lying on the floor. Patience.",
+		"Flaxen cheese ferments only in a warm keg: put a heat source next to it. Then pour it onto honeycomb into an unripe cheese wheel, which ripens standing in the world. Patience.",
 	]
 	quest.43D611D20E2A63F0.title: "Pizza"
 	quest.074D90F0E7FFECC4.title: "Steel-Toe Stout"
@@ -3104,6 +3131,9 @@
 		"Create Winery: a press crushes grapes into pomace, and the must ages in a wine cellar.",
 	]
 	quest.2C853FA06D9AD647.title: "Wine"
+	quest.2C853FA06D9AD647.quest_desc: [
+		"Cabernet comes from red grapes, chardonnay from white ones: white grape bushes grow in the world too.",
+	]
 	quest.236A0C858978A01B.title: "Champagne"
 	quest.462956A8435D5420.title: "Chocolate Factory"
 	quest.462956A8435D5420.quest_desc: [
@@ -3995,6 +4025,10 @@
 		"",
 		" ",
 		"Numismatics coins come from exchange contracts, quests and trade between guilds. Everyone standing within 64 blocks when a structure guardian falls gets a guardian token: Ignis, the Leviathan, the Night Lich, Cornelia and others. The Wither, the Warden and the Ender Dragon give no tokens.",
+		" ",
+		"",
+		" ",
+		"Everyone gets a guardian token for the first victory over each kind of boss. Beating the same boss again gives none.",
 	]
 	quest.480B44A735ED345E.title: "Bottled Experience"
 	quest.480B44A735ED345E.quest_desc: [

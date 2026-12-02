@@ -313,7 +313,7 @@
 					id: "7479A00751B68BAE"
 					item: {
 						count: 1
-						id: "createdieselgenerators:oil_scanner"
+						id: "tfmg:surface_scanner"
 					}
 					type: "item"
 				}
@@ -425,7 +425,7 @@
 					id: "5EA478F2A397A4B1"
 					item: {
 						count: 1
-						id: "createdieselgenerators:diesel_bucket"
+						id: "tfmg:diesel_bucket"
 					}
 					type: "item"
 				}
