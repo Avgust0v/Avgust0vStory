@@ -1414,6 +1414,371 @@
 		}
 		{
 			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "5020F74098913D6C"
+			invisible: true
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0EB9426D334E8A2D"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "10188B284F47BD2D"
+					type: "checkmark"
+				}
+			]
+			x: -12.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7FFD99F0CED01858", "5020F74098913D6C", "2C45B3F8E422CA06"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "7B9FDF085DD006CA"
+			rewards: [
+				{
+					id: "486B998618B26DC4"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 3
+					id: "4C4D6AC000DA862D"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "18BE735190705C51"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "642FA28DA454223C"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 8L
+					id: "137C1B0CD1AAB40F"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "1C9AA2277E448B02"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "082900FE2BB57A8A"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "brewinandchewin:beer"
+			}
+			id: "433F2F9D7E430980"
+			invisible: true
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6090C7CE6B2A7C3B"
+					item: {
+						count: 1
+						id: "brewinandchewin:beer"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4D95B5DF618AE377"
+					type: "checkmark"
+				}
+			]
+			x: -13.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7FFD99F0CED01858", "433F2F9D7E430980", "2C45B3F8E422CA06"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "6BABDE088632B856"
+			rewards: [
+				{
+					id: "32162E4644D893D3"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 3
+					id: "4F776D2DAC77A022"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "36E064683757AEF8"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 16L
+					id: "6D3631E3E6D10D9D"
+					item: {
+						count: 1
+						id: "brewinandchewin:beer"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "63DD904E4804942A"
+					item: {
+						count: 1
+						id: "create_confectionery:bar_of_black_chocolate"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 32L
+					id: "18B7B534E6842CC7"
+					item: {
+						count: 1
+						id: "create:brass_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "aeronautics:andesite_propeller"
+			}
+			id: "4BAFD02D2E65D145"
+			invisible: true
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2AA21CD2A043EBC1"
+					item: {
+						count: 1
+						id: "aeronautics:andesite_propeller"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "40253AB89B9464F1"
+					type: "checkmark"
+				}
+			]
+			x: -8.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7FFD99F0CED01858", "4BAFD02D2E65D145", "6FD4BA8DC7693A80"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "5186C071A5D34B99"
+			rewards: [
+				{
+					id: "74E598D7A29129BC"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 3
+					id: "253A085624132DDE"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "326C1A8771F79885"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 4L
+					id: "41FA115BAE0AAABD"
+					item: {
+						count: 1
+						id: "aeronautics:andesite_propeller"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "70977CAC1D4EA3A2"
+					item: {
+						count: 1
+						id: "create_submarine:floater"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 2L
+					id: "721DE032BDBA0948"
+					item: {
+						count: 1
+						id: "simulated:steering_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:track"
+			}
+			id: "6D00BC0BCC39F1B6"
+			invisible: true
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "19B791D504DA2504"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "03D1D20CA1309564"
+					type: "checkmark"
+				}
+			]
+			x: -9.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7FFD99F0CED01858", "6D00BC0BCC39F1B6", "358D0659205DAC79"]
+			hide_dependency_lines: true
+			hide_until_deps_complete: true
+			id: "11E2727632FDEF33"
+			rewards: [
+				{
+					id: "7B80665EB9932257"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 3
+					id: "2B18DE6D98C0E381"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+				{
+					id: "4E93E87345A2D79C"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: true
+					count: 128L
+					id: "7D41B40EE7E6DE83"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 16L
+					id: "168DC7A6D74D1655"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 4L
+					id: "7B864F4AFF3C97B9"
+					item: {
+						count: 1
+						id: "farmersdelight:shepherds_pie"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
 				id: "creatingspace:rocket_engine"
 			}
 			id: "51A2C4F03EAFD787"
@@ -1434,8 +1799,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -12.0d
-			y: 9.0d
+			x: -10.0d
+			y: 10.0d
 		}
 		{
 			dependencies: ["7FFD99F0CED01858", "51A2C4F03EAFD787", "1C133A562A6AA6C2"]

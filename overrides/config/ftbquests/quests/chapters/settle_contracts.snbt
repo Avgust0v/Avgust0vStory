@@ -47,6 +47,7 @@
 		{
 			can_repeat: true
 			dependencies: ["75B148B996AF893A"]
+			hide_dependency_lines: true
 			id: "5E28C409D5CB0441"
 			rewards: [
 				{
@@ -76,12 +77,13 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -3.0d
+			x: 4.0d
+			y: 1.25d
 		}
 		{
 			can_repeat: true
 			dependencies: ["75B148B996AF893A"]
+			hide_dependency_lines: true
 			id: "0C8ACC1CD809AC57"
 			rewards: [
 				{
@@ -118,8 +120,8 @@
 					type: "item"
 				}
 			]
-			x: 1.5d
-			y: -2.75d
+			x: 0.0d
+			y: -3.75d
 		}
 		{
 			can_repeat: true
@@ -153,8 +155,8 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
-			y: -1.75d
+			x: -2.0d
+			y: -3.75d
 		}
 		{
 			can_repeat: true
@@ -187,8 +189,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: -0.25d
+			x: 2.0d
+			y: -1.25d
 		}
 		{
 			can_repeat: true
@@ -221,8 +223,8 @@
 					type: "item"
 				}
 			]
-			x: 3.0d
-			y: 1.0d
+			x: -2.0d
+			y: 1.25d
 		}
 		{
 			can_repeat: true
@@ -265,11 +267,12 @@
 				}
 			]
 			x: 2.0d
-			y: 2.25d
+			y: 0.0d
 		}
 		{
 			can_repeat: true
 			dependencies: ["75B148B996AF893A", "462956A8435D5420"]
+			hide_dependency_lines: true
 			id: "48C4ACAF55EEBAC5"
 			rewards: [
 				{
@@ -299,12 +302,13 @@
 					type: "item"
 				}
 			]
-			x: 0.75d
-			y: 3.0d
+			x: 4.0d
+			y: -1.25d
 		}
 		{
 			can_repeat: true
 			dependencies: ["75B148B996AF893A", "358D0659205DAC79"]
+			hide_dependency_lines: true
 			id: "44DC490CB2DFA82B"
 			rewards: [
 				{
@@ -342,8 +346,8 @@
 					type: "item"
 				}
 			]
-			x: -0.75d
-			y: 3.0d
+			x: 4.0d
+			y: 0.0d
 		}
 		{
 			can_repeat: true
@@ -377,8 +381,8 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 2.25d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			can_repeat: true
@@ -412,8 +416,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: 1.0d
+			x: -2.0d
+			y: 0.0d
 		}
 		{
 			can_repeat: true
@@ -447,8 +451,8 @@
 					type: "item"
 				}
 			]
-			x: -3.0d
-			y: -0.25d
+			x: -2.0d
+			y: -1.25d
 		}
 		{
 			can_repeat: true
@@ -482,12 +486,13 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
-			y: -1.75d
+			x: -2.0d
+			y: 3.75d
 		}
 		{
 			can_repeat: true
 			dependencies: ["75B148B996AF893A", "4DC5ECBC76FBF9CD"]
+			hide_dependency_lines: true
 			id: "72BF7FF0C40952A5"
 			rewards: [
 				{
@@ -517,8 +522,226 @@
 					type: "item"
 				}
 			]
-			x: -1.5d
-			y: -2.75d
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["75B148B996AF893A", "2C45B3F8E422CA06"]
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "43EA8BF4AC1BB550"
+			rewards: [
+				{
+					id: "297F3A1F0B95EBEA"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "6F75460650CBB79F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "5BC64A592FADCF8D"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+				{
+					id: "2CD1132F9B7F4139"
+					item: {
+						count: 1
+						id: "create:factory_gauge"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["75B148B996AF893A"]
+			icon: {
+				id: "brewinandchewin:beer"
+			}
+			id: "3FBC1E2B76F8C83F"
+			rewards: [
+				{
+					id: "0A55BF7B9FD93505"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "73060D1E1E2EFFD4"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5B342BAD8C945CF4"
+					item: {
+						count: 1
+						id: "brewinandchewin:beer"
+					}
+					type: "item"
+				}
+				{
+					id: "4A129BE759CA448C"
+					item: {
+						count: 1
+						id: "brewinandchewin:mead"
+					}
+					type: "item"
+				}
+				{
+					id: "5E1876F8D1B5D40B"
+					item: {
+						count: 1
+						id: "brewinandchewin:vodka"
+					}
+					type: "item"
+				}
+				{
+					id: "0056B0E626A447DA"
+					item: {
+						count: 1
+						id: "create_winery:cabernet_sauvignon"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["75B148B996AF893A", "6CEC049A0BB60DFF"]
+			icon: {
+				id: "create:schedule"
+			}
+			id: "35ED024F36EC4537"
+			rewards: [
+				{
+					id: "66F6BBA4CD58064B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "2C1580FB0E8ED9D6"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "65BC824229FC88A2"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "create:conductor"
+					criterion: ""
+					id: "75DB8BD010A6305C"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["75B148B996AF893A"]
+			icon: {
+				id: "kubejs:guardian_token"
+			}
+			id: "0560FC3680536DDE"
+			rewards: [
+				{
+					id: "71E3780A3EE607F5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "4231E28BA307D7CF"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1C3CF2882065597F"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["43EA8BF4AC1BB550", "3FBC1E2B76F8C83F", "35ED024F36EC4537", "0560FC3680536DDE"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "06BBDB67E9FC4E37"
+			rewards: [
+				{
+					id: "7557C31DC15132ED"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "26A0986BECBFE78D"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "36D2C0507BBDCE46"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
 		}
 	]
 	tags: ["grp_settle"]

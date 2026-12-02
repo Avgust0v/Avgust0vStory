@@ -174,6 +174,26 @@
 					}
 					type: "item"
 				}
+				{
+					count: 16
+					id: "6D5719792E37D8BD"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_ingot"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 2
+					id: "53CE2CC8A9B2A34C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
 			]
 			shape: "octagon"
 			tasks: [
@@ -373,6 +393,26 @@
 					type: "xp"
 					xp: 250
 				}
+				{
+					count: 16
+					id: "6DB0D9212B01A6D0"
+					item: {
+						count: 1
+						id: "create:golden_sheet"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 2
+					id: "17D7279283A4D440"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
 			]
 			shape: "octagon"
 			tasks: [
@@ -483,6 +523,26 @@
 					id: "623C208CDED1C22B"
 					type: "xp"
 					xp: 300
+				}
+				{
+					count: 16
+					id: "1E59AB0627ED89E1"
+					item: {
+						count: 1
+						id: "create:golden_sheet"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 2
+					id: "183B7CF0352239AB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			shape: "octagon"

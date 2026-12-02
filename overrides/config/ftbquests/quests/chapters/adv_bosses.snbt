@@ -502,6 +502,26 @@
 					type: "item"
 				}
 				{
+					count: 8
+					id: "2A49C22DBFDD3646"
+					item: {
+						count: 1
+						id: "create:sturdy_sheet"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 3
+					id: "5C4953650FE80F58"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
 					id: "34DDA968E05B8A66"
 					table_id: 6423647953419172593L
 					type: "choice"
@@ -540,6 +560,26 @@
 						count: 1
 						id: "minecraft:golden_apple"
 					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "024A301CBFE9FF26"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_ingot"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 2
+					id: "7C4D9613C21BF68E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -601,6 +641,26 @@
 					id: "28499A205D548726"
 					type: "xp"
 					xp: 700
+				}
+				{
+					count: 8
+					id: "08A5A4F0533DC00B"
+					item: {
+						count: 1
+						id: "create:sturdy_sheet"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 3
+					id: "40D5E4462FC13D96"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
 				}
 				{
 					id: "021B6CE084F66DE9"
@@ -794,6 +854,26 @@
 					id: "563BB986A1ADD023"
 					type: "xp"
 					xp: 500
+				}
+				{
+					count: 16
+					id: "755D72F48A9CFFC7"
+					item: {
+						count: 1
+						id: "create:golden_sheet"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4726957E20B57F28"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
 				}
 				{
 					id: "6A427BBB05657C29"

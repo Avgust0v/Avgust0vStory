@@ -25,5 +25,9 @@ var RATIBOR_ORDERS = [
   {"key":"ro_circuit","tier":3,"id":"49EB1B96A03D4497","gate":"6EDC875BF533F7E3","era":"4664BA7269053B79","ru":"Печатные платы"},
   {"key":"ro_netherite","tier":3,"id":"0CA1365B9E5A05C7","gate":"0D8AE9498936170D","era":"6596D173AF641EF6","ru":"Незерит"},
   {"key":"ro_moon","tier":3,"id":"1F968B8169E5D631","gate":"75DEFBA09E84CA73","era":"1C133A562A6AA6C2","ru":"Лунный камень"},
+  {"key":"ro_g_expedition","tier":3,"id":"7B9FDF085DD006CA","gate":"5020F74098913D6C","era":"2C45B3F8E422CA06","ru":"Снарядить экспедицию"},
+  {"key":"ro_g_fair","tier":3,"id":"6BABDE088632B856","gate":"433F2F9D7E430980","era":"2C45B3F8E422CA06","ru":"Ярмарка у вокзала"},
+  {"key":"ro_g_fleet","tier":3,"id":"5186C071A5D34B99","gate":"4BAFD02D2E65D145","era":"6FD4BA8DC7693A80","ru":"Флот для Ратибора"},
+  {"key":"ro_g_line","tier":3,"id":"11E2727632FDEF33","gate":"6D00BC0BCC39F1B6","era":"358D0659205DAC79","ru":"Новая ветка"},
   {"key":"ro_engine","tier":3,"id":"58C10040443352A2","gate":"51A2C4F03EAFD787","era":"1C133A562A6AA6C2","ru":"Ракетный двигатель"}
 ];

@@ -1882,6 +1882,10 @@
 	quest.260BE6FE99990291.quest_desc: [
 		"Packagers PSI Compat: the packager now works with the portable storage interface. Put a packager next to the interface at a station and packages load into the train or ship by themselves and unload at the other end. Tick the task when the first package arrives.",
 	]
+	quest.562DB64608EB8C16.title: "Power on the Road"
+	quest.562DB64608EB8C16.quest_desc: [
+		"Power is good because it goes where there is no water and no wind: into a mine, to a station, to a far store. Run the wires and start an electric motor at least 64 blocks from the generator, then tick the task.",
+	]
 	quest.712D3B93F8B17C38.title: "The Guild Post"
 	quest.712D3B93F8B17C38.quest_desc: [
 		"Give each of the four a frogport, each with their own address. Tick the task when everyone has received at least one package from the shared store.",
@@ -2287,6 +2291,10 @@
 	quest.0517763710403F2C.title: "Oil Scanner"
 	quest.0517763710403F2C.quest_desc: [
 		"Oil sits in specific chunks. The scanner shows how rich a chunk is.",
+		" ",
+		"",
+		" ",
+		"Where the Predecessors pumped oil can be seen at their old rig (the Oil Rig quest in Dungeons).",
 	]
 	quest.6301E49FA9901CE0.title: "Pumpjack"
 	quest.6301E49FA9901CE0.quest_desc: [
@@ -3545,6 +3553,26 @@
 	quest.72BF7FF0C40952A5.quest_desc: [
 		"The gate batteries need a stock.",
 	]
+	quest.43EA8BF4AC1BB550.title: "The Mechanics' Workshop"
+	quest.43EA8BF4AC1BB550.quest_desc: [
+		"Agree who runs which workshop: each of the four has a lane. The mechanic keeps the assembly line going: sixteen precision mechanisms and a factory gauge.",
+	]
+	quest.3FBC1E2B76F8C83F.title: "The Cooks' Workshop"
+	quest.3FBC1E2B76F8C83F.quest_desc: [
+		"The cook feeds the guild and keeps the diet going: five food groups give Strength and Resistance, and the tavern needs drinks. Four different drinks show the kitchen runs.",
+	]
+	quest.35ED024F36EC4537.title: "The Pilots' Workshop"
+	quest.35ED024F36EC4537.quest_desc: [
+		"The pilot lays the routes: a train on a schedule, a ship to a lair, mail between bases. Run a train on a schedule.",
+	]
+	quest.0560FC3680536DDE.title: "The Hunters' Workshop"
+	quest.0560FC3680536DDE.quest_desc: [
+		"The hunter goes after the guardians and brings back tokens: the Shop sells totems, Mending and templates for them. Two tokens in hand and the workshop runs.",
+	]
+	quest.06BBDB67E9FC4E37.title: "Every Guild Workshop"
+	quest.06BBDB67E9FC4E37.quest_desc: [
+		"Four workshops, one guild. That is how the First Guild meant it: each is the best at their own, and together more than the sum.",
+	]
 	chapter.6AC229FA60BF18CA.title: "&#E9C46ARatibor's Orders&r"
 	chapter.6AC229FA60BF18CA.subtitle: "Four orders a week, one per tier. New ones every Monday."
 	quest.7FFD99F0CED01858.title: "The Order Board"
@@ -3844,6 +3872,58 @@
 	quest.1F968B8169E5D631.quest_subtitle: "Order of the week · Grand Order"
 	quest.1F968B8169E5D631.quest_desc: [
 		"I want Moon tiles in the workshop. Yes, it is a whim. Yes, I pay a crown.",
+		" ",
+		"",
+		" ",
+		"§7Hand in before Monday 00:00 Moscow time.§r",
+	]
+	quest.5020F74098913D6C.title: "Order of the week: Equip an Expedition"
+	quest.5020F74098913D6C.quest_desc: [
+		"Order board helper quest: unlocks this week's order.",
+	]
+	quest.7B9FDF085DD006CA.title: "Grand Order: Equip an Expedition"
+	quest.7B9FDF085DD006CA.quest_subtitle: "Order of the week · Grand Order"
+	quest.7B9FDF085DD006CA.quest_desc: [
+		"An expedition to the old workshops: food for a week, mechanisms for repairs, carrots for the horses and a token to show the guardians we are not new to this. Kitchen, workshop and hunters, each their part.",
+		" ",
+		"",
+		" ",
+		"§7Hand in before Monday 00:00 Moscow time.§r",
+	]
+	quest.433F2F9D7E430980.title: "Order of the week: A Fair by the Station"
+	quest.433F2F9D7E430980.quest_desc: [
+		"Order board helper quest: unlocks this week's order.",
+	]
+	quest.6BABDE088632B856.title: "Grand Order: A Fair by the Station"
+	quest.6BABDE088632B856.quest_subtitle: "Order of the week · Grand Order"
+	quest.6BABDE088632B856.quest_desc: [
+		"A fair: beer for the tavern, chocolate for the children and brass for the carousels. If a carousel does not turn, there was not enough brass.",
+		" ",
+		"",
+		" ",
+		"§7Hand in before Monday 00:00 Moscow time.§r",
+	]
+	quest.4BAFD02D2E65D145.title: "Order of the week: A Fleet for Ratibor"
+	quest.4BAFD02D2E65D145.quest_desc: [
+		"Order board helper quest: unlocks this week's order.",
+	]
+	quest.5186C071A5D34B99.title: "Grand Order: A Fleet for Ratibor"
+	quest.5186C071A5D34B99.quest_subtitle: "Order of the week · Grand Order"
+	quest.5186C071A5D34B99.quest_desc: [
+		"I am old, but I want to fly on a ship again. Propellers, floats and two steering wheels: one is a spare, just in case.",
+		" ",
+		"",
+		" ",
+		"§7Hand in before Monday 00:00 Moscow time.§r",
+	]
+	quest.6D00BC0BCC39F1B6.title: "Order of the week: A New Branch Line"
+	quest.6D00BC0BCC39F1B6.quest_desc: [
+		"Order board helper quest: unlocks this week's order.",
+	]
+	quest.11E2727632FDEF33.title: "Grand Order: A New Branch Line"
+	quest.11E2727632FDEF33.quest_subtitle: "Order of the week · Grand Order"
+	quest.11E2727632FDEF33.quest_desc: [
+		"A new branch to the quarry: track, depot casings and pies for the track crew. Without pies the crew lays no track, tested.",
 		" ",
 		"",
 		" ",
