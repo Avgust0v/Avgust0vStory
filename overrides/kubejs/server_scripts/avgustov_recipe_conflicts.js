@@ -37,4 +37,9 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'createbigcannons:steel_scrap' })
   event.remove({ id: 'create_connected:crafting/kinetics/item_silo_from_conversion' })
   event.shapeless('create_connected:item_silo', ['create:item_vault', 'create:shaft']).id(id('item_silo'))
+  // the last three (03.12): one grid, two blocks inside one mod — the second block keeps only the stonecutter
+  event.remove({ id: 'unusualend:gloopslate_recipe' })
+  event.stonecutting('unusualend:gloopslate', 'unusualend:gloopstone').id(id('gloopslate'))
+  event.remove({ id: 'unusualend:gneiss_pillar_via_crafting' })
+  event.remove({ id: 'create_connected:crafting/palettes/copycat_step_from_conversion' })
 })
