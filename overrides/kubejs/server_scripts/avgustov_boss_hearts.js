@@ -21,7 +21,8 @@ const AV_BH_CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag');
 function avbhName(ent, id) {
   try {
     if (ent.hasCustomName()) return { text: String(ent.getCustomName().getString()), color: 'yellow' };
-    return { translate: String(ent.getType().getDescriptionId()), fallback: id, color: 'yellow' };
+    // KubeJS's getType() returns the id string (the vanilla method is renamed), so the key is built from the id
+    return { translate: 'entity.' + String(id).replace(':', '.'), fallback: id, color: 'yellow' };
   } catch (x) { return { text: id, color: 'yellow' }; }
 }
 

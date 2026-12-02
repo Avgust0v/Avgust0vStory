@@ -300,7 +300,7 @@ EntityEvents.death(function (e) {
     // 1.4.0 (audit E7): the attacker's name is a translatable component, so the chat shows it in Russian, not as the
     // server's English getString()
     var nameC = { text: atkName, color: 'gray', italic: true };
-    try { if (atk != null && !atk.isPlayer() && !atk.hasCustomName()) nameC = { translate: String(atk.getType().getDescriptionId()), fallback: atkName, color: 'gray', italic: true }; } catch (x) {}
+    try { if (atk != null && !atk.isPlayer() && !atk.hasCustomName()) nameC = { translate: 'entity.' + atkId.replace(':', '.'), fallback: atkName, color: 'gray', italic: true }; } catch (x) {}
     var parts = [{ text: '✎ ', color: 'dark_gray' }];
     line.replace(/%s/g, n).split(/%[bk]/).forEach(function (seg, ix) { if (ix > 0) parts.push(nameC); if (seg) parts.push({ text: seg, color: 'gray', italic: true }); });
     var msg = JSON.stringify(parts);

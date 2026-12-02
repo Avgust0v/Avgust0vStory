@@ -13,11 +13,14 @@ function avplList(pd, uuid) {
   var k = 'avpl_' + uuid;
   return pd.contains(k) ? String(pd.getString(k)).split(';').filter(function (x) { return x.length > 0; }) : [];
 }
+// 1.4.0 review: a loader in an unloaded chunk counts as standing (reading the block would load the chunk on the main thread)
+const AVPL_POS = Java.loadClass('net.minecraft.core.BlockPos');
 function avplStanding(server, entry) {
   var a = entry.split(' ');
   var level = null;
   server.getAllLevels().forEach(function (l) { if (String(l.dimension) === a[0]) level = l; });
   if (level == null) return false;
+  if (!level.isLoaded(new AVPL_POS(Number(a[1]), Number(a[2]), Number(a[3])))) return true;
   return AVPL_IDS[String(level.getBlock(Number(a[1]), Number(a[2]), Number(a[3])).id)] === 1;
 }
 
@@ -25,21 +28,27 @@ BlockEvents.placed(function (e) {
   var id = String(e.block.id);
   if (AVPL_IDS[id] !== 1) return;
   var p = e.player;
-  if (p == null || !p.isPlayer() || p.isFake() || p.isCreative()) return;
+  // 1.4.0 review: e.cancel() works by throwing KubeJS's EventExit, which a JS catch swallows — so the decision is made in
+  // the try and the cancel happens after it (as in avgustov_bird_density.js). Deployers (FakePlayer) cannot place loaders.
+  if (p == null) return;
+  if (p instanceof Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer')) { e.cancel(); return; }
+  if (!p.isPlayer() || p.isCreative()) return;
+  var deny = null;
   try {
     var s = p.server, pd = s.persistentData, uuid = String(p.uuid);
     var here = String(e.block.level.dimension) + ' ' + e.block.x + ' ' + e.block.y + ' ' + e.block.z;
     var list = avplList(pd, uuid).filter(function (x) { return x !== here && avplStanding(s, x); });
     if (list.length >= AVPL_LIMIT) {
-      e.cancel();
+      deny = list[0];
       var w = list[0].split(' ');
       s.runCommandSilent('tellraw ' + p.username + ' ' + JSON.stringify([
         { text: 'Загрузчик чанков на земле — один на игрока. ', color: 'gold' },
         { text: 'Ваш уже стоит: ' + w[1] + ' ' + w[2] + ' ' + w[3] + ' (' + w[0].replace('minecraft:', '') + '). ', color: 'yellow' },
         { text: 'Сломайте его, чтобы поставить здесь. На поездах и машинах ограничения нет.', color: 'gray' }]));
-      return;
+    } else {
+      list.push(here);
+      pd.putString('avpl_' + uuid, list.join(';'));
     }
-    list.push(here);
-    pd.putString('avpl_' + uuid, list.join(';'));
   } catch (err) { console.error('[chunk-loader-limit] ' + p.username + ' at ' + e.block.pos + ': ' + err); }
+  if (deny != null) e.cancel();
 });

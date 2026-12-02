@@ -1525,6 +1525,7 @@
 		{
 			dependencies: ["4150C56EE4F70F6C"]
 			id: "38FA369CC3B7EB77"
+			optional: true
 			rewards: [
 				{
 					id: "315B8B1A5F74DDB3"
@@ -1532,6 +1533,7 @@
 					xp: 40
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "02997A4998AC4C58"

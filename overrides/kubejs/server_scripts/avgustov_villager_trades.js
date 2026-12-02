@@ -57,3 +57,22 @@ ItemEvents.entityInteracted(function (e) {
     if (n > 0) console.info('[villager-trades] ' + n + ' offer(s) of a villager at ' + Math.round(t.x) + ' ' + Math.round(t.y) + ' ' + Math.round(t.z) + ' converted');
   } catch (err) { console.error('[villager-trades] villager offers: ' + err); }
 });
+
+// 1.4.0 review (03.12): Trade Cycling rerolls an unused villager's offers inside the open trade screen, without a new
+// right-click — a librarian could be rolled to Mending and sold at the vanilla price. Every 10 ticks an open trade screen
+// is checked; if it holds an offer to convert, the offers are fixed and the screen closed (reopening shows the new prices).
+const AVVT_Menu = Java.loadClass('net.minecraft.world.inventory.MerchantMenu');
+PlayerEvents.tick(function (e) {
+  var p = e.player;
+  if (p.tickCount % 10 !== 0) return;
+  var menu = p.containerMenu;
+  if (!(menu instanceof AVVT_Menu)) return;
+  var n = 0;
+  try {
+    var offers = menu.getOffers();
+    for (var i = 0; i < offers.size(); i++) { var o = avvtConvert(offers.get(i)); if (o != null) { offers.set(i, o); n++; } }
+  } catch (err) { console.error('[villager-trades] open screen: ' + err); return; }
+  if (n === 0) return;
+  p.closeContainer();
+  p.server.runCommandSilent('tellraw ' + p.username + ' ' + JSON.stringify({ text: 'Сделки жителя пересчитаны — откройте торговлю снова.', color: 'gray', italic: true }));
+});

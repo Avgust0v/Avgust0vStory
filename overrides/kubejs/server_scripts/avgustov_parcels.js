@@ -11,8 +11,13 @@ const AVPC_EVERY_MS = 2 * 3600 * 1000, AVPC_EXPIRE_MS = 72 * 3600 * 1000, AVPC_M
 const AVPC_HM = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types');
 const AVPC_POS = Java.loadClass('net.minecraft.core.BlockPos');
 
+// once per player and parcel (server persistentData avpc_wp = the uuids that already have it); the dimension comes from
+// 'execute in' (review 03.12: FTB Chunks 2101.1.24 takes no trailing dimension argument)
 function avpcWaypoint(s, p, x, z) {
-  s.runCommandSilent('execute as ' + p.username + ' run ftbchunks waypoint add "Посылка Предтеч" ' + x + ' 80 ' + z + ' minecraft:overworld');
+  var pd = s.persistentData, got = pd.contains('avpc_wp') ? String(pd.getString('avpc_wp')) : '', id = String(p.uuid);
+  if (got.indexOf(id) >= 0) return;
+  s.runCommandSilent('execute in minecraft:overworld as ' + p.username + ' run ftbchunks waypoint add "Посылка Предтеч" ' + x + ' 80 ' + z);
+  pd.putString('avpc_wp', got + id + ';');
 }
 function avpcTell(s, p, x, z, fresh) {
   var d = Math.round(Math.sqrt(Math.pow(p.x - x, 2) + Math.pow(p.z - z, 2)));
@@ -35,7 +40,7 @@ function avpcCreate(s) {
     s.players.forEach(function (q) { if (Math.pow(q.x - x, 2) + Math.pow(q.z - z, 2) < 300 * 300) near = true; });
     if (near) continue;
     var pd = s.persistentData;
-    pd.putString('avpc_at', x + ' ' + z); pd.putLong('avpc_since', Date.now()); pd.putBoolean('avpc_placed', false);
+    pd.putString('avpc_at', x + ' ' + z); pd.putLong('avpc_since', Date.now()); pd.putBoolean('avpc_placed', false); pd.putString('avpc_wp', '');
     s.players.forEach(function (q) { avpcWaypoint(s, q, x, z); avpcTell(s, q, x, z, true); });
     console.info('[parcels] announced at ' + x + ' ' + z + ' (near ' + p.username + ')');
     return x + ' ' + z;
@@ -56,11 +61,15 @@ function avpcPlace(s, x, z) {
 
 ServerEvents.tick(function (e) {
   var s = e.server;
-  if (s.tickCount % 600 !== 0 || s.players.size() === 0) return;
+  // placement and finding are checked every second (review 03.12: a player who opened the barrel and flew off within the
+  // old 30 s step was never counted); announcing and expiry every 30 s
+  if (s.tickCount % 20 !== 0 || s.players.size() === 0) return;
+  var slow = s.tickCount % 600 === 0;
   try {
     var pd = s.persistentData, now = Date.now();
     if (!pd.contains('avpc_next')) pd.putLong('avpc_next', now + AVPC_EVERY_MS);
     if (!pd.contains('avpc_at') || String(pd.getString('avpc_at')) === '') {
+      if (!slow) return;
       // only online time counts: if nobody was on, the timer is pushed forward by the gap
       var last = pd.contains('avpc_seen') ? pd.getLong('avpc_seen') : now;
       if (now - last > 120000) pd.putLong('avpc_next', pd.getLong('avpc_next') + (now - last));
@@ -68,14 +77,14 @@ ServerEvents.tick(function (e) {
       if (now >= pd.getLong('avpc_next')) avpcCreate(s);
       return;
     }
-    pd.putLong('avpc_seen', now);
+    if (slow) pd.putLong('avpc_seen', now);
     var at = String(pd.getString('avpc_at')).split(' '), x = Number(at[0]), z = Number(at[1]);
     var close = null;
     s.players.forEach(function (p) {
       if (String(p.level.dimension) !== 'minecraft:overworld') return;
       var d2 = Math.pow(p.x - x, 2) + Math.pow(p.z - z, 2);
       if (!pd.getBoolean('avpc_placed') && d2 < 48 * 48) close = p;
-      if (pd.getBoolean('avpc_placed') && d2 < 6 * 6) close = p;
+      if (pd.getBoolean('avpc_placed') && d2 < 8 * 8) close = p;
     });
     if (!pd.getBoolean('avpc_placed')) {
       if (close != null && avpcPlace(s, x, z)) pd.putBoolean('avpc_placed', true);
@@ -86,7 +95,7 @@ ServerEvents.tick(function (e) {
       pd.putString('avpc_at', ''); pd.putLong('avpc_next', now + AVPC_EVERY_MS);
       return;
     }
-    if (now - pd.getLong('avpc_since') > AVPC_EXPIRE_MS) {
+    if (slow && now - pd.getLong('avpc_since') > AVPC_EXPIRE_MS) {
       console.info('[parcels] withdrawn after 72 h at ' + x + ' ' + z);
       pd.putString('avpc_at', ''); pd.putLong('avpc_next', now + AVPC_EVERY_MS);
     }

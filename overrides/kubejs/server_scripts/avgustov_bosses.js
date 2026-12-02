@@ -189,7 +189,9 @@ NativeEvents.onEvent(AVBS_Incoming, function (e) {
   if (b.dps && (gun || rapid)) {
     // 1.3.2: getStringUUID() is not visible to KubeJS (threw on the Void Blossom); the uuid property is.
     var key = String(victim.uuid) + (attacker ? String(attacker.uuid) : 'world') + (rapid ? 'c' : '');
-    amount = avbsCap(key, Number(avbsLevel(victim).getTime()), rapid ? 2 * b.dps : b.dps, amount);
+    // review 03.12: this event comes before the invulnerability-frame check; a hit the boss's i-frames will drop must not
+    // use up the window, so during i-frames vanilla decides and nothing is recorded
+    if (!(victim.invulnerableTime > 10)) amount = avbsCap(key, Number(avbsLevel(victim).getTime()), rapid ? 2 * b.dps : b.dps, amount);
   }
   if (amount !== e.getAmount()) e.setAmount(amount);
  } catch (err) { avbsOops('damage', err); }

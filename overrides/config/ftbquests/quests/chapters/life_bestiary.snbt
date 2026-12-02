@@ -562,7 +562,7 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["1F76C6E74D4BC47E", "0FE63BEC8FE0FB9E", "1D1B7F599AF0A561"]
+			dependencies: ["1F76C6E74D4BC47E", "1D1B7F599AF0A561"]
 			icon: {
 				id: "create:mechanical_harvester"
 			}

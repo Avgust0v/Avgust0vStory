@@ -92,7 +92,8 @@ Object.keys(AV_PAGE_WAYPOINTS).forEach(function (id) {
     var dim = String(finder.level.dimension);
     var name = JSON.stringify(AV_PAGE_WAYPOINTS[id]);
     members.forEach(function (p) {
-      e.server.runCommandSilent('execute as ' + p.username + ' run ftbchunks waypoint add ' + name + ' ' + pos.x + ' ' + pos.y + ' ' + pos.z + ' ' + dim);
+      // 1.4.0 review: the dimension is set with 'execute in' (FTB Chunks 2101.1.24 does not take it as a trailing argument)
+      e.server.runCommandSilent('execute in ' + dim + ' as ' + p.username + ' run ftbchunks waypoint add ' + name + ' ' + pos.x + ' ' + pos.y + ' ' + pos.z);
       e.server.runCommandSilent('tellraw ' + p.username + ' ' + JSON.stringify({ text: 'На карте отмечено место: ' + AV_PAGE_WAYPOINTS[id], color: 'aqua' }));
     });
   });
