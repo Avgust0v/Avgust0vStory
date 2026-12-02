@@ -526,7 +526,7 @@
 			y: 3.75d
 		}
 		{
-			dependencies: ["75B148B996AF893A", "2C45B3F8E422CA06"]
+			dependencies: ["75B148B996AF893A", "2C45B3F8E422CA06", "2A794F41BE8008BD"]
 			icon: {
 				id: "create:precision_mechanism"
 			}

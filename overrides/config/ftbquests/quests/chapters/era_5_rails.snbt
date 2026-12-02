@@ -1029,6 +1029,7 @@
 				id: "create:steam_engine"
 			}
 			id: "53C4296266FA3507"
+			optional: true
 			rewards: [
 				{
 					id: "26D7E2B2274FC81D"
@@ -1036,6 +1037,7 @@
 					xp: 120
 				}
 			]
+			shape: "diamond"
 			tasks: [
 				{
 					id: "188E830DE661853E"

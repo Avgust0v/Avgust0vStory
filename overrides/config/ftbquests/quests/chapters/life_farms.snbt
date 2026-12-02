@@ -44,7 +44,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["57DC511E55D14451", "6ECC7C838BBEE14E"]
+			dependencies: ["57DC511E55D14451", "6ECC7C838BBEE14E", "6E0A417E075574BC"]
 			icon: {
 				id: "legendarysurvivaloverhaul:purified_water_bottle"
 			}

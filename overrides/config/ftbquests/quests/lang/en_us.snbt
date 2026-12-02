@@ -701,6 +701,10 @@
 	quest.4CC5DAA24F887D91.title: "The First Night"
 	quest.4CC5DAA24F887D91.quest_desc: [
 		"Make a bed and sleep through the night. On the server half of the players is enough.",
+		" ",
+		"",
+		" ",
+		"With Better Days every sleeper speeds up the night: the more of you sleep, the sooner it is morning.",
 	]
 	quest.3A3959929D0FE561.title: "Flint Knife"
 	quest.3A3959929D0FE561.quest_desc: [
@@ -724,6 +728,10 @@
 	quest.44A2090750D5E53E.title: "Zinc"
 	quest.44A2090750D5E53E.quest_desc: [
 		"Zinc ore has grey-green specks, mostly at Y 0–70. Later, zinc and copper make brass.",
+		" ",
+		"",
+		" ",
+		"Zinc is spread evenly from −63 to 70; below zero it sits in deepslate.",
 	]
 	quest.7F31BD8C5EC8CCB6.title: "Find a Village"
 	quest.7F31BD8C5EC8CCB6.quest_desc: [
@@ -1800,6 +1808,10 @@
 		"§6How it works:§r Placed on a packager, the gauge watches its chest and restocks it from the network up to a target (hold right-click to set it). Placed on its own, it watches the whole network: connect ingredient gauges and a workshop address, and when stock runs low it sends raw materials there.",
 		" ",
 		"§6Why:§r a made-to-order factory: the network keeps a set stock of sheets, mechanisms and food by itself.",
+		" ",
+		"",
+		" ",
+		"Every gauge is a stock link plus a precision mechanism.",
 	]
 	quest.16935440BED7C1E7.title: "Fluid Packages"
 	quest.16935440BED7C1E7.quest_desc: [
@@ -1816,6 +1828,10 @@
 	quest.04395D536ED14639.title: "Rolling Mill"
 	quest.04395D536ED14639.quest_desc: [
 		"The start of Crafts & Additions: rolls ingots into rods and wire.",
+		" ",
+		"",
+		" ",
+		"Ingots roll into rods, sheets into wires.",
 	]
 	quest.4C51493BC599030A.title: "Wires"
 	quest.3E53F78D09A3DDFA.title: "Capacitor"
@@ -1904,6 +1920,10 @@
 	quest.5E3188FB1682D359.title: "Solar Heating"
 	quest.5E3188FB1682D359.quest_desc: [
 		"Solar plates heat pipes, and the heat runs a blaze burner without fuel during the day.",
+		" ",
+		"",
+		" ",
+		"Solar heat is taken by the New Age boiler heater or a Stirling engine; it does not light a blaze burner.",
 	]
 	quest.0F0FAFE8F6C8A5CD.title: "Biomass"
 	quest.0F0FAFE8F6C8A5CD.quest_desc: [
@@ -2023,6 +2043,10 @@
 		"§6How it works:§r Obsidian in Crushing Wheels gives Powdered Obsidian (and the obsidian back at 75 %). Then the sequenced assembly line JEI shows: a Spout with lava and a Mechanical Press over a Belt.",
 		" ",
 		"§6Why:§r Train Casing, and from it stations, Train Controls and bogeys.",
+		" ",
+		"",
+		" ",
+		"Assembly order: pour lava onto the powder, then press twice.",
 	]
 	quest.5F22BB0D8AF2D897.title: "Railway Casing"
 	quest.5F22BB0D8AF2D897.quest_desc: [
@@ -2282,10 +2306,18 @@
 	quest.6596D173AF641EF6.title: "Cast Iron"
 	quest.6596D173AF641EF6.quest_desc: [
 		"Iron with coal under a press over a basin. Cast iron is the frame of all TFMG heavy industry.",
+		" ",
+		"",
+		" ",
+		"Cast iron needs heat: a press over a basin with a lit blaze burner.",
 	]
 	quest.1149957716CF42A8.title: "Fireproof Brick"
 	quest.1149957716CF42A8.quest_desc: [
 		"Fireproof bricks are fired in a furnace from fireclay balls (JEI shows where the fireclay comes from). The blast furnace walls are built from them.",
+		" ",
+		"",
+		" ",
+		"Fireclay comes from underground veins in the Overworld; mining it drops the balls.",
 	]
 	quest.51D890EF63FFA68A.title: "Coke Oven"
 	quest.51D890EF63FFA68A.quest_desc: [
@@ -2558,6 +2590,10 @@
 	quest.76C9E9D3439B1365.title: "Thorium"
 	quest.76C9E9D3439B1365.quest_desc: [
 		"New Age thorium: thorium ore generates in the world, and a mixer can make it from stone, clay and water.",
+		" ",
+		"",
+		" ",
+		"The mixer does not make thorium from nothing, it multiplies it: 1 thorium + stone + clay + water = 2 thorium.",
 	]
 	quest.180F23FB6EF5DD37.title: "Overcharged Diamond"
 	quest.180F23FB6EF5DD37.quest_desc: [
@@ -2602,6 +2638,10 @@
 	quest.575ACA00F378EEF2.title: "The Moon"
 	quest.575ACA00F378EEF2.quest_desc: [
 		"Team goal: land the whole team and bring samples home for the guild: sixteen blocks of moon regolith (the Moon's top layer drops it). Bring an oxygen sealer to build a base with air. The landing itself is marked by page 12 of the Chronicle of the Predecessors.",
+		" ",
+		"",
+		" ",
+		"The air liquefier works only in the Overworld: bring oxygen to the Moon or get it by water electrolysis.",
 	]
 	quest.79E7A700C61E5553.title: "Moon Base"
 	quest.79E7A700C61E5553.quest_desc: [
@@ -2867,6 +2907,10 @@
 		"The sky starts here. A hot air burner is iron sheets, andesite alloy, redstone and a block of coal, all from the andesite era.",
 		" ",
 		"An envelope goes above it (the Hot-Air Balloon quest), and to fly it needs a physics assembler (Physics of Machines). Until then, learn to fly a paraglider: it is in World Exploration.",
+		" ",
+		"",
+		" ",
+		"The hot air burner needs a redstone signal: without it the balloon does not fill; the signal strength sets the lift.",
 	]
 	quest.465941E135A689AB.title: "Chapter IV. The Guild's Sky"
 	quest.465941E135A689AB.quest_subtitle: "A letter from Master August"
@@ -2892,6 +2936,10 @@
 		"",
 		" ",
 		"How: the envelope (wool and sticks) must be airtight: hot air fills it from the top down, and holes or blocks inside eat the volume. Lift weakens with altitude and the balloon settles where lift equals weight; change the burner's heat to change height.",
+		" ",
+		"",
+		" ",
+		"The hot air burner needs a redstone signal: without it the balloon does not fill; the signal strength sets the lift.",
 	]
 	quest.6176B327FB6967D1.title: "Head in the Clouds"
 	quest.5C0879E16AFDC9DC.title: "Aviator Goggles"
@@ -3049,6 +3097,10 @@
 		"",
 		" ",
 		"Chronicle: \"When foundries stood on every river, the water turned black. We learned to boil it and drink it bitter. Drink it clean, and do not let the rivers turn black again.\"",
+		" ",
+		"",
+		" ",
+		"The fan cooks when its stream passes through fire or lava.",
 	]
 	quest.738192A57BF3792F.title: "Canteen"
 	quest.738192A57BF3792F.quest_desc: [
@@ -3146,6 +3198,10 @@
 	quest.462956A8435D5420.title: "Chocolate Factory"
 	quest.462956A8435D5420.quest_desc: [
 		"Create Confectionery: cocoa is crushed and chocolate is mixed with heat. Hot chocolate quenches thirst.",
+		" ",
+		"",
+		" ",
+		"Cocoa is crushed by a mechanical press; chocolate in the mixer needs a heated burner.",
 	]
 	quest.25CB3685B95D775D.title: "Nuts"
 	quest.25CB3685B95D775D.quest_desc: [
@@ -3290,12 +3346,20 @@
 		"Where: blazes in Nether fortresses; fence the spawner and let a deployer fight. Gunpowder and rods also come from a mixer with blaze powder (Create Ultimate Factory, see JEI).",
 		" ",
 		"Why: blaze burners, potions, ender eyes and powder charges — before tier B3 bosses you always want a stock.",
+		" ",
+		"",
+		" ",
+		"Blaze rods come from a press over a basin compacting blaze powder; the mixer only makes gunpowder from the powder.",
 	]
 	quest.5539ED7AAC4C0048.title: "Coke Oven"
 	quest.5539ED7AAC4C0048.quest_desc: [
 		"How: the TFMG coke oven bakes coal into coke. Coal comes from mining, from haunting charcoal with a soul-fire fan, or from washing.",
 		" ",
 		"Why: the blast furnace needs coke for steel — no coke, no steel era.",
+		" ",
+		"",
+		" ",
+		"Correction: washing gives no coal — mine it, haunt charcoal or crush coal ore.",
 	]
 	quest.584FC0929BD87BA9.title: "Endless Lava"
 	quest.584FC0929BD87BA9.quest_desc: [
@@ -4698,6 +4762,10 @@
 	quest.3216571E90BBE848.title: "Nethersteel"
 	quest.3216571E90BBE848.quest_desc: [
 		"How to make: nethersteel comes from a superheated mixer: netherite scrap and a steel (or cast iron) ingot. The barrel is built from layers like the steel one.",
+		" ",
+		"",
+		" ",
+		"Nethersteel: scrap is mixed with molten steel or cast iron on superheat, then the melt is cast.",
 	]
 	task.37E2AB9E11E22E71.title: "Any item from the list"
 	quest.02EA33D7875AE63A.title: "Shot and Grapeshot"
@@ -4762,6 +4830,10 @@
 	quest.69711FBF08F72FB9.title: "Guards"
 	quest.69711FBF08F72FB9.quest_desc: [
 		"Guard Villagers: sneak and right-click a villager with a sword or crossbow to make a guard. Clerics heal guards.",
+		" ",
+		"",
+		" ",
+		"Only an unemployed villager or a nitwit becomes a guard.",
 	]
 	quest.703292B04762F4AB.title: "Dread Lamp"
 	quest.703292B04762F4AB.quest_desc: [
