@@ -86,8 +86,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: -2.5d
+			x: -2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["277DE12840B5758E"]
@@ -110,7 +110,7 @@
 				}
 			]
 			x: 2.0d
-			y: 1.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["511F2A5EA7E27314"]
@@ -133,7 +133,7 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["277DE12840B5758E"]
@@ -155,8 +155,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.0d
-			y: 0.0d
+			x: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["277DE12840B5758E"]
@@ -179,7 +179,7 @@
 				}
 			]
 			x: -2.0d
-			y: 2.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["511F2A5EA7E27314"]
@@ -202,7 +202,7 @@
 				}
 			]
 			x: 4.0d
-			y: 1.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6C64A75635356346"]
@@ -234,7 +234,7 @@
 				}
 			]
 			x: 4.0d
-			y: -5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["5C05E25AE1149DB2"]
@@ -257,7 +257,7 @@
 				}
 			]
 			x: 6.0d
-			y: -5.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["5C05E25AE1149DB2", "2741FB41F86956F1"]
@@ -287,7 +287,7 @@
 				}
 			]
 			x: 6.0d
-			y: -3.75d
+			y: -2.5d
 		}
 		{
 			dependencies: ["5C05E25AE1149DB2"]
@@ -310,7 +310,30 @@
 				}
 			]
 			x: 6.0d
-			y: -6.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["6C64A75635356346"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "5454B7C654D7B2D9"
+			rewards: [
+				{
+					id: "42A3F52C5E1668B0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "73B05B90A762AD12"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["6C64A75635356346"]
@@ -333,7 +356,7 @@
 				}
 			]
 			x: 4.0d
-			y: -3.75d
+			y: -5.0d
 		}
 		{
 			dependencies: ["277DE12840B5758E"]
@@ -356,7 +379,7 @@
 				}
 			]
 			x: 2.0d
-			y: 3.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["277DE12840B5758E"]
@@ -378,8 +401,8 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.0d
-			y: -1.25d
+			x: 0.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["277DE12840B5758E"]
@@ -401,8 +424,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 2.5d
+			x: 2.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["277DE12840B5758E"]
@@ -424,7 +447,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.0d
+			x: -2.0d
 			y: -1.25d
 		}
 		{
@@ -448,7 +471,7 @@
 				}
 			]
 			x: 2.0d
-			y: 0.0d
+			y: -1.25d
 		}
 	]
 	tags: ["grp_eras"]

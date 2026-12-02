@@ -6,7 +6,7 @@
 	#config.spawn.spawn_egg_tab.tooltip
 	spawn_egg_tab = false
 	#config.spawn.unbreakable_locked_chests.tooltip
-	unbreakable_locked_chests = true
+	unbreakable_locked_chests = false
 	#config.spawn.fly_particle_mode.tooltip
 	#Allowed Values: BATCH, INDIVIDUAL
 	fly_particle_mode = "INDIVIDUAL"

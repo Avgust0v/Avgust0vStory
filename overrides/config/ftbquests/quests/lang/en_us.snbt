@@ -128,6 +128,22 @@
 		" ",
 		"Netherite is made only in a superheated mixer: 4 scrap + 2 gold + 2 steel. Epic Knights gothic and kastenbrust plate upgrade to netherite on the smithing table keeping their enchantments, knight plate becomes Maximilian.",
 	]
+	quest.5454B7C654D7B2D9.title: "What Is New in 1.4.0"
+	quest.5454B7C654D7B2D9.quest_desc: [
+		"§6New mods:§r Simulated Additions engines, ship camera, Extra Gauges logic, packages onto trains, cardboard air mail, pocket bank, Exposure cameras, Let The Adventure Begin structures (only in unexplored land).",
+		" ",
+		"",
+		" ",
+		"§6Quests:§r Sequenced Assembly counts by the advancement, a guardian token for era finales, ship and train expeditions, Guild Workshops, the Invoker now lives in the Labyrinth, hints on summoning bosses.",
+		" ",
+		"",
+		" ",
+		"§6Economy:§r Ratibor pays three times more and picks orders by your era, Grand Orders for four, new Shop goods, Predecessor parcels.",
+		" ",
+		"",
+		" ",
+		"§6Balance:§r bosses account for the diet, villagers sell no diamond armour, one ground chunk loader per player.",
+	]
 	quest.2DE62F1ABB789DC9.title: "Predecessor Parcels"
 	quest.2DE62F1ABB789DC9.quest_desc: [
 		"While you play, about every two hours a Predecessor parcel appears 600-1500 blocks from one of you: coordinates in the chat, a \"Посылка Предтеч\" waypoint on the map. Look for the signal smoke: the barrel holds coins, brass-era materials and sometimes a guardian token. A parcel nobody finds within three days is taken back and a new one appears.",
