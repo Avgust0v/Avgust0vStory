@@ -25,14 +25,13 @@ ServerEvents.recipes(event => {
   // furnace makes molten iron instead; the Metalwork bridge molten iron + coal -> steel in a mixer was removed on purpose
   // (avgustovmc_progression.js, steel in the brass era), and the remaining vat routes need an industrial mixer or
   // electrode holders, which are made of steel. TFMG's own blast furnace steel comes back under our ids (same JSON as
-  // in the TFMG 1.3.3a jar); Metalwork's molten iron from the same inputs goes (molten iron still melts in a heated mixer).
+  // in the TFMG 1.3.3a jar; its iron-dust variant is left out: the tag is empty here and TFMG itself loads it only when filled); Metalwork's molten iron from the same inputs goes (molten iron still melts in a heated mixer).
   const IB = (name, input, time, air, steel, slag, gas) => event.custom({ type: 'tfmg:industrial_blasting', hot_air_usage: air,
     ingredients: [input, { tag: 'tfmg:flux' }], processing_time: time,
     results: [{ amount: steel, id: 'tfmg:molten_steel' }, { amount: slag, id: 'tfmg:molten_slag' }, { amount: gas, id: 'tfmg:furnace_gas' }] })
     .id('avgustov:tfmg/industrial_blasting/' + name)
   IB('steel', { item: 'create:crushed_raw_iron' }, 400, 20, 90, 80, 200)
   IB('steel_from_raw_iron', { tag: 'c:raw_materials/iron' }, 800, 40, 180, 160, 200)
-  IB('steel_from_dust', { tag: 'c:dusts/iron' }, 400, 20, 90, 80, 20)
   event.remove({ id: 'createmetalwork:tfmg/industrial_blasting/iron' })
   event.remove({ id: 'createmetalwork:tfmg/industrial_blasting/iron_from_raw' })
 })

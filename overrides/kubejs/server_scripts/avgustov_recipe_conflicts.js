@@ -11,7 +11,7 @@
 // - A steel ingot alone made TFMG nuggets or Big Cannons steel scrap: the scrap recipe goes.
 // - An item vault alone turned into a vault component (Create Stuff & Additions), a vertical vault (Vibrant Vaults) or an
 //   item silo (Create Connected); a fluid tank alone into a small filling tank or a fluid vessel. The Stuff & Additions
-//   parts take an iron / copper sheet, the silo a shaft; the vertical vault and the vessel keep the one-item conversion.
+//   parts take an iron sheet / a fluid pipe (a copper sheet clashed with Create Casing, review 03.12), the silo a shaft; the vertical vault and the vessel keep the one-item conversion.
 ServerEvents.recipes(event => {
   const id = s => 'avgustov:conflicts/' + s
   event.remove({ id: 'magistuarmory:wood_heatershield' })
@@ -31,7 +31,7 @@ ServerEvents.recipes(event => {
   event.remove({ id: 'create_sa:vault_component_recipe' })
   event.shapeless('create_sa:vault_component', ['create:item_vault', '#c:plates/iron']).id(id('vault_component'))
   event.remove({ id: 'create_sa:small_filling_tank_recipe' })
-  event.shapeless('create_sa:small_filling_tank', ['create:fluid_tank', '#c:plates/copper']).id(id('small_filling_tank'))
+  event.shapeless('create_sa:small_filling_tank', ['create:fluid_tank', 'create:fluid_pipe']).id(id('small_filling_tank'))
   // a steel ingot alone made 9 TFMG nuggets or 9 Big Cannons steel scrap; the scrap only ever turns back into steel, so its
   // recipe from an ingot goes (scrap found in the world still makes an ingot)
   event.remove({ id: 'createbigcannons:steel_scrap' })

@@ -5,7 +5,8 @@
 // a Sable ship (a sub-level under the feet) faster than 8 blocks/s — so walking a parked deck does not count. Jumps over
 // 120 blocks in a second are teleports and are skipped.
 // - av_km (hall of fame board, km travelled) and persistentData avj_m (metres);
-// - every full km: 1 sprocket (Numismatics), at most 6 an hour per player, so the economy is not flooded;
+// - every full km: 1 sprocket (Numismatics), at most 6 an hour per player, so the economy is not flooded (counted in 30 s
+//   windows that must really get somewhere, see below);
 // - 10, 50 and 200 km: advancements avgustov:journey/km10|km50|km200 (hidden, granted here) for the explore quests.
 var AVJ_MAX = 120, AVJ_RIDE = 6, AVJ_SHIP = 8, AVJ_CAP = 6, AVJ_MILES = [10, 50, 200];
 var AVJ_API = null;
@@ -28,6 +29,36 @@ ServerEvents.loaded(function (e) {
 });
 
 var AVJ_ERR = 0;
+// review 03.12: a seat on a spinning contraption (carousel) or a boat circling on blue ice moved 15-30 blocks/s without going
+// anywhere. Travel is therefore collected in 30 s windows (avj_pend) and counts only when the straight displacement from
+// the window start (avj_ax/avj_az) is at least half of it; a circle of radius r never moves more than 2r. Sprockets that do
+// not fit into a full inventory are owed (avj_owe) and paid when there is room.
+function avjPay(p, pd) {
+  var owe = pd.getInt('avj_owe');
+  if (owe > 0 && p.inventory.getFreeSlot() >= 0) { p.give(Item.of('numismatics:sprocket', owe)); pd.putInt('avj_owe', 0); }
+}
+function avjCommit(p, pd, add) {
+  var m0 = pd.contains('avj_m') ? pd.getDouble('avj_m') : 0, m = m0 + add;
+  pd.putDouble('avj_m', m);
+  var k0 = Math.floor(m0 / 1000), k = Math.floor(m / 1000);
+  if (k === k0) return;
+  var s = p.server, name = p.username;
+  s.runCommandSilent('scoreboard players set ' + name + ' av_km ' + k);
+  // pay: 1 sprocket per km, at most AVJ_CAP an hour
+  var hour = Math.floor(Date.now() / 3600000), paid = pd.getInt('avj_hp');
+  if (pd.getLong('avj_h') !== hour) { pd.putLong('avj_h', hour); paid = 0; }
+  var coins = Math.max(0, Math.min(k - k0, AVJ_CAP - paid));
+  if (coins > 0) { pd.putInt('avj_hp', paid + coins); pd.putInt('avj_owe', pd.getInt('avj_owe') + coins); }
+  s.runCommandSilent('title ' + name + ' actionbar ' + JSON.stringify([{ text: '⚓ Судовой журнал: ', color: 'gold' }, { text: k + ' км', color: 'yellow' },
+    { text: coins > 0 ? ' (+' + coins + ' шестерён' + (coins === 1 ? 'ка)' : 'ки)') : '', color: 'gray' }]));
+  AVJ_MILES.forEach(function (n) {
+    if (k0 < n && k >= n) {
+      s.runCommandSilent('advancement grant ' + name + ' only avgustov:journey/km' + n);
+      s.runCommandSilent('tellraw @a ' + JSON.stringify([{ text: '⚓ ', color: 'gold' }, { text: name + ' прошёл ' + n + ' км по судовому журналу.', color: 'gold' }]));
+      console.info('[journey] ' + name + ' reached ' + n + ' km');
+    }
+  });
+}
 PlayerEvents.tick(function (e) {
   var p = e.player;
   if (p.tickCount % 20 !== 0 || p.isSpectator()) return;
@@ -36,30 +67,16 @@ PlayerEvents.tick(function (e) {
     var lx = pd.contains('avj_x') ? pd.getDouble('avj_x') : p.x, lz = pd.contains('avj_z') ? pd.getDouble('avj_z') : p.z;
     var ld = pd.contains('avj_d') ? String(pd.getString('avj_d')) : dim;
     pd.putDouble('avj_x', p.x); pd.putDouble('avj_z', p.z); pd.putString('avj_d', dim);
-    if (ld !== dim) return;
     var d = Math.sqrt(Math.pow(p.x - lx, 2) + Math.pow(p.z - lz, 2));
-    if (d < AVJ_RIDE || d > AVJ_MAX) return;
-    if (!(p.isPassenger() || (d >= AVJ_SHIP && avjOnShip(p)))) return;
-    var m0 = pd.contains('avj_m') ? pd.getDouble('avj_m') : 0, m = m0 + d;
-    pd.putDouble('avj_m', m);
-    var k0 = Math.floor(m0 / 1000), k = Math.floor(m / 1000);
-    if (k === k0) return;
-    var s = p.server, name = p.username;
-    s.runCommandSilent('scoreboard players set ' + name + ' av_km ' + k);
-    // pay: 1 sprocket per km, at most AVJ_CAP an hour
-    var hour = Math.floor(Date.now() / 3600000), paid = pd.getInt('avj_hp');
-    if (pd.getLong('avj_h') !== hour) { pd.putLong('avj_h', hour); paid = 0; }
-    var coin = paid < AVJ_CAP;
-    if (coin) { p.give('numismatics:sprocket'); pd.putInt('avj_hp', paid + 1); }
-    s.runCommandSilent('title ' + name + ' actionbar ' + JSON.stringify([{ text: '⚓ Судовой журнал: ', color: 'gold' }, { text: k + ' км', color: 'yellow' },
-      { text: coin ? ' (+1 шестерёнка)' : '', color: 'gray' }]));
-    AVJ_MILES.forEach(function (n) {
-      if (k0 < n && k >= n) {
-        s.runCommandSilent('advancement grant ' + name + ' only avgustov:journey/km' + n);
-        s.runCommandSilent('tellraw @a ' + JSON.stringify([{ text: '⚓ ', color: 'gold' }, { text: name + ' прошёл ' + n + ' км по судовому журналу.', color: 'gold' }]));
-        console.info('[journey] ' + name + ' reached ' + n + ' km');
-      }
-    });
+    var reset = function () { pd.putDouble('avj_ax', p.x); pd.putDouble('avj_az', p.z); pd.putDouble('avj_pend', 0); };
+    if (ld !== dim || d > AVJ_MAX || !pd.contains('avj_ax')) { reset(); return; }
+    if (d >= AVJ_RIDE && (p.isPassenger() || (d >= AVJ_SHIP && avjOnShip(p)))) pd.putDouble('avj_pend', pd.getDouble('avj_pend') + d);
+    if (p.tickCount % 600 !== 0) return;
+    var pend = pd.getDouble('avj_pend');
+    var disp = Math.sqrt(Math.pow(p.x - pd.getDouble('avj_ax'), 2) + Math.pow(p.z - pd.getDouble('avj_az'), 2));
+    reset();
+    if (pend > 0 && disp >= pend / 2) avjCommit(p, pd, pend);
+    avjPay(p, pd);
   } catch (err) {
     if (AVJ_ERR++ % 600 === 0) console.error('[journey] ' + err);
   }

@@ -18,7 +18,7 @@ RecipeViewerEvents.addInformation('item', function (e) {
   info(['tfmg:steel_ingot', 'createbigcannons:steel_ingot', 'cgs:steel_ingot', 'magistuarmory:steel_ingot'], [
     'Сталь с нуля делает только доменная печь TFMG.',
     'Сталь из смесителя (Create Big Cannons, Gunsmithing) и из железа в плавильной печи (Epic Knights) отключена.',
-    'Слитки сталей TFMG, Big Cannons и Gunsmithing меняются 1:1 на верстаке, чтобы каждый мод мог использовать свою сталь.'
+    'Старые слитки стали Big Cannons, Gunsmithing и Epic Knights принимаются везде вместо стали TFMG.'
   ]);
   info(pieces('minecraft:diamond_'), [
     'Каждая деталь алмазной брони требует механизм точности Create (конец эпохи латуни).'

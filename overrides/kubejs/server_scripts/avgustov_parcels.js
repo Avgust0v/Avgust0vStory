@@ -57,11 +57,18 @@ function avpcCreate(s) {
 function avpcPlace(s, x, z, sky) {
   var lvl = s.overworld();
   if (!lvl.isLoaded(new AVPC_POS(x, 64, z)) || !lvl.isLoaded(new AVPC_POS(x + 1, 64, z))) return false;
-  var y = sky || lvl.getHeight(AVPC_HM.MOTION_BLOCKING_NO_LEAVES, x, z);
+  var y = sky || lvl.getHeight(AVPC_HM.MOTION_BLOCKING_NO_LEAVES, x, z), keep = sky ? ' keep' : '';
+  // review 03.12: Tectonic and Terralith peaks reach 200-280, so a sky parcel at a blind height could end up inside a
+  // mountain or a building. It is lifted 30 blocks above the highest block under its 3x3 platform, and placed with 'keep'.
+  if (sky) {
+    var ground = 0;
+    for (var dx = -1; dx <= 1; dx++) for (var dz = -1; dz <= 1; dz++) ground = Math.max(ground, lvl.getHeight(AVPC_HM.MOTION_BLOCKING, x + dx, z + dz));
+    if (ground > sky - 20) { y = Math.min(ground + 30, lvl.getMaxBuildHeight() - 3); s.persistentData.putInt('avpc_y', y); }
+  }
   if (sky) s.runCommandSilent('execute in minecraft:overworld run fill ' + (x - 1) + ' ' + (y - 1) + ' ' + (z - 1) + ' ' + (x + 1) + ' ' + (y - 1) + ' ' + (z + 1) + ' minecraft:spruce_planks keep');
-  s.runCommandSilent('execute in minecraft:overworld run setblock ' + x + ' ' + y + ' ' + z + ' minecraft:barrel[facing=up]{LootTable:"avgustov:parcel/' + (sky ? 'high' : 'mid') + '"}');
-  s.runCommandSilent('execute in minecraft:overworld run setblock ' + (x + 1) + ' ' + y + ' ' + z + ' minecraft:hay_block');
-  s.runCommandSilent('execute in minecraft:overworld run setblock ' + (x + 1) + ' ' + (y + 1) + ' ' + z + ' minecraft:campfire[signal_fire=true,lit=true]');
+  s.runCommandSilent('execute in minecraft:overworld run setblock ' + x + ' ' + y + ' ' + z + ' minecraft:barrel[facing=up]{LootTable:"avgustov:parcel/' + (sky ? 'high' : 'mid') + '"}' + keep);
+  s.runCommandSilent('execute in minecraft:overworld run setblock ' + (x + 1) + ' ' + y + ' ' + z + ' minecraft:hay_block' + keep);
+  s.runCommandSilent('execute in minecraft:overworld run setblock ' + (x + 1) + ' ' + (y + 1) + ' ' + z + ' minecraft:campfire[signal_fire=true,lit=true]' + keep);
   console.info('[parcels] placed at ' + x + ' ' + y + ' ' + z);
   return true;
 }
