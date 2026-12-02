@@ -1091,7 +1091,7 @@
 	]
 	quest.0B9E71E9A52F3881.title: "Mechanical Extruder"
 	quest.0B9E71E9A52F3881.quest_desc: [
-		"A stone generator without contraptions: water, lava and a catalyst block beneath make cobble, and with the right catalyst ochrum, crimsite, asurine and other Create stones.",
+		"A stone generator without contraptions: water and lava make cobble, and at heights 0–60 also andesite, granite and diorite; a sample block instead of the water makes ochrum, crimsite, asurine and other Create stones (see JEI), and with the right catalyst ochrum, crimsite, asurine and other Create stones.",
 	]
 	quest.1AFD1969F4ABE98A.title: "Hydraulic Press"
 	quest.1AFD1969F4ABE98A.quest_desc: [
@@ -2818,7 +2818,7 @@
 	]
 	quest.5BB391B6A0CC4458.title: "Submarine"
 	quest.5BB391B6A0CC4458.quest_desc: [
-		"The onboard computer controls the dive, the water thruster pushes. Team goal: dive below Y=0 and come back, then tick the checkmark.",
+		"The onboard computer controls the dive, the water thruster pushes. Team goal: dive 40 blocks under water (a deep ocean floor) and come back. Planks, glass and Create casings hold 27–47 blocks of depth, iron blocks up to 100, then tick the checkmark.",
 		" ",
 		"",
 		" ",
@@ -3236,6 +3236,10 @@
 		"How: the mechanical extruder between water and lava pushes out stone; with the right sample block next to it you get andesite, granite or diorite. Add rotation and you have an endless quarry.",
 		" ",
 		"Why: andesite alloy, stone blocks, gravel and sand for the next farms.",
+		" ",
+		"",
+		" ",
+		"The extruder makes andesite only at heights 0 to 60; above that it makes cobblestone.",
 	]
 	quest.4474FCA42743231A.title: "Sand and Clay"
 	quest.4474FCA42743231A.quest_desc: [

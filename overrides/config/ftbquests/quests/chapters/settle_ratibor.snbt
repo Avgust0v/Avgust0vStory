@@ -1245,7 +1245,7 @@
 			tasks: [
 				{
 					consume_items: true
-					count: 96L
+					count: 32L
 					id: "1FE0458D318F1652"
 					item: {
 						count: 1
