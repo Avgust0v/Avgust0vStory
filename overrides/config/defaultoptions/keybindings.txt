@@ -274,3 +274,4 @@ key_tfmg.keyinfo.engine_start:key.keyboard.i:
 key_key.presencefootsteps.settings:key.keyboard.f10:
 key_key.presencefootsteps.toggle:key.keyboard.unknown:
 key_key.entityculling.toggle:key.keyboard.unknown:
+key_key.sablecleanup.remote_turn:key.keyboard.unknown:
