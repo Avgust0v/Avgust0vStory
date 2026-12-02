@@ -134,11 +134,12 @@
 				}
 				{
 					count: 3
-					id: "207FA63B14DCB412"
+					id: "7D6731BB2CE60B1C"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -205,11 +206,12 @@
 				}
 				{
 					count: 3
-					id: "67BB63E41E3D247B"
+					id: "0244D4C330DFEC15"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -257,11 +259,12 @@
 				}
 				{
 					count: 3
-					id: "71620990754272AC"
+					id: "7C18645CB155351C"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -318,11 +321,12 @@
 				}
 				{
 					count: 3
-					id: "0C5DDE6D3EF0609F"
+					id: "7D0D1FA23D268870"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -370,11 +374,12 @@
 				}
 				{
 					count: 3
-					id: "5CEECA089BDBAAF8"
+					id: "303038FBDD947E03"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -422,11 +427,12 @@
 				}
 				{
 					count: 3
-					id: "7F5784FA1645F59D"
+					id: "5BB0383A6B32F93E"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -483,11 +489,12 @@
 				}
 				{
 					count: 6
-					id: "26F66E72D9F941A9"
+					id: "13FD6F13FD5AE8A6"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -544,11 +551,12 @@
 				}
 				{
 					count: 6
-					id: "280A2383A0A65A1F"
+					id: "4DF748DB6EF65CA4"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -605,11 +613,12 @@
 				}
 				{
 					count: 6
-					id: "29AECBFF90ADC3B3"
+					id: "7ED94912FB5818AC"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -666,11 +675,12 @@
 				}
 				{
 					count: 6
-					id: "686B69F656B4C084"
+					id: "7F46081BBFB44BAD"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -727,11 +737,12 @@
 				}
 				{
 					count: 6
-					id: "15B05D712198F071"
+					id: "5945AE45B1239D8E"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -788,11 +799,12 @@
 				}
 				{
 					count: 6
-					id: "12FD8EB343522795"
+					id: "33F7F69F1207FD1B"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -849,11 +861,12 @@
 				}
 				{
 					count: 12
-					id: "42DA567B96886D77"
+					id: "3A047099452A87C9"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -910,11 +923,12 @@
 				}
 				{
 					count: 12
-					id: "64EDD799CB4CF502"
+					id: "1BB890E6A7090AEB"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -971,11 +985,12 @@
 				}
 				{
 					count: 12
-					id: "4F061AC307F1AC64"
+					id: "6C4F4942C8FF8AAF"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1032,11 +1047,12 @@
 				}
 				{
 					count: 12
-					id: "45E1D5CD38B59F2D"
+					id: "525E06BA682EA200"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1093,11 +1109,12 @@
 				}
 				{
 					count: 12
-					id: "3789DD7354F4AE61"
+					id: "2604048AFDECA856"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1154,11 +1171,12 @@
 				}
 				{
 					count: 12
-					id: "5E1A9CE89D7C895C"
+					id: "544B9D42487E3593"
 					item: {
 						count: 1
 						id: "numismatics:cog"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1215,11 +1233,12 @@
 				}
 				{
 					count: 3
-					id: "3B773957E44B92BC"
+					id: "608FEA53DD778057"
 					item: {
 						count: 1
 						id: "numismatics:crown"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1276,11 +1295,12 @@
 				}
 				{
 					count: 3
-					id: "78D4F59CF4FFD2CE"
+					id: "6E65EBBEE12D0C20"
 					item: {
 						count: 1
 						id: "numismatics:crown"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1328,11 +1348,12 @@
 				}
 				{
 					count: 3
-					id: "46438D35E6EC5187"
+					id: "4A89A35EC16CC03B"
 					item: {
 						count: 1
 						id: "numismatics:crown"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1389,11 +1410,12 @@
 				}
 				{
 					count: 3
-					id: "158C42F0C0876BDC"
+					id: "7C5928AAC4FA74E9"
 					item: {
 						count: 1
 						id: "numismatics:crown"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1450,19 +1472,21 @@
 				}
 				{
 					count: 3
-					id: "4C4D6AC000DA862D"
+					id: "6031D786B97E9E6E"
 					item: {
 						count: 1
 						id: "numismatics:crown"
 					}
+					team_reward: true
 					type: "item"
 				}
 				{
-					id: "18BE735190705C51"
+					id: "6E7A8DCC2A660CE2"
 					item: {
 						count: 1
 						id: "kubejs:guardian_token"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1499,10 +1523,11 @@
 				}
 				{
 					consume_items: true
+					count: 4L
 					id: "082900FE2BB57A8A"
 					item: {
 						count: 1
-						id: "kubejs:guardian_token"
+						id: "minecraft:map"
 					}
 					type: "item"
 				}
@@ -1548,19 +1573,21 @@
 				}
 				{
 					count: 3
-					id: "4F776D2DAC77A022"
+					id: "4B496EC07761652F"
 					item: {
 						count: 1
 						id: "numismatics:crown"
 					}
+					team_reward: true
 					type: "item"
 				}
 				{
-					id: "36E064683757AEF8"
+					id: "7E1FD156D5A94C7A"
 					item: {
 						count: 1
 						id: "kubejs:guardian_token"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1637,19 +1664,21 @@
 				}
 				{
 					count: 3
-					id: "253A085624132DDE"
+					id: "2EAB542BCDE97F49"
 					item: {
 						count: 1
 						id: "numismatics:crown"
 					}
+					team_reward: true
 					type: "item"
 				}
 				{
-					id: "326C1A8771F79885"
+					id: "15B3BEC48586CF47"
 					item: {
 						count: 1
 						id: "kubejs:guardian_token"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1726,19 +1755,21 @@
 				}
 				{
 					count: 3
-					id: "2B18DE6D98C0E381"
+					id: "2C6F7857A06ED476"
 					item: {
 						count: 1
 						id: "numismatics:crown"
 					}
+					team_reward: true
 					type: "item"
 				}
 				{
-					id: "4E93E87345A2D79C"
+					id: "124832C30F81660E"
 					item: {
 						count: 1
 						id: "kubejs:guardian_token"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -1815,11 +1846,12 @@
 				}
 				{
 					count: 3
-					id: "6895F9D880813CEB"
+					id: "54A2291B03BBC356"
 					item: {
 						count: 1
 						id: "numismatics:crown"
 					}
+					team_reward: true
 					type: "item"
 				}
 			]

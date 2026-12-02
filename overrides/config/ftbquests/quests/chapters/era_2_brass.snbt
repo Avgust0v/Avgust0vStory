@@ -325,7 +325,7 @@
 			y: 3.75d
 		}
 		{
-			dependencies: ["017C54E1DE685462", "3A38D7ABE34F76A9"]
+			dependencies: ["017C54E1DE685462"]
 			icon: {
 				id: "create:golden_sheet"
 			}

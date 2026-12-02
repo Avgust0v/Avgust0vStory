@@ -563,11 +563,11 @@
 					type: "item"
 				}
 				{
-					count: 16
+					count: 8
 					id: "024A301CBFE9FF26"
 					item: {
 						count: 1
-						id: "tfmg:cast_iron_ingot"
+						id: "create:brass_casing"
 					}
 					team_reward: true
 					type: "item"

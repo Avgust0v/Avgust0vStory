@@ -146,7 +146,7 @@
 	]
 	quest.2DE62F1ABB789DC9.title: "Predecessor Parcels"
 	quest.2DE62F1ABB789DC9.quest_desc: [
-		"While you play, about every two hours a Predecessor parcel appears 600-1500 blocks from one of you: coordinates in the chat, a \"Посылка Предтеч\" waypoint on the map. Look for the signal smoke: the barrel holds coins, brass-era materials and sometimes a guardian token. A parcel nobody finds within three days is taken back and a new one appears.",
+		"While you play, about every two hours a Predecessor parcel appears 600-1500 blocks from one of you: coordinates in the chat, a \"Посылка Предтеч\" waypoint on the map. Fly to the waypoint: when you get close, a barrel with a signal smoke column appears. The barrel holds coins, brass-era materials and sometimes a guardian token. A parcel nobody finds within three days is taken back and a new one appears.",
 	]
 	quest.18A4027B6BFF9CC3.title: "Rotation and Stress"
 	quest.18A4027B6BFF9CC3.quest_desc: [
@@ -3899,7 +3899,7 @@
 	quest.1F968B8169E5D631.title: "Grand Order: Moon Stone"
 	quest.1F968B8169E5D631.quest_subtitle: "Order of the week · Grand Order"
 	quest.1F968B8169E5D631.quest_desc: [
-		"I want Moon tiles in the workshop. Yes, it is a whim. Yes, I pay a crown.",
+		"I want Moon tiles in the workshop. Yes, it is a whim. Yes, I pay in crowns.",
 		" ",
 		"",
 		" ",
@@ -3912,7 +3912,7 @@
 	quest.7B9FDF085DD006CA.title: "Grand Order: Equip an Expedition"
 	quest.7B9FDF085DD006CA.quest_subtitle: "Order of the week · Grand Order"
 	quest.7B9FDF085DD006CA.quest_desc: [
-		"An expedition to the old workshops: food for a week, mechanisms for repairs, carrots for the horses and a token to show the guardians we are not new to this. Kitchen, workshop and hunters, each their part.",
+		"An expedition to the old workshops: food for a week, mechanisms for repairs, carrots for the horses and maps so nobody gets lost. Kitchen, workshop and map-makers, each their part.",
 		" ",
 		"",
 		" ",
@@ -4022,7 +4022,7 @@
 	]
 	quest.52C7EC24FD6D705B.title: "Blaze Rods"
 	quest.52C7EC24FD6D705B.quest_desc: [
-		"For the burners and mixers of the brass era when there is no time for the Nether.",
+		"Fuel for the burners and an ingredient for brass-era recipes when there is no time for the Nether.",
 	]
 	quest.579B2A9A778E3A89.title: "Ender Pearls"
 	quest.579B2A9A778E3A89.quest_desc: [
@@ -6638,7 +6638,7 @@
 	]
 	quest.1A3606DE377422AB.title: "The Oil Rig"
 	quest.1A3606DE377422AB.quest_desc: [
-		"Create: Let The Adventure Begin. An old Predecessor rig with Create machines inside to study and take apart. This mod's structures appear only in parts of the world nobody has visited yet.",
+		"Create: Let The Adventure Begin. An old Predecessor rig in the deep ocean, with Create machines inside to study and take apart. This mod's structures appear only in parts of the world nobody has visited yet.",
 		" ",
 		"",
 		" ",
@@ -6647,7 +6647,7 @@
 	task.080F54847E7695E1.title: "Find the illager king's castle"
 	quest.1870C23D9ADA41AA.title: "The King's Castle"
 	quest.1870C23D9ADA41AA.quest_desc: [
-		"A castle where the illager king holds court: Create machines behind the walls, a treasury at the top. The king is a strong foe, go as a group. Look in birch and dark forests, away from settled land.",
+		"A castle where the illager king holds court: Create machines behind the walls, a treasury at the top. The king is a strong foe, go as a group. Look in birch forests and plains, away from settled land.",
 		" ",
 		"",
 		" ",
