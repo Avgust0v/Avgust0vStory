@@ -1,0 +1,35 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "unusualend:chorus_nest_stairs"
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:item_ability",
+      "action": "axe_strip"
+    },
+    {
+      "tag": "minecraft:axes"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "unusualend:stripped_chorus_nest_stairs",
+        "count": 1
+      }
+    },
+    {
+      "item": {
+        "id": "farmersdelight:straw",
+        "count": 1
+      },
+      "chance": 0.2
+    }
+  ],
+  "sound": {
+    "sound_id": "minecraft:item.axe.strip"
+  }
+}
