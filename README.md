@@ -130,6 +130,8 @@ Sodium, Iris, ModernFix, FerriteCore, Lithium, C2ME, Entity Culling, More Cullin
 3. Большие заводы: ленты и механические руки, которые сейчас не нужны, выключайте муфтой.
 4. Памяти не меньше 10 ГБ (лучше 12).
 
+**Окна модов не влезают в экран** (JEI, Create, книга квестов): «Настройки → Графика → Масштаб интерфейса» — 3 вместо 4 на мониторе 1080p.
+
 ## Установка
 
 1. Откройте **[последнюю версию](https://github.com/Avgust0v/Avgust0vStory/releases/latest)** и скачайте архив `AvgustovStory-<версия>.zip` из раздела Assets.

@@ -18,7 +18,7 @@
   ],
   "result": {
     "components": {
-      "minecraft:item_name": "'Chess Board'",
+      "minecraft:item_name": "{\"translate\":\"item.chess.chess_board\",\"fallback\":\"Chess Board\"}",
       "minecraft:entity_data": {
         "id": "minecraft:item_frame",
         "CustomName": "chess_board"
