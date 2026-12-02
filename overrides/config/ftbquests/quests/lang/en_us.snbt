@@ -3721,6 +3721,14 @@
 	]
 	chapter.6AC229FA60BF18CA.title: "&#E9C46ARatibor's Orders&r"
 	chapter.6AC229FA60BF18CA.subtitle: "Four orders a week, one per tier. New ones every Monday."
+	quest.7BB11722841B3EAE.title: "The Guild Treasury"
+	quest.7BB11722841B3EAE.quest_desc: [
+		"Ratibor's orders need not be handed in from the inventory. Rename a chest or barrel to «Казна» on an anvil and place it at your base: that is the guild treasury (one per guild, the last one placed counts).",
+		" ",
+		"",
+		" ",
+		"Every 5 seconds, while someone of the guild is online and its chunk is loaded, it takes the goods of this week's open orders, counts them and hands the order in when everything is there. Feed it with Create packages, belts and funnels, and your factory works for Ratibor while you travel. What is not complete by Monday burns with the week.",
+	]
 	quest.7FFD99F0CED01858.title: "The Order Board"
 	quest.7FFD99F0CED01858.quest_desc: [
 		"Every Monday at midnight (Moscow time) Ratibor posts four orders, one per tier: Apprentice, Master, Engineer and Grand Order. Each order can be done once a week and pays two to four times what the exchange does.",

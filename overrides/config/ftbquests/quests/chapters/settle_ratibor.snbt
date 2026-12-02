@@ -73,6 +73,31 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["7FFD99F0CED01858"]
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "7BB11722841B3EAE"
+			optional: true
+			rewards: [
+				{
+					id: "191D0DADFF5FCB62"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "68D766A1BD68A13F"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
 			dependencies: ["6ECC7C838BBEE14E"]
 			icon: {
 				id: "minecraft:writable_book"
@@ -85,8 +110,7 @@
 					xp: 10
 				}
 			]
-			shape: "hexagon"
-			size: 2.0d
+			shape: "rsquare"
 			tasks: [
 				{
 					id: "265570093DC85AF4"
