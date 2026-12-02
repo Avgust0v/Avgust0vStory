@@ -73,7 +73,7 @@
 				}
 			]
 			x: 4.0d
-			y: -1.25d
+			y: -2.5d
 		}
 		{
 			dependencies: ["05B4081B9721AB3B"]
@@ -105,7 +105,7 @@
 				}
 			]
 			x: 2.0d
-			y: -1.25d
+			y: -2.5d
 		}
 		{
 			dependencies: ["3584BC96C05B81A9"]
@@ -137,7 +137,7 @@
 				}
 			]
 			x: 4.0d
-			y: -2.5d
+			y: -3.75d
 		}
 		{
 			dependencies: ["7CD3245C528E9F02"]
@@ -162,7 +162,7 @@
 				}
 			]
 			x: 6.0d
-			y: -2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["7CD3245C528E9F02"]
@@ -217,7 +217,7 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: 2.0d
 			y: 3.75d
 		}
 		{
@@ -240,8 +240,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 7.5d
+			x: 4.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["1A1EC416333250E2"]
@@ -263,8 +263,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 7.5d
+			x: 6.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["0C9F9F01CFF640B2"]
@@ -295,8 +295,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 6.25d
+			x: 4.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["05B4081B9721AB3B"]
@@ -344,8 +344,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 2.0d
-			y: 2.5d
+			x: 4.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["7E1F90B300B465D7"]
@@ -383,8 +383,8 @@
 					type: "structure"
 				}
 			]
-			x: 4.0d
-			y: 2.5d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["4C3524EDA359F682"]
@@ -406,8 +406,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.5d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["2A0A115E794F6C18"]
@@ -439,8 +439,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 2.5d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["05B4081B9721AB3B"]
@@ -457,7 +457,7 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["720E2A84641D95E3"]
@@ -501,7 +501,7 @@
 				}
 			]
 			x: 6.0d
-			y: 0.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["720E2A84641D95E3"]
@@ -526,7 +526,7 @@
 				}
 			]
 			x: 6.0d
-			y: -1.25d
+			y: -2.5d
 		}
 		{
 			dependencies: ["649777B977AB5A64", "5DAF564C963FD05E"]
@@ -558,7 +558,7 @@
 				}
 			]
 			x: 8.0d
-			y: -1.25d
+			y: -2.5d
 		}
 		{
 			dependencies: ["7D9ACB82381CA35B"]
@@ -592,7 +592,7 @@
 				}
 			]
 			x: 8.0d
-			y: 0.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["2689AE7493FD8B7D"]
@@ -609,7 +609,7 @@
 				}
 			]
 			x: 10.0d
-			y: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["0198B30433C0AD4D", "643E6D152A424A54"]
@@ -652,7 +652,7 @@
 				}
 			]
 			x: 12.0d
-			y: -2.5d
+			y: -5.0d
 		}
 		{
 			dependencies: ["7E1F90B300B465D7"]
@@ -694,7 +694,7 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
+			x: 6.0d
 			y: 1.25d
 		}
 		{
@@ -719,7 +719,7 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 8.0d
 			y: 1.25d
 		}
 		{
@@ -744,8 +744,8 @@
 					type: "structure"
 				}
 			]
-			x: 4.0d
-			y: 3.75d
+			x: 6.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["0C9F9F01CFF640B2"]
@@ -769,7 +769,7 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 4.0d
 			y: 5.0d
 		}
 		{
@@ -795,8 +795,8 @@
 					type: "structure"
 				}
 			]
-			x: 2.0d
-			y: 3.75d
+			x: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["69BD03EE3F98CBF1", "2E5781E0AB6080EC", "1DC70211B9AE8946", "6E2D5370531169F7", "3155C400BA0020AF"]
@@ -849,7 +849,7 @@
 				}
 			]
 			x: 0.0d
-			y: -2.5d
+			y: 2.5d
 		}
 		{
 			dependencies: ["1EC1218CE11C10F0"]
@@ -877,8 +877,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -2.5d
+			x: 0.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["05B4081B9721AB3B"]
@@ -903,8 +903,8 @@
 					type: "structure"
 				}
 			]
-			x: 2.0d
-			y: 1.25d
+			x: -2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["0198B30433C0AD4D", "643E6D152A424A54"]
@@ -930,7 +930,7 @@
 				}
 			]
 			x: 12.0d
-			y: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["0198B30433C0AD4D"]
@@ -956,7 +956,7 @@
 				}
 			]
 			x: 12.0d
-			y: 1.25d
+			y: -1.25d
 		}
 		{
 			dependencies: ["56E18D619505984F", "49C8E1C2CB9DF78F"]
@@ -988,7 +988,159 @@
 				}
 			]
 			x: 14.0d
-			y: 1.25d
+			y: -1.25d
+		}
+		{
+			dependencies: ["05B4081B9721AB3B"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "36E236B37F86264C"
+			optional: true
+			rewards: [
+				{
+					id: "136D69AC071E15D2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "168F2B2EE3DB4E78"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0761D5F0C49D6D0F"
+					item: {
+						count: 1
+						id: "minecraft:compass"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:journey/km10"
+					criterion: ""
+					id: "47F445939097D980"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["36E236B37F86264C"]
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "6BCF486E46F54ADE"
+			optional: true
+			rewards: [
+				{
+					id: "7F6BC48CA64BA0D9"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 8
+					id: "64E0B014114C26E2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "3B1F6867E5ED8F87"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "56C48DC4290C58FB"
+					item: {
+						count: 1
+						id: "minecraft:filled_map"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:journey/km50"
+					criterion: ""
+					id: "3A362921CB36E26C"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["6BCF486E46F54ADE"]
+			icon: {
+				id: "minecraft:recovery_compass"
+			}
+			id: "56117EBCE1FE6335"
+			optional: true
+			rewards: [
+				{
+					id: "4B3A8880690EA6FB"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "05F880BE50F93833"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 2
+					id: "77746BA2A127FB43"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "11C59FFD42160FC9"
+					item: {
+						count: 1
+						id: "minecraft:recovery_compass"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:journey/km200"
+					criterion: ""
+					id: "019E03D9ADE8E22E"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -5.0d
 		}
 	]
 	tags: ["grp_adv"]

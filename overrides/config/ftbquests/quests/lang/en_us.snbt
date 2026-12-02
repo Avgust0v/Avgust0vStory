@@ -4291,6 +4291,21 @@
 		" ",
 		"§6Explorer's Compass:§r Gloopy Nest (Unusual End).",
 	]
+	task.47F445939097D980.title: "10 km travelled"
+	quest.36E236B37F86264C.title: "Ship's Log: 10 km"
+	quest.36E236B37F86264C.quest_desc: [
+		"Distance counts while you ride or fly faster than walking: in a train, cart or ship seat, on a horse, in a boat, or standing on the deck of a Sable ship. The count is on the \"Ship's Log, km\" board (Display Link → scoreboard av_km); every km pays a sprocket (at most 6 an hour).",
+	]
+	task.3A362921CB36E26C.title: "50 km travelled"
+	quest.6BCF486E46F54ADE.title: "Ship's Log: 50 km"
+	quest.6BCF486E46F54ADE.quest_desc: [
+		"Fifty kilometres means real expeditions. The farther you go, the rarer the repeats and the closer the guardians' lairs.",
+	]
+	task.019E03D9ADE8E22E.title: "200 km travelled"
+	quest.56117EBCE1FE6335.title: "Ship's Log: 200 km"
+	quest.56117EBCE1FE6335.quest_desc: [
+		"Two hundred kilometres: across the guild's world and back, more than once. A log worth placing in the chronicle.",
+	]
 	chapter.4407398F80F7B747.title: "&#B8C4FFUnder the Moon&r"
 	chapter.4407398F80F7B747.subtitle: "Blood, harvest, blue and super moons: each has its own rules and its own spoils."
 	quest.6A69EC405671CD11.title: "The Lunar Calendar"
