@@ -7,11 +7,7 @@
      {
       "items": [
        "createbigcannons:cast_iron_autocannon_barrel",
-       "createbigcannons:cast_iron_autocannon_breech",
-       "createbigcannons:autocannon_ammo_container",
-       "createbigcannons:flak_autocannon_round",
-       "createbigcannons:ap_autocannon_round",
-       "createbigcannons:machine_gun_round"
+       "createbigcannons:cast_iron_autocannon_breech"
       ]
      }
     ]

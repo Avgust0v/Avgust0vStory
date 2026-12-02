@@ -959,7 +959,7 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["56E18D619505984F", "5DAF564C963FD05E"]
+			dependencies: ["56E18D619505984F", "49C8E1C2CB9DF78F"]
 			icon: {
 				id: "minecraft:slime_ball"
 			}
@@ -976,10 +976,15 @@
 			shape: "octagon"
 			tasks: [
 				{
-					entity: "unusualend:enderblob_queen"
 					id: "726C2CE1A6D29546"
+					structure: "unusualend:gloopy_nest"
+					type: "structure"
+				}
+				{
+					entity: "unusualend:ender_blob"
+					id: "68D3D1AFD41818FE"
 					type: "kill"
-					value: 1L
+					value: 10L
 				}
 			]
 			x: 14.0d

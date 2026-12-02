@@ -4229,17 +4229,21 @@
 		" ",
 		"§6Explorer's Compass:§r Flying End Ship (Unusual End).",
 	]
-	quest.4073A19A4CE19B6C.title: "The Enderblob Queen"
+	quest.4073A19A4CE19B6C.title: "The Blob Nest"
 	quest.4073A19A4CE19B6C.quest_desc: [
-		"§6Tier B6§r · recommended armour T5+ (netherite and trophy sets)",
+		"§6Tier B4§r · recommended armour T3+ (diamond-level)",
 		" ",
 		"",
 		" ",
-		"Mistress of the blob nest, one of the strongest in the End. Her armour is almost impenetrable: bring armour-piercing weapons and friends.",
+		"End blobs build their nests in the Gloopstone Lands. Find a nest and defeat ten of its dwellers: they come in packs, jump and push, and the fall from an island edge is long, so bring slow falling or ender pearls. There is no queen in the nest: in this version of the mod she has not hatched yet.",
 		" ",
 		"",
 		" ",
 		"Chronicle: \"We never settled the far islands of the End where the blobs build their nests, however much levitite lay there. Their queen suffers no guests and makes no bargains. We left her islands to her, and perhaps that was the wisest thing we ever did.\"",
+		" ",
+		"",
+		" ",
+		"§6Explorer's Compass:§r Gloopy Nest (Unusual End).",
 	]
 	chapter.4407398F80F7B747.title: "&#B8C4FFUnder the Moon&r"
 	chapter.4407398F80F7B747.subtitle: "Blood, harvest, blue and super moons: each has its own rules and its own spoils."
@@ -4352,7 +4356,7 @@
 		" ",
 		"",
 		" ",
-		"§7Any one item from the list completes the quest, the rest are optional (click for the recipe).§r",
+		"§7One of the main items is needed: the first 4 in the list. The rest is optional (a click shows the recipe).§r",
 	]
 	task.76928AFC347B7EF1.title: "Any item from the list"
 	quest.55E240F4678C38C1.title: "Stock, Scope and Bayonet"
@@ -4408,7 +4412,7 @@
 		" ",
 		"",
 		" ",
-		"§7Any one item from the list completes the quest, the rest are optional (click for the recipe).§r",
+		"§7One of the main items is needed: the first one in the list. The rest is optional (a click shows the recipe).§r",
 	]
 	task.00AC4331E845E807.title: "Any item from the list"
 	quest.0C4BB363D1D1CF68.title: "Nailgun"
@@ -4421,7 +4425,7 @@
 		" ",
 		"",
 		" ",
-		"§7Any one item from the list completes the quest, the rest are optional (click for the recipe).§r",
+		"§7One of the main items is needed: the first one in the list. The rest is optional (a click shows the recipe).§r",
 	]
 	quest.6437978C77D7DE73.title: "Blazegun"
 	quest.6437978C77D7DE73.quest_desc: [
@@ -4442,7 +4446,7 @@
 		" ",
 		"",
 		" ",
-		"§7Any one item from the list completes the quest, the rest are optional (click for the recipe).§r",
+		"§7One of the main items is needed: the first 2 in the list. The rest is optional (a click shows the recipe).§r",
 	]
 	task.4A2267156ADD91EA.title: "Any item from the list"
 	quest.759440345AB6D06E.title: "Ballistazooka"
@@ -4455,7 +4459,7 @@
 		" ",
 		"",
 		" ",
-		"§7Any one item from the list completes the quest, the rest are optional (click for the recipe).§r",
+		"§7One of the main items is needed: the first one in the list. The rest is optional (a click shows the recipe).§r",
 	]
 	quest.72FDF6FBA89E2F82.title: "Frag Grenade"
 	quest.72FDF6FBA89E2F82.quest_desc: [
@@ -4498,7 +4502,7 @@
 		" ",
 		"",
 		" ",
-		"§7Any one item from the list completes the quest, the rest are optional (click for the recipe).§r",
+		"§7One of the main items is needed: the first 3 in the list. The rest is optional (a click shows the recipe).§r",
 	]
 	task.50D001798CCC8056.title: "Any item from the list"
 	quest.1E0C3D38B3FD973A.title: "Cartridge Cases"
@@ -4612,7 +4616,7 @@
 		" ",
 		"",
 		" ",
-		"§7Any one item from the list completes the quest, the rest are optional (click for the recipe).§r",
+		"§7One of the main items is needed: the first 2 in the list. The rest is optional (a click shows the recipe).§r",
 	]
 	quest.327C192415E8CC66.title: "Steel Barrel"
 	quest.327C192415E8CC66.quest_desc: [

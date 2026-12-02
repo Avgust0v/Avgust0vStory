@@ -8,8 +8,7 @@
       "items": [
        "cgs:niter",
        "cgs:sulfur",
-       "cgs:charcoal_dust",
-       "minecraft:gunpowder"
+       "cgs:charcoal_dust"
       ]
      }
     ]
