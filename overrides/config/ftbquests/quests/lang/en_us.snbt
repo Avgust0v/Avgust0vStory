@@ -2366,10 +2366,18 @@
 	quest.485F971FBE660B5F.title: "Aluminum"
 	quest.485F971FBE660B5F.quest_desc: [
 		"Aluminium is made in a chemical vat from bauxite dust. Aluminium sheets are needed for the rocket in the last era.",
+		" ",
+		"",
+		" ",
+		"On Earth aluminium comes from electrolysis of bauxite powder (crushed bauxite) in a steel vat with electrodes under power. Aluminium ore exists only on the Moon.",
 	]
 	quest.754A2BEB65158F3D.title: "TFMG Power"
 	quest.754A2BEB65158F3D.quest_desc: [
 		"The TFMG generator turns rotation into electricity, and the accumulator stores it (lead, sulfuric acid, an aluminium casing).",
+		" ",
+		"",
+		" ",
+		"The generator needs magnets: magnetic alloy (nickel, silicon, steel in a mixer); the first magnet is lightning striking an alloy ingot (a lightning rod in a storm), later ones come from the polarizer.",
 	]
 	quest.2271B5353B3A159A.title: "Drilling Machine"
 	quest.2271B5353B3A159A.quest_desc: [
