@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "numismatics:cog", "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 5 } } ] } ] },
+    { "rolls": { "min": 3, "max": 4 }, "entries": [
+      { "type": "minecraft:item", "name": "create:brass_ingot", "weight": 10, "functions": [ { "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } } ] },
+      { "type": "minecraft:item", "name": "create:electron_tube", "weight": 8, "functions": [ { "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } } ] },
+      { "type": "minecraft:item", "name": "create:golden_sheet", "weight": 8, "functions": [ { "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } } ] },
+      { "type": "minecraft:item", "name": "create:brass_casing", "weight": 8, "functions": [ { "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } } ] },
+      { "type": "minecraft:item", "name": "create:andesite_casing", "weight": 8, "functions": [ { "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } } ] },
+      { "type": "minecraft:item", "name": "minecraft:blaze_rod", "weight": 8, "functions": [ { "function": "minecraft:set_count", "count": { "min": 4, "max": 8 } } ] },
+      { "type": "minecraft:item", "name": "minecraft:ender_pearl", "weight": 6, "functions": [ { "function": "minecraft:set_count", "count": { "min": 2, "max": 4 } } ] },
+      { "type": "minecraft:item", "name": "minecraft:emerald", "weight": 8, "functions": [ { "function": "minecraft:set_count", "count": { "min": 4, "max": 10 } } ] },
+      { "type": "minecraft:item", "name": "minecraft:experience_bottle", "weight": 6, "functions": [ { "function": "minecraft:set_count", "count": { "min": 8, "max": 16 } } ] },
+      { "type": "minecraft:item", "name": "waystones:warp_scroll", "weight": 3 },
+      { "type": "minecraft:item", "name": "exposure:color_film", "weight": 3 }
+    ] },
+    { "rolls": 1, "conditions": [ { "condition": "minecraft:random_chance", "chance": 0.25 } ],
+      "entries": [ { "type": "minecraft:item", "name": "kubejs:guardian_token" } ] },
+    { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "minecraft:paper", "functions": [
+      { "function": "minecraft:set_name", "target": "item_name", "name": { "text": "Записка Предтеч", "color": "gold", "italic": false } },
+      { "function": "minecraft:set_lore", "mode": "replace_all", "lore": [
+        { "text": "«Кто найдёт — пользуйтесь. Мы строили, чтобы", "color": "gray", "italic": true },
+        { "text": "после нас было на чём строить дальше».", "color": "gray", "italic": true } ] } ] } ] }
+  ]
+}

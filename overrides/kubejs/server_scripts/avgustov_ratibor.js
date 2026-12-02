@@ -16,10 +16,14 @@ function rtbRnd(a, b) { var x = Math.sin(a * 12.9898 + b * 78.233 + 1.618) * 437
 // 12 repeats a year). Now each tier's sequence is walked from a fixed week, every week checked against the previous
 // week's actual order — the same answer whenever it is computed.
 var RTB_EPOCH = 2960;
-function rtbPick(w) {
+// 1.4.0 (W3-8, analysis of the guild's play): the board picked from every order of a tier, so a guild in the brass era
+// drew a Rocket Engine and saw two orders out of four (the rest stay hidden until their era). Now, when the guild is known,
+// each tier picks among the orders whose era quest the guild has done (all of them if none is open yet).
+function rtbPick(w, avail) {
   var out = [];
   for (var t = 0; t < RATIBOR_TIERS.length; t++) {
     var pool = RATIBOR_ORDERS.filter(function (o) { return o.tier === t; });
+    if (avail) { var open = pool.filter(avail); if (open.length) pool = open; }
     if (!pool.length) continue;
     var prev = -1, i = 0;
     for (var k = Math.min(RTB_EPOCH, w); k <= w; k++) {
@@ -42,6 +46,32 @@ function rtbTeam(p) {
   } catch (err) { console.warn('[ratibor] team of ' + p.username + ': ' + err); }
   return 'p_' + String(p.uuid);
 }
+var rtbQuests = { key: null, q: {} };
+function rtbQuest(hex) {
+  var file = RTB_SQF.INSTANCE; if (file == null) return null;
+  var key = String(file.hashCode());
+  if (rtbQuests.key !== key) {
+    var found = {};
+    file.getAllChapters().forEach(function (ch) { ch.getQuests().forEach(function (q) { found[String(q.getCodeString()).toUpperCase()] = q; }); });
+    rtbQuests = { key: key, q: found };
+  }
+  return rtbQuests.q[hex] || null;
+}
+// which orders the player's guild can see: its era quest is done (null when the guild data is not available)
+function rtbAvail(p) {
+  try {
+    var team = RTB_TEAMS.api().getManager().getTeamForPlayer(p);
+    if (!team.isPresent()) return null;
+    var td = RTB_SQF.INSTANCE.getOrCreateTeamData(team.get().getId());
+    return function (o) { var q = o.era ? rtbQuest(o.era) : null; return q == null || td.isCompleted(q); };
+  } catch (err) { console.warn('[ratibor] era of ' + p.username + ': ' + err); return null; }
+}
+// the orders the player's guild got this week (stored when the board is applied), for the chat line
+function rtbBoard(p, w) {
+  var pd = p.server.persistentData, k = 'rtb_board_' + rtbTeam(p);
+  if (pd.contains(k)) { var keys = String(pd.getString(k)).split(','); var got = RATIBOR_ORDERS.filter(function (o) { return keys.indexOf(o.key) >= 0; }); if (got.length) return got; }
+  return rtbPick(w, rtbAvail(p));
+}
 // returns true when the player's team got this week's board now
 function rtbApply(p, w) {
   var s = p.server, pd = s.persistentData, key = 'rtb_' + rtbTeam(p), old = 'rtb_p_' + String(p.uuid);
@@ -53,13 +83,16 @@ function rtbApply(p, w) {
     s.runCommandSilent('ftbquests change_progress ' + n + ' reset ' + o.id);
     s.runCommandSilent('ftbquests change_progress ' + n + ' reset ' + o.gate);
   });
-  rtbPick(w).forEach(function (o) { s.runCommandSilent('ftbquests change_progress ' + n + ' complete ' + o.gate); });
+  var picks = rtbPick(w, rtbAvail(p));
+  picks.forEach(function (o) { s.runCommandSilent('ftbquests change_progress ' + n + ' complete ' + o.gate); });
   pd.putInt(key, w);
-  console.info('[ratibor] week ' + w + ' board for ' + n + ': ' + rtbPick(w).map(function (o) { return o.key; }).join(', '));
+  pd.putString('rtb_board_' + rtbTeam(p), picks.map(function (o) { return o.key; }).join(','));
+  console.info('[ratibor] week ' + w + ' board for ' + n + ': ' + picks.map(function (o) { return o.key; }).join(', '));
   return true;
 }
-function rtbTell(s, who, w) {
-  var list = rtbPick(w).map(function (o) { return RATIBOR_TIERS[o.tier] + ' — ' + o.ru; }).join(' · ');
+function rtbTell(s, p, w) {
+  var who = p.username;
+  var list = rtbBoard(p, w).map(function (o) { return RATIBOR_TIERS[o.tier] + ' — ' + o.ru; }).join(' · ');
   var msg = JSON.stringify([{ text: '✎ ', color: 'dark_gray' }, { text: 'Ратибор вывесил заказы недели: ', color: 'gold' },
     { text: list, color: 'yellow' }, { text: '. Книга квестов → «Заказы Ратибора».', color: 'gray' }]);
   s.runCommandSilent('tellraw ' + who + ' ' + msg);
@@ -71,7 +104,7 @@ PlayerEvents.loggedIn(function (e) {
   s.scheduleInTicks(60, function () {
     // 1.4.0 (audit A10): a player who left within these 3 s would get the week written with no board applied
     if (p.isRemoved() || s.getPlayerList().getPlayer(p.uuid) == null) return;
-    try { var w = rtbWeek(); if (rtbApply(p, w)) rtbTell(s, p.username, w); } catch (err) { console.warn('[ratibor] login: ' + err); }
+    try { var w = rtbWeek(); if (rtbApply(p, w)) rtbTell(s, p, w); } catch (err) { console.warn('[ratibor] login: ' + err); }
   });
 });
 
@@ -83,8 +116,9 @@ ServerEvents.tick(function (e) {
     var w = rtbWeek(), pd = s.persistentData;
     if (pd.contains('rtb_week') && pd.getInt('rtb_week') === w) return;
     pd.putInt('rtb_week', w);
-    var any = false;
-    s.players.forEach(function (p) { if (rtbApply(p, w)) any = true; });
-    if (any) rtbTell(s, '@a', w);
+    // each guild has its own board now: everyone online is told their guild's orders
+    var told = false;
+    s.players.forEach(function (p) { try { if (rtbApply(p, w)) told = true; } catch (err) { console.warn('[ratibor] week for ' + p.username + ': ' + err); } });
+    if (told) s.players.forEach(function (p) { rtbTell(s, p, w); });
   } catch (err) { console.warn('[ratibor] tick: ' + err); }
 });

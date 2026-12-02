@@ -1,0 +1,108 @@
+// AvgustovStory 1.4.0 (03.12.2026, user: "Наши фичи на KubeJS"; the analysis of the guild's play: it plays from
+// adventures, and the economy had nothing to spend on): «Посылка Предтеч» — a supply cache for trips.
+// While somebody plays, about every 2 hours of online time a parcel is announced 600-1500 blocks from a random player in
+// the overworld (inside the world border), with a map waypoint for everyone online (and for those who log in later).
+// Nothing is generated in advance: the blocks are placed only when a player comes within 48 blocks and the chunk is
+// already loaded, so the parcel never forces chunk generation on the main thread. The cache is a barrel with the loot
+// table avgustov:parcel/mid (coins, brass-era materials, sometimes a guardian token) next to a signal fire whose smoke
+// column is visible from afar. A parcel nobody reaches within 72 hours is withdrawn, and the next one is announced.
+// State: server persistentData avpc_* (one parcel at a time).
+const AVPC_EVERY_MS = 2 * 3600 * 1000, AVPC_EXPIRE_MS = 72 * 3600 * 1000, AVPC_MIN = 600, AVPC_MAX = 1500;
+const AVPC_HM = Java.loadClass('net.minecraft.world.level.levelgen.Heightmap$Types');
+const AVPC_POS = Java.loadClass('net.minecraft.core.BlockPos');
+
+function avpcWaypoint(s, p, x, z) {
+  s.runCommandSilent('execute as ' + p.username + ' run ftbchunks waypoint add "Посылка Предтеч" ' + x + ' 80 ' + z + ' minecraft:overworld');
+}
+function avpcTell(s, p, x, z, fresh) {
+  var d = Math.round(Math.sqrt(Math.pow(p.x - x, 2) + Math.pow(p.z - z, 2)));
+  s.runCommandSilent('tellraw ' + p.username + ' ' + JSON.stringify([{ text: '✉ ', color: 'gold' },
+    { text: fresh ? 'Предтечи оставили посылку: ' : 'Посылка Предтеч ещё ждёт: ', color: 'gold' },
+    { text: x + ' ~ ' + z, color: 'yellow' }, { text: ' (≈' + d + ' блоков от вас, метка на карте). Ищите столб дыма.', color: 'gray' }]));
+}
+// announce a new parcel near a random overworld player; returns 'x z' or null
+function avpcCreate(s) {
+  var lvl = s.overworld(), ps = [];
+  s.players.forEach(function (p) { if (!p.isSpectator() && String(p.level.dimension) === 'minecraft:overworld') ps.push(p); });
+  if (!ps.length) return null;
+  var p = ps[Math.floor(Math.random() * ps.length)], half = lvl.getWorldBorder().getSize() / 2 - 200;
+  var cx = lvl.getWorldBorder().getCenterX(), cz = lvl.getWorldBorder().getCenterZ();
+  for (var i = 0; i < 12; i++) {
+    var a = Math.random() * Math.PI * 2, r = AVPC_MIN + Math.random() * (AVPC_MAX - AVPC_MIN);
+    var x = Math.round(p.x + Math.cos(a) * r), z = Math.round(p.z + Math.sin(a) * r);
+    if (Math.abs(x - cx) > half || Math.abs(z - cz) > half) continue;
+    var near = false;
+    s.players.forEach(function (q) { if (Math.pow(q.x - x, 2) + Math.pow(q.z - z, 2) < 300 * 300) near = true; });
+    if (near) continue;
+    var pd = s.persistentData;
+    pd.putString('avpc_at', x + ' ' + z); pd.putLong('avpc_since', Date.now()); pd.putBoolean('avpc_placed', false);
+    s.players.forEach(function (q) { avpcWaypoint(s, q, x, z); avpcTell(s, q, x, z, true); });
+    console.info('[parcels] announced at ' + x + ' ' + z + ' (near ' + p.username + ')');
+    return x + ' ' + z;
+  }
+  return null;
+}
+// place the cache once a player is close and the chunk is loaded; returns true when placed
+function avpcPlace(s, x, z) {
+  var lvl = s.overworld();
+  if (!lvl.isLoaded(new AVPC_POS(x, 64, z)) || !lvl.isLoaded(new AVPC_POS(x + 1, 64, z))) return false;
+  var y = lvl.getHeight(AVPC_HM.MOTION_BLOCKING_NO_LEAVES, x, z);
+  s.runCommandSilent('execute in minecraft:overworld run setblock ' + x + ' ' + y + ' ' + z + ' minecraft:barrel[facing=up]{LootTable:"avgustov:parcel/mid"}');
+  s.runCommandSilent('execute in minecraft:overworld run setblock ' + (x + 1) + ' ' + y + ' ' + z + ' minecraft:hay_block');
+  s.runCommandSilent('execute in minecraft:overworld run setblock ' + (x + 1) + ' ' + (y + 1) + ' ' + z + ' minecraft:campfire[signal_fire=true,lit=true]');
+  console.info('[parcels] placed at ' + x + ' ' + y + ' ' + z);
+  return true;
+}
+
+ServerEvents.tick(function (e) {
+  var s = e.server;
+  if (s.tickCount % 600 !== 0 || s.players.size() === 0) return;
+  try {
+    var pd = s.persistentData, now = Date.now();
+    if (!pd.contains('avpc_next')) pd.putLong('avpc_next', now + AVPC_EVERY_MS);
+    if (!pd.contains('avpc_at') || String(pd.getString('avpc_at')) === '') {
+      // only online time counts: if nobody was on, the timer is pushed forward by the gap
+      var last = pd.contains('avpc_seen') ? pd.getLong('avpc_seen') : now;
+      if (now - last > 120000) pd.putLong('avpc_next', pd.getLong('avpc_next') + (now - last));
+      pd.putLong('avpc_seen', now);
+      if (now >= pd.getLong('avpc_next')) avpcCreate(s);
+      return;
+    }
+    pd.putLong('avpc_seen', now);
+    var at = String(pd.getString('avpc_at')).split(' '), x = Number(at[0]), z = Number(at[1]);
+    var close = null;
+    s.players.forEach(function (p) {
+      if (String(p.level.dimension) !== 'minecraft:overworld') return;
+      var d2 = Math.pow(p.x - x, 2) + Math.pow(p.z - z, 2);
+      if (!pd.getBoolean('avpc_placed') && d2 < 48 * 48) close = p;
+      if (pd.getBoolean('avpc_placed') && d2 < 6 * 6) close = p;
+    });
+    if (!pd.getBoolean('avpc_placed')) {
+      if (close != null && avpcPlace(s, x, z)) pd.putBoolean('avpc_placed', true);
+    } else if (close != null) {
+      // found: the next parcel comes in two hours of play
+      s.players.forEach(function (q) { s.runCommandSilent('tellraw ' + q.username + ' ' + JSON.stringify([{ text: '✉ ', color: 'gold' }, { text: close.username + ' нашёл посылку Предтеч.', color: 'gold' }])); });
+      console.info('[parcels] found by ' + close.username);
+      pd.putString('avpc_at', ''); pd.putLong('avpc_next', now + AVPC_EVERY_MS);
+      return;
+    }
+    if (now - pd.getLong('avpc_since') > AVPC_EXPIRE_MS) {
+      console.info('[parcels] withdrawn after 72 h at ' + x + ' ' + z);
+      pd.putString('avpc_at', ''); pd.putLong('avpc_next', now + AVPC_EVERY_MS);
+    }
+  } catch (err) { console.error('[parcels] ' + err); }
+});
+
+PlayerEvents.loggedIn(function (e) {
+  var p = e.player, s = p.server, pd = s.persistentData;
+  if (!pd.contains('avpc_at') || String(pd.getString('avpc_at')) === '') return;
+  s.scheduleInTicks(100, function () {
+    try {
+      if (p.isRemoved()) return;
+      var at = String(pd.getString('avpc_at')).split(' ');
+      if (at.length < 2) return;
+      avpcWaypoint(s, p, Number(at[0]), Number(at[1]));
+      avpcTell(s, p, Number(at[0]), Number(at[1]), false);
+    } catch (err) { console.error('[parcels] login: ' + err); }
+  });
+});

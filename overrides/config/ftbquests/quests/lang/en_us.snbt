@@ -128,6 +128,10 @@
 		" ",
 		"Netherite is made only in a superheated mixer: 4 scrap + 2 gold + 2 steel. Epic Knights gothic and kastenbrust plate upgrade to netherite on the smithing table keeping their enchantments, knight plate becomes Maximilian.",
 	]
+	quest.2DE62F1ABB789DC9.title: "Predecessor Parcels"
+	quest.2DE62F1ABB789DC9.quest_desc: [
+		"While you play, about every two hours a Predecessor parcel appears 600-1500 blocks from one of you: coordinates in the chat, a \"Посылка Предтеч\" waypoint on the map. Look for the signal smoke: the barrel holds coins, brass-era materials and sometimes a guardian token. A parcel nobody finds within three days is taken back and a new one appears.",
+	]
 	quest.18A4027B6BFF9CC3.title: "Rotation and Stress"
 	quest.18A4027B6BFF9CC3.quest_desc: [
 		"Every source adds capacity in su (stress units): Water Wheel 256, Large Water Wheel 512, Hand Crank 256, a windmill 512 per RPM it turns, a steam engine up to 16,384.",
@@ -1878,6 +1882,10 @@
 	quest.260BE6FE99990291.quest_desc: [
 		"Packagers PSI Compat: the packager now works with the portable storage interface. Put a packager next to the interface at a station and packages load into the train or ship by themselves and unload at the other end. Tick the task when the first package arrives.",
 	]
+	quest.712D3B93F8B17C38.title: "The Guild Post"
+	quest.712D3B93F8B17C38.quest_desc: [
+		"Give each of the four a frogport, each with their own address. Tick the task when everyone has received at least one package from the shared store.",
+	]
 	quest.22AA07129E9399F4.title: "Cardboard Air Mail"
 	quest.22AA07129E9399F4.quest_desc: [
 		"Create More: Package Couriers. The location transmitter (it takes a precision mechanism) sets the address, and a plane of cardboard, sticks and a firework rocket carries the package there, even across the world. Each flight costs one plane, and the destination must be loaded.",
@@ -2194,6 +2202,14 @@
 	quest.1028EC86159CF8AD.title: "Cosy Carriage"
 	quest.1028EC86159CF8AD.quest_desc: [
 		"Create: Interiors: chairs and sofas you can sit on in a moving train or ship.",
+	]
+	quest.7236B682E1FAFF63.title: "A Predecessor Station on the Line"
+	quest.7236B682E1FAFF63.quest_desc: [
+		"Somewhere in the world stand the abandoned stations of the Predecessors, the network from the page \"The Last Train\". Find one and lay your track to it. Tick the task when the guild train stops at its platform.",
+		" ",
+		"",
+		" ",
+		"§6Explorer's Compass:§r Createlosttrainstation (Create: Structures Arise).",
 	]
 	quest.40C6269F041F6C55.title: "Postbox"
 	quest.40C6269F041F6C55.quest_desc: [
@@ -2940,6 +2956,19 @@
 		"An engine with a swivelling nozzle: the ship manoeuvres without rudders.",
 	]
 	quest.5E0BD74945082AA2.title: "Pearlescent Levitite"
+	task.50304C249B333566.title: "Reach the lair of any guardian"
+	quest.3E67081737C85FCC.title: "A Flight to a Lair"
+	quest.3E67081737C85FCC.quest_desc: [
+		"A ship is the best way to cross half the world to the lair of a guardian: find a lair with the Explorer’s Compass (each boss quest says which), fly there on your own ship and tick the task. Waystones cost experience, a ship only fuel.",
+		" ",
+		"",
+		" ",
+		"§6Explorer's Compass (any of them):§r Aquamirae: Pirate Ship; Archaion: Ancient Keep; Bosses'Rise: Dragon Tower, Kraken Ship, Sandworm Nest, Underworld Arena, Yeti Hideout; Bosses of Mass Destruction: Gauntlet Arena, Lich Tower, Obsidilith Arena, Void Blossom; L_Ender's Cataclysm 1.21.1: Acropolis, Ancient Factory, Burning Arena, Cursed Pyramid and 21 more.",
+	]
+	quest.1986382465CB075A.title: "The Gunship"
+	quest.1986382465CB075A.quest_desc: [
+		"Mount a Create Big Cannons gun on a ship: against the Kraken and the Leviathan it is better to strike from the water or the air than from the shore. Tick the task when the gun fires from the deck.",
+	]
 	quest.53E47ED6DA088D05.title: "Masters of the Sky"
 	quest.53E47ED6DA088D05.quest_desc: [
 		"A fleet, cargo routes and jetpacks. The best gear will need boss trophies.",
