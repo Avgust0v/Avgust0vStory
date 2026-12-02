@@ -2439,6 +2439,10 @@
 		" ",
 		"",
 		" ",
+		"It does not appear by itself: place Burning Ashes (dropped by the Ignited Revenants of the arena) on the Altar of Fire.",
+		" ",
+		"",
+		" ",
 		"§6Explorer's Compass:§r Burning Arena (L_Ender's Cataclysm 1.21.1).",
 	]
 	quest.55CA5B20172A1007.title: "Ignitium"
@@ -2456,6 +2460,10 @@
 		"",
 		" ",
 		"The guardian of the Predecessors' rocket factory, with a star map in its core: see the Chronicle, page 9.",
+		" ",
+		"",
+		" ",
+		"It sleeps until woken: right-click it with a Nether Star, so bring one.",
 		" ",
 		"",
 		" ",
@@ -3466,6 +3474,10 @@
 	quest.0191994FE0A2F870.title: "Hero of the Village"
 	quest.0191994FE0A2F870.quest_desc: [
 		"Defeat a pillager raid. The Ravager is the main target, and Evokers drop the Totem of Undying.",
+		" ",
+		"",
+		" ",
+		"How to start one: kill a pillager patrol captain (with the banner), drink the ominous bottle it drops and enter a village. Ravagers come in the later waves.",
 	]
 	quest.2ED598306999F658.title: "Goblin Traders"
 	quest.2ED598306999F658.quest_desc: [
@@ -6114,7 +6126,7 @@
 	]
 	quest.08C43B6F1875CA10.title: "Chest With Teeth"
 	quest.08C43B6F1875CA10.quest_desc: [
-		"Mimics hide among dungeon chests. The reward is an artifact.",
+		"Mimics hide in underground campsites below Y 40, among the tents and chests. The reward is an artifact.",
 	]
 	task.4617DCA3CBDD714D.title: "Find an illager camp or outpost"
 	quest.3EB6DEE93DB0986D.title: "Illager Camp"
@@ -6299,6 +6311,10 @@
 	quest.7FF8E2A4E5AA959C.title: "The Hunter"
 	quest.7FF8E2A4E5AA959C.quest_desc: [
 		"The illager hunter kills animals for hides and lives in a forest hut. His boomerang comes back to the hand.",
+		" ",
+		"",
+		" ",
+		"§6Explorer's Compass:§r Hunter House (Hunters Return).",
 	]
 	quest.7FB7F3F4AC6AB52C.title: "Undead of the Lands"
 	quest.7FB7F3F4AC6AB52C.quest_desc: [
@@ -6382,7 +6398,7 @@
 		" ",
 		"",
 		" ",
-		"A flower that drinks light and life grows in lush caves. Cut it before it takes root.",
+		"A flower that drinks light and life grows underground, under almost any biome. Cut it before it takes root.",
 		" ",
 		"",
 		" ",
@@ -6469,6 +6485,10 @@
 		"",
 		" ",
 		"Chronicle: \"Cornelia swore to carry the runaways to warm water. She still holds her course, in the ice. We punished the hungry, and the cold punished both them and her.\"",
+		" ",
+		"",
+		" ",
+		"How to summon her: find a Shell Horn on the frozen pirate ships and blow it near water in the Ice Maze.",
 		" ",
 		"",
 		" ",
@@ -6574,7 +6594,7 @@
 		" ",
 		"",
 		" ",
-		"An ancient fortress in the dark forest holds a paladin his oath never released. He hits hard and takes hits well, and is nearly untouchable at range.",
+		"An ancient fortress in birch forests and plains holds a paladin his oath never released. He hits hard and takes hits well, and is nearly untouchable at range.",
 		" ",
 		"",
 		" ",
