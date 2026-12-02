@@ -1,0 +1,20 @@
+{
+  "advancements.create_ltab.lucky.title": "Повезло",
+  "advancements.create_ltab.lucky.description": "Выпейте зелье удачи",
+  "advancements.create_ltab.lemonskyryan.title": "Что это?",
+  "advancements.create_ltab.lemonskyryan.description": "Найдите тайный подарок в любимой постройке LemonskyRyan",
+  "advancements.create_ltab.the_castle.title": "Замок",
+  "advancements.create_ltab.the_castle.description": "Найдите замок разбойников",
+  "advancements.create_ltab.kings_castle.title": "Королевский замок",
+  "advancements.create_ltab.kings_castle.description": "Найдите замок короля",
+  "advancements.create_ltab.evoker_king.title": "Да здравствует король",
+  "advancements.create_ltab.evoker_king.description": "Убейте короля-заклинателя",
+  "enchantment.create_ltab.wanderer": "Странник",
+  "enchantment.create_ltab.wanderer.desc": "При ходьбе иногда даёт опыт.",
+  "item.create_ltab.potion_of_luck": "Зелье удачи",
+  "item.create_ltab.potion_of_luck_lore": "Повышает шанс найти в сундуках добычу получше",
+  "item.create_ltab.grot_map": "Карта исследователя: грот",
+  "item.create_ltab.kings_castle_map": "Карта исследователя: королевский замок",
+  "item.create_ltab.explorer_map": "Карта исследователя",
+  "flat_world_preset.minecraft.create": "Create: классическая плоскость"
+}

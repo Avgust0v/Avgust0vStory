@@ -1,0 +1,21 @@
+{
+  "deployer.key.value_edit_box": "Открыть поле ввода значения",
+  "stock_inventory_type.items": "Предметы",
+  "stock_inventory_type.unfinished_order": "Незавершённый заказ",
+  "stock_inventory_type.unfinished_order_line_1": "Все незавершённые заказы будут отправлены",
+  "stock_inventory_type.unfinished_order_line_2": "одновременно по нажатию «Отправить»",
+  "deployer.gui.factory_panel.not_affecting_recipe_tip_0": "Этот датчик не влияет",
+  "deployer.gui.factory_panel.not_affecting_recipe_tip_1": "на рецепт",
+  "deployer.gui.value_settings.press_to_open_value_box": "Нажмите %s, чтобы ввести своё количество",
+  "deployer.gui.value_settings.close": "Закрыть",
+  "deployer.gui.value_settings.save_and_close": "Сохранить и закрыть",
+  "deployer.factory_panel.transferring_switch": "Теперь передаётся: %s",
+  "deployer.factory_panel.transferring": "Передаётся: %s",
+  "deployer.factory_panel.no_connection_available": "Для этих панелей нет доступного соединения",
+  "panel_connection.deployer.stock_connection": "Заказы",
+  "panel_connection.deployer.redstone": "Редстоун",
+  "panel_connection.deployer.numbers": "Числа",
+  "panel_connection.deployer.string": "Строки",
+  "panel_connection.deployer.display": "Данные для табло",
+  "deployer.panel.panels_connected": "Панели подключены"
+}
