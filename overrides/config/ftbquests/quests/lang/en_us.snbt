@@ -2119,6 +2119,10 @@
 		"",
 		" ",
 		"Chronicle: \"Our trains linked every Predecessor city. The last one took the masters to the rocket factory, and the rails fell silent forever.\"",
+		" ",
+		"",
+		" ",
+		"Trains do not load chunks themselves: a train runs while someone is near and stops at unattended stations. Keep the stations where it must work without you loaded.",
 	]
 	quest.135D2D76A1165B42.title: "Train Doors"
 	quest.135D2D76A1165B42.quest_desc: [
@@ -2962,6 +2966,10 @@
 		"",
 		" ",
 		"Chronicle: \"Our first ship rose over this very valley. Half a century later illager raiders flew ships like it.\"",
+		" ",
+		"",
+		" ",
+		"Careful: a rudder on a swivel bearing sometimes throws the ship into an uncontrolled flight, a known Aeronautics bug. If a ship flies away, an operator can find and stop it with /sablecleanup.",
 	]
 	quest.7AFB83E96F18CBFF.title: "Wings and Jet Thrust"
 	quest.7AFB83E96F18CBFF.quest_desc: [
