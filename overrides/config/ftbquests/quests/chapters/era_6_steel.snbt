@@ -225,6 +225,16 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					count: 2
+					id: "6706B51004BA8FFC"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -259,6 +269,26 @@
 					team_reward: true
 					type: "item"
 				}
+				{
+					count: 3
+					id: "514E2B7499042E3F"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 2
+					id: "02C8AA8E234812BC"
+					item: {
+						count: 1
+						id: "tfmg:heavy_plate"
+					}
+					team_reward: true
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -282,6 +312,26 @@
 					id: "002261AC64F11FC2"
 					type: "xp"
 					xp: 40
+				}
+				{
+					count: 2
+					id: "41824E5EDE663501"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4A0AEA011AF25234"
+					item: {
+						count: 1
+						id: "tfmg:steel_ingot"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [
@@ -329,6 +379,16 @@
 					id: "5CDAF8E541992F43"
 					type: "xp"
 					xp: 80
+				}
+				{
+					count: 3
+					id: "1BC9E75CDC76A5CD"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [
@@ -381,6 +441,16 @@
 				{
 					count: 8
 					id: "169831845F387D8A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 3
+					id: "6E222EC161558624"
 					item: {
 						count: 1
 						id: "numismatics:cog"

@@ -166,6 +166,16 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					count: 2
+					id: "5187CD4E828D8499"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -189,6 +199,26 @@
 					id: "71EBD3C17EF4BC37"
 					type: "xp"
 					xp: 40
+				}
+				{
+					count: 2
+					id: "59DEF533A208D1B9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 4
+					id: "318FC84B5D4BC9F0"
+					item: {
+						count: 1
+						id: "create:railway_casing"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [
@@ -219,6 +249,26 @@
 					id: "034F3CF1192020EA"
 					type: "xp"
 					xp: 40
+				}
+				{
+					count: 2
+					id: "4A7E58174816AD3E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 2
+					id: "59478941A5CC09C6"
+					item: {
+						count: 1
+						id: "create:track_signal"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [
@@ -254,6 +304,26 @@
 					team_reward: true
 					type: "item"
 				}
+				{
+					count: 2
+					id: "3A015ABF21C14A3A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 2
+					id: "298AE0C1A519B606"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+					team_reward: true
+					type: "item"
+				}
 			]
 			tasks: [
 				{
@@ -277,6 +347,26 @@
 					id: "545DDC379506979F"
 					type: "xp"
 					xp: 40
+				}
+				{
+					count: 2
+					id: "3B9E4513B7A5449D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6D8054CCB1EA3CF4"
+					item: {
+						count: 1
+						id: "create:train_door"
+					}
+					team_reward: true
+					type: "item"
 				}
 			]
 			tasks: [
@@ -330,6 +420,16 @@
 				{
 					count: 3
 					id: "31BF39B9FB775178"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 3
+					id: "2462C88910C8B920"
 					item: {
 						count: 1
 						id: "numismatics:cog"
