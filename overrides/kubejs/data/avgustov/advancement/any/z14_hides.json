@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "naturalist:fur",
+       "naturalist:fat",
+       "naturalist:tooth",
+       "crittersandcompanions:dragonfly_wing"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

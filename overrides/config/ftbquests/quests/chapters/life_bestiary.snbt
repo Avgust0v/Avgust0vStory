@@ -93,7 +93,7 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: -2.0d
 			y: 0.0d
 		}
 		{
@@ -117,7 +117,7 @@
 				}
 			]
 			x: 2.0d
-			y: 3.75d
+			y: 2.5d
 		}
 		{
 			dependencies: ["648CA8E4002792F8"]
@@ -149,8 +149,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -2.5d
+			x: 2.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["107929A294983AF4"]
@@ -208,7 +208,7 @@
 				}
 			]
 			x: 4.0d
-			y: 5.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["648CA8E4002792F8"]
@@ -241,12 +241,11 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.25d
+			x: 0.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["648CA8E4002792F8", "0212EF427C731405"]
-			hide_dependency_lines: true
 			id: "170EB030A9F86563"
 			optional: true
 			rewards: [
@@ -268,7 +267,7 @@
 				}
 			]
 			x: 0.0d
-			y: 3.75d
+			y: -2.5d
 		}
 		{
 			dependencies: ["648CA8E4002792F8"]
@@ -331,7 +330,7 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 4.0d
 			y: 1.25d
 		}
 		{
@@ -362,8 +361,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 1.25d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["097E890E050C296D"]
@@ -393,8 +392,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 1.25d
+			x: 8.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["097E890E050C296D"]
@@ -426,8 +425,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 8.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["53427463D093ECE7", "5ACE0163F6203D78"]
@@ -460,8 +459,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 10.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["648CA8E4002792F8"]
@@ -496,7 +495,7 @@
 				}
 			]
 			x: 2.0d
-			y: -2.5d
+			y: -1.25d
 		}
 		{
 			dependencies: ["061A25FE70E5C239"]
@@ -527,7 +526,7 @@
 				}
 			]
 			x: 4.0d
-			y: -3.75d
+			y: -1.25d
 		}
 		{
 			dependencies: ["061A25FE70E5C239", "38351AA20081E7AE"]
@@ -616,7 +615,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 10.0d
+			x: 12.0d
 			y: 0.0d
 		}
 		{
@@ -653,11 +652,10 @@
 				}
 			]
 			x: 0.0d
-			y: 5.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["648CA8E4002792F8", "4EFDEBDB7A6D75CA"]
-			hide_dependency_lines: true
 			id: "6761C7B4E826A261"
 			optional: true
 			rewards: [
@@ -679,8 +677,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -3.75d
+			x: 4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7EE2EA2995FDE8B4", "01C986BA577293FD"]
@@ -705,8 +703,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 6.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["61F5087944156F29"]
@@ -754,7 +752,7 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 4.0d
 			y: -3.75d
 		}
 		{
@@ -783,7 +781,7 @@
 				}
 			]
 			x: -2.0d
-			y: -1.25d
+			y: 3.75d
 		}
 		{
 			dependencies: ["648CA8E4002792F8"]
@@ -854,7 +852,7 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
+			x: 6.0d
 			y: 2.5d
 		}
 		{
@@ -882,8 +880,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 3.75d
+			x: 8.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["53427463D093ECE7"]
@@ -918,8 +916,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 1.25d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["097E890E050C296D", "0212EF427C731405"]
@@ -954,8 +952,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.5d
+			x: 8.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["648CA8E4002792F8"]
@@ -983,10 +981,11 @@
 				}
 			]
 			x: -2.0d
-			y: 0.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["648CA8E4002792F8"]
+			hide_dependency_lines: true
 			icon: {
 				id: "ribbits:maraca"
 			}
@@ -1008,11 +1007,12 @@
 					type: "structure"
 				}
 			]
-			x: 2.0d
-			y: -1.25d
+			x: 0.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["648CA8E4002792F8", "0212EF427C731405"]
+			hide_dependency_lines: true
 			icon: {
 				id: "eternalnether:soul_stone"
 			}
@@ -1038,7 +1038,69 @@
 					type: "checkmark"
 				}
 			]
-			x: -2.0d
+			x: 0.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["46BB8658D89E5BEA"]
+			icon: {
+				id: "naturalist:fur"
+			}
+			id: "0AF2C49D4E4D390C"
+			optional: true
+			rewards: [
+				{
+					id: "6BE64CBD04F09FA0"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "249B479D649E1AAF"
+					item: {
+						count: 1
+						id: "naturalist:fur"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7C36ADB8420D8560"
+					item: {
+						count: 1
+						id: "naturalist:fat"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "413914B9E0F79AC7"
+					item: {
+						count: 1
+						id: "naturalist:tooth"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "39526540F6EFE6CD"
+					item: {
+						count: 1
+						id: "crittersandcompanions:dragonfly_wing"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/z14_hides"
+					criterion: ""
+					id: "4BC0D59BE7EE4F19"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
 			y: 3.75d
 		}
 	]

@@ -3040,6 +3040,9 @@
 		"At the sewing table you stitch a lining into armor: a warm one for the snow, a cooling one for deserts and the Nether. Any armor becomes clothing for the weather.",
 	]
 	quest.3B17E29D075C8592.title: "Warm Lining"
+	quest.3B17E29D075C8592.quest_desc: [
+		"Warm string is sewn on the same table: string + a sun fern leaf, or string + beast fur (2 string).",
+	]
 	quest.7295133678F66227.title: "Cooling Lining"
 	quest.67F084DF55A23737.title: "Heater"
 	quest.67F084DF55A23737.quest_desc: [
@@ -3400,6 +3403,15 @@
 		"",
 		" ",
 		"§6Explorer's Compass:§r Piglin Manor (Eternal Nether).",
+	]
+	task.4BC0D59BE7EE4F19.title: "Any item from the list"
+	quest.0AF2C49D4E4D390C.title: "Hides and Beast Trophies"
+	quest.0AF2C49D4E4D390C.quest_desc: [
+		"Beast drops now have a use. §6Fur§r (bears, tigers, lions, mammoths, moles, rats, capybaras): string + fur on the sewing table = 2 warm string, the material of the warm lining against the cold; 4 fur make leather. §6Fat§r (whales, mammoths, boars) burns in furnaces and burners and makes 2 candles with string. §6Antlers, teeth, crab shells and claws§r go into a millstone or crushing wheel: bone meal for farms. §6Dragonfly wings§r: 4 make a phantom membrane (elytra repair, slow falling). Penguin feathers, Earth Mobs feet and eyes, tropical slime become their vanilla twins; a scorpion gland makes a fermented spider eye, withering dust with a poppy a wither rose.",
+		" ",
+		"",
+		" ",
+		"§7Any one item from the list completes the quest, the rest are optional (click for the recipe).§r",
 	]
 	chapter.5C651509E771767F.title: "&#2A9D8FVillagers and Trade&r"
 	chapter.5C651509E771767F.subtitle: "Trading, coins, village guards and villagers working Create machines."
