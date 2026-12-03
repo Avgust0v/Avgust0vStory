@@ -5,6 +5,9 @@ Create Collision Crashfix — Umpa — MIT — https://modrinth.com/mod/create-c
 Create: Trimmed — TorNato — MIT — https://modrinth.com/mod/create-trimmed
 Sable Explosion Fix — MIT — https://modrinth.com/mod/sable-explosions-fix
 Iris Veil Compat — LGPL-3.0 — https://modrinth.com/mod/iris-veil-compat (исходники на GitHub, мод не изменён)
+Create Aeronautics: Vapor Trails — Levi — MIT — https://modrinth.com/mod/dr8kBf9e (исходники: https://github.com/levisnakes/create-aeronautics-vapor-trails)
+Particle Interactions — Enchanted_Games — CC BY-NC 4.0 — https://modrinth.com/mod/Js4y2r4d
+  Лицензия: https://creativecommons.org/licenses/by-nc/4.0/ — мод не изменён, сборка некоммерческая.
   Все моды не изменены.
 AvgustovStory CC RU (ресурспак, наш) — русские подписи для Colourful Containers из ванильного ru_ru Minecraft.
 AvgustovStory Hot Air (ресурспак, наш) — текстуры горячего воздуха Create Aeronautics (Create Aeronautics — MIT) в виде редких пиксельных клочьев и облачков с просветами, чтобы под шейдерами шар не закрывала сплошная пелена.

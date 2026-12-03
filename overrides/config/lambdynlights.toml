@@ -24,7 +24,7 @@ chunk_rebuild_scheduler = "culling"
 	# Creeper lighting mode. May be off, simple or fancy.
 	creeper = "simple"
 	# TNT lighting mode. May be off, simple or fancy.
-	tnt = "off"
+	tnt = "simple"
 	# Enables dynamic lighting of beacon or end gateway beams.
 	beam = true
 	# Enables dynamic lighting of firefly particles from Firefly Bushes.

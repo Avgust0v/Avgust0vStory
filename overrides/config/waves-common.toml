@@ -13,11 +13,11 @@ waveSpawnDistance = 0.0
 #Additional amount of waves to spawn.
 # Default: 0.7
 # Range: 0.0 ~ 1.7976931348623157E308
-waveSpawnAmount = 0.4
+waveSpawnAmount = 0.7
 #Time in ticks between each spawn sequence of waves. Set to 0 to disable waves.
 # Default: 20
 # Range: > 0
-waveSpawnFrequency = 30
+waveSpawnFrequency = 20
 #Maximum spawn distance from shore.
 # Default: 48.0
 # Range: 0.0 ~ 1.7976931348623157E308
