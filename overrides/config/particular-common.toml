@@ -6,13 +6,13 @@
 	#угольки, крошки торта и капли лавы выключены — их рисует Subtle Effects; падающие листья — Falling Leaves.
 	[general.enabledEffects]
 		#Enable water splash particles
-		waterSplash = false
+		waterSplash = true
 		#Enable cascade particles
 		cascades = true
 		#Enable waterfall spray particles
-		waterfallSpray = true
+		waterfallSpray = false
 		#Enable firefly particles
-		fireflies = false
+		fireflies = true
 		#Enable falling leaves particles
 		fallingLeaves = false
 		#Enable cave dust particles
@@ -30,9 +30,9 @@
 		#Enable water drip ripples
 		waterDripRipples = true
 		#Enable cake eating particles
-		cakeEatingParticles = false
+		cakeEatingParticles = true
 		#Enable emissive lava drips
-		emissiveLavaDrips = false
+		emissiveLavaDrips = true
 		#Enable lava splash particles when entities hit lava
 		lavaSplash = true
 		#Enable water splash and wake particles for Sable sub-levels (ships, boats, vehicles)
@@ -44,9 +44,9 @@
 		#Enable snow falling off leaves that have snow on top or while it is snowing
 		leafSnow = true
 		#Enable visible breath from players and mobs in cold places
-		coldBreath = false
+		coldBreath = true
 		#Enable dust kicked up when running or landing on loose ground such as sand, dirt, gravel and snow
-		footstepDust = false
+		footstepDust = true
 		#Enable pollen drifting off flowers during the day
 		pollen = true
 		#Enable spores drifting off moss and mushrooms
@@ -176,7 +176,7 @@
 			#Whether soft water entries should emit bubbles and tiny falling-water droplets instead of a full splash
 			softEntryParticles = true
 			#Use 1-voxel cuboid particles for waterfall spray
-			cuboidWaterfallSpray = false
+			cuboidWaterfallSpray = true
 			#Use 1-voxel cuboid particles for splash droplets
 			cuboidSplashDroplets = true
 			#Tint cuboid waterfall spray using the local biome water color

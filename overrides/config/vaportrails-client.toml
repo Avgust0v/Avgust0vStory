@@ -104,7 +104,7 @@
 
 [waterWake]
 	#V-shaped foam trail behind a hull moving through water.
-	enabled = false
+	enabled = true
 	#Minimum ship speed for a wake (m/s).
 	# Default: 2.0
 	# Range: 0.5 ~ 40.0

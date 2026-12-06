@@ -1,5 +1,6 @@
 {
   "lantern_state": "false",
   "chain_state": "false",
-  "chest_easing": "DEFAULT"
+  "hanging_sign_state": "false",
+  "chest_easing": "LINEAR"
 }

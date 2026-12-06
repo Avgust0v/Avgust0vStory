@@ -1,6 +1,6 @@
 [slime]
 	#Slime Blobs Enabled
-	enabled = false
+	enabled = true
 	#Slime blob RGB color (0x000000 - 0xFFFFFF)
 	# Default: 8978297
 	# Range: 0 ~ 16777215
