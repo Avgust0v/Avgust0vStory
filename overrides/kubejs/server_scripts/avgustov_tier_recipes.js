@@ -80,4 +80,12 @@ ServerEvents.recipes(event => {
   for (const [t, rid] of [['sword', 'refined_radiance_sword_recipe'], ['axe', 'refined_radiance_axe_recipe'],
       ['shovel', 'refined_radiance_shovel_recipe'], ['pickaxe', 'refinedradiancepickaxerecipe']])
     event.replaceOutput({ id: 'create_mf:' + rid }, 'minecraft:netherite_' + t, 'minecraft:iron_' + t)
+  // 9. 06.12.2026 (PLAN_ADDONS_WEAPONS.md): Fantasy Weapons in three steps. The smithing base of the plain / old / savage
+  //    blades is the Create SA brass sword (era 2, the blazing stone already needs the Nether), of the knightly ones the
+  //    TFMG steel sword (steel era); the named legends stay on the netherite sword. Same lists as tools/balance/weapon_tiers.js
+  //    (FW_SMITH / FW_STEEL); the infected_sharp_* blades are smithed from sharp_* and need no swap.
+  const FW_SMITH = /^fantasy_weapons:weapon_(old_blade|old_broadsword|old_dagger|old_knight_hammer|sharp_sword|sharp_spear|sharp_curved_sword|savage_sword|savage_dagger|savage_spear|savage_hammer|thief_dagger|generic_rapier|estoc|misericorde|wakizashi|hefty_club|dead_gladiator_sword|desert_wind)$/
+  const FW_STEEL = /^fantasy_weapons:weapon_(knight_greatsword|knight_halberd|hero_claymore|zweihander|soldier_greatspear|eclipse_soldier_spear|silver_knight_sword|royal_greatsword|golden_halberd|golden_horns_battleaxe|golden_execution_battleaxe|great_katana|ronin_katana|black_katana|grave_sentinel_halberd|watchdog_greatsword|banished_knight_greatsword|crucible_greatsword|marai_executioner_sword|redeemer_sword|wandering_wizard_sword|dark_cover_sword|fog_guard_dagger|fog_guard_sword|evening_ghost_dagger|forgotten_trace_spear|twinned_glaive|frostbite_axe|phantom_needle)$/
+  event.replaceInput({ output: FW_SMITH }, 'minecraft:netherite_sword', 'create_sa:brass_sword')
+  event.replaceInput({ output: FW_STEEL }, 'minecraft:netherite_sword', 'tfmg:steel_sword')
 })

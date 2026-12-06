@@ -1,0 +1,44 @@
+{
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "fantasy_weapons:weapon_banished_knight_greatsword",
+              "fantasy_weapons:weapon_black_katana",
+              "fantasy_weapons:weapon_crucible_greatsword",
+              "fantasy_weapons:weapon_dark_cover_sword",
+              "fantasy_weapons:weapon_eclipse_soldier_spear",
+              "fantasy_weapons:weapon_evening_ghost_dagger",
+              "fantasy_weapons:weapon_fog_guard_dagger",
+              "fantasy_weapons:weapon_fog_guard_sword",
+              "fantasy_weapons:weapon_forgotten_trace_spear",
+              "fantasy_weapons:weapon_frostbite_axe",
+              "fantasy_weapons:weapon_golden_execution_battleaxe",
+              "fantasy_weapons:weapon_golden_halberd",
+              "fantasy_weapons:weapon_golden_horns_battleaxe",
+              "fantasy_weapons:weapon_grave_sentinel_halberd",
+              "fantasy_weapons:weapon_great_katana",
+              "fantasy_weapons:weapon_hero_claymore",
+              "fantasy_weapons:weapon_knight_greatsword",
+              "fantasy_weapons:weapon_knight_halberd",
+              "fantasy_weapons:weapon_marai_executioner_sword",
+              "fantasy_weapons:weapon_phantom_needle",
+              "fantasy_weapons:weapon_redeemer_sword",
+              "fantasy_weapons:weapon_ronin_katana",
+              "fantasy_weapons:weapon_royal_greatsword",
+              "fantasy_weapons:weapon_silver_knight_sword",
+              "fantasy_weapons:weapon_soldier_greatspear",
+              "fantasy_weapons:weapon_twinned_glaive",
+              "fantasy_weapons:weapon_wandering_wizard_sword",
+              "fantasy_weapons:weapon_watchdog_greatsword",
+              "fantasy_weapons:weapon_zweihander"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

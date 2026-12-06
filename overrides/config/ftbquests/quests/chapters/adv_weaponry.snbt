@@ -661,7 +661,7 @@
 			y: -1.25d
 		}
 		{
-			dependencies: ["51DA7801A67108D4"]
+			dependencies: ["0DA7C1628996CF9D"]
 			id: "7250BC396A7E5C1A"
 			optional: true
 			rewards: [
@@ -682,13 +682,13 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
+			x: 6.0d
 			y: -2.5d
 		}
 		{
-			dependencies: ["7250BC396A7E5C1A"]
+			dependencies: ["51DA7801A67108D4"]
 			icon: {
-				id: "fantasy_weapons:weapon_hero_claymore"
+				id: "fantasy_weapons:weapon_rivers_of_blood"
 			}
 			id: "5D2B6635742EA1A0"
 			optional: true
@@ -705,7 +705,7 @@
 					id: "4E2A40965C727BA6"
 					item: {
 						count: 1
-						id: "fantasy_weapons:weapon_hero_claymore"
+						id: "fantasy_weapons:weapon_rivers_of_blood"
 					}
 					optional_task: true
 					type: "item"
@@ -718,7 +718,77 @@
 				}
 			]
 			x: 12.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7250BC396A7E5C1A"]
+			icon: {
+				id: "fantasy_weapons:weapon_old_blade"
+			}
+			id: "FF881F5A0F3479A2"
+			optional: true
+			rewards: [
+				{
+					id: "08CFA6436B28AE91"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "F3C792867F7A6C84"
+					item: {
+						count: 1
+						id: "fantasy_weapons:weapon_old_blade"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:arsenal/fantasy_smith"
+					criterion: ""
+					id: "2D11090D5E7BF278"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
 			y: -3.75d
+		}
+		{
+			dependencies: ["5801D4A152775691"]
+			icon: {
+				id: "fantasy_weapons:weapon_knight_halberd"
+			}
+			id: "C7070032327312BA"
+			optional: true
+			rewards: [
+				{
+					id: "0060FF410B5BFE76"
+					type: "xp"
+					xp: 120
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5436D72F6408F481"
+					item: {
+						count: 1
+						id: "fantasy_weapons:weapon_knight_halberd"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:arsenal/fantasy_steel"
+					criterion: ""
+					id: "AF013B71FA151126"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["51DA7801A67108D4", "49C8E1C2CB9DF78F"]
