@@ -1,0 +1,7 @@
+{
+  "createcontraptionterminals.ponder.terminals.header": "Использование терминалов Tom's Simple Storage вместе с Create",
+  "createcontraptionterminals.ponder.terminals.text_1": "Терминалы хранилища легко получают доступ к содержимому хранилищ (Vault)",
+  "createcontraptionterminals.ponder.terminals.text_2": "Терминалы также работают на собранных механических конструкциях",
+  "createcontraptionterminals.ponder.terminals.text_3": "Терминал даёт доступ ко всему инвентарю механической конструкции",
+  "tooltip.cct.worksOnContraptions": "Работает на механических конструкциях Create"
+}

@@ -2,6 +2,7 @@
 //  - lead: TFMG only; Create Gunsmithing lead ore no longer generates, old veins drop TFMG raw lead;
 //  - nickel: TFMG only in the Overworld; Creating Space Overworld nickel off (Moon nickel stays), old veins drop TFMG raw nickel;
 //  - sulfur: Create Gunsmithing ore in the Nether; Create MF basalt sulfur off, Create MF ores drop Gunsmithing sulfur;
+//  - 1.5.0: Create Nuclear lead, steel and their nuggets/blocks join the TFMG rows (its lead ore is off, avgustov_addons_15.js);
 //  - platinum (Propulsion) about a third of before, thorium (New Age) half.
 // Create MF recipes asked for its own sulfur item only: they now take any #c:dusts/sulfur, and old Create MF sulfur stays usable.
 //
@@ -13,7 +14,7 @@
 // Choice: the mod whose ore stays (TFMG lead/nickel/aluminium, Gunsmithing sulfur/saltpeter), TFMG for industrial metals,
 // Create Deco / Create Crafts & Additions for the sheets Create players know.
 var AVU_UNIFY = [
-  ['c:ingots/lead', 'tfmg:lead_ingot', ['cgs:lead_ingot']],
+  ['c:ingots/lead', 'tfmg:lead_ingot', ['cgs:lead_ingot', 'createnuclear:lead_ingot']],
   ['c:ingots/nickel', 'tfmg:nickel_ingot', ['creatingspace:nickel_ingot']],
   ['c:plates/nickel', 'tfmg:nickel_sheet', ['creatingspace:nickel_sheet']],
   ['c:ingots/aluminum', 'tfmg:aluminum_ingot', ['creatingspace:aluminum_ingot']],
@@ -28,11 +29,11 @@ var AVU_UNIFY = [
   ['c:dusts/saltpeter', 'cgs:niter', ['tfmg:nitrate_dust']],
   // 1.4.0 (03.12.2026, tools/recipe_health.js): the same 3x3 grid made a TFMG block or nugget or another mod's one, and nine
   // steel nuggets made Epic Knights steel instead of TFMG steel (quests ask for TFMG steel). Steel scrap of Big Cannons stays.
-  ['c:ingots/steel', 'tfmg:steel_ingot', ['magistuarmory:steel_ingot', 'cgs:steel_ingot', 'createbigcannons:steel_ingot']],
-  ['c:nuggets/steel', 'tfmg:steel_nugget', ['magistuarmory:steel_nugget', 'cgs:steel_nugget']],
-  ['c:storage_blocks/steel', 'tfmg:steel_block', ['createbigcannons:steel_block', 'cgs:steel_block']],
-  ['c:storage_blocks/lead', 'tfmg:lead_block', ['cgs:lead_block']],
-  ['c:nuggets/lead', 'tfmg:lead_nugget', ['cgs:lead_nugget']],
+  ['c:ingots/steel', 'tfmg:steel_ingot', ['magistuarmory:steel_ingot', 'cgs:steel_ingot', 'createbigcannons:steel_ingot', 'createnuclear:steel_ingot']],
+  ['c:nuggets/steel', 'tfmg:steel_nugget', ['magistuarmory:steel_nugget', 'cgs:steel_nugget', 'createnuclear:steel_nugget']],
+  ['c:storage_blocks/steel', 'tfmg:steel_block', ['createbigcannons:steel_block', 'cgs:steel_block', 'createnuclear:steel_block']],
+  ['c:storage_blocks/lead', 'tfmg:lead_block', ['cgs:lead_block', 'createnuclear:lead_block']],
+  ['c:nuggets/lead', 'tfmg:lead_nugget', ['cgs:lead_nugget', 'createnuclear:lead_nugget']],
   ['c:storage_blocks/nickel', 'tfmg:nickel_block', ['creatingspace:nickel_block']],
   ['c:nuggets/nickel', 'tfmg:nickel_nugget', ['creatingspace:nickel_nugget']],
   ['c:storage_blocks/aluminum', 'tfmg:aluminum_block', ['creatingspace:aluminum_block']],

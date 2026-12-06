@@ -991,6 +991,34 @@
 			x: 24.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["7B3B79C13DB227E1", "27808AA5A81B22C5"]
+			icon: {
+				id: "tfmg:diesel_bucket"
+			}
+			id: "2FB00610555EAA54"
+			optional: true
+			rewards: [
+				{
+					id: "D5450784DCFA43B7"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "5BA7AF5C9EF6B9FE"
+					item: {
+						count: 1
+						id: "tfmg:diesel_bucket"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: -3.75d
+		}
 	]
 	tags: ["grp_eras"]
 }

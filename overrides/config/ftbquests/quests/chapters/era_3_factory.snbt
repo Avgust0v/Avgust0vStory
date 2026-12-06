@@ -1332,6 +1332,34 @@
 			x: 18.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["4A376E246EDCEF5F"]
+			icon: {
+				id: "toms_storage:storage_terminal"
+			}
+			id: "62AC52F4CEE9E32B"
+			optional: true
+			rewards: [
+				{
+					id: "7FA48C12BBC35A2E"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "79EDDAD7A9CAABD0"
+					item: {
+						count: 1
+						id: "toms_storage:storage_terminal"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.5d
+		}
 	]
 	tags: ["grp_eras"]
 }

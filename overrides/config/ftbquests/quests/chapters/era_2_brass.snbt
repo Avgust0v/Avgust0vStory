@@ -1612,6 +1612,62 @@
 			x: 16.0d
 			y: 0.0d
 		}
+		{
+			dependencies: ["2741FB41F86956F1", "0344DBE8C590C2BA"]
+			icon: {
+				id: "createprism:brass_glass_casing"
+			}
+			id: "771F138043DD4E9A"
+			optional: true
+			rewards: [
+				{
+					id: "F7EB5839F25F90A9"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "BDADB5D53F918E00"
+					item: {
+						count: 1
+						id: "createprism:brass_glass_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["6E0A417E075574BC"]
+			icon: {
+				id: "createaddition:straw"
+			}
+			id: "27808AA5A81B22C5"
+			optional: true
+			rewards: [
+				{
+					id: "9F07C3832C08BAA6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "68CBBD8F26FB2EA9"
+					item: {
+						count: 1
+						id: "createaddition:straw"
+					}
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 3.75d
+		}
 	]
 	tags: ["grp_eras"]
 }

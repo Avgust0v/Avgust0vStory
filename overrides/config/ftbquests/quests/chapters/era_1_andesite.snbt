@@ -1914,6 +1914,34 @@
 			x: 10.0d
 			y: -5.0d
 		}
+		{
+			dependencies: ["4EFDEBDB7A6D75CA"]
+			icon: {
+				id: "createprism:andesite_glass_casing"
+			}
+			id: "0344DBE8C590C2BA"
+			optional: true
+			rewards: [
+				{
+					id: "E18BEB8C884B6CC1"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "9284FA0BD77B2964"
+					item: {
+						count: 1
+						id: "createprism:andesite_glass_casing"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0d
+		}
 	]
 	tags: ["grp_eras"]
 }

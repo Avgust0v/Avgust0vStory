@@ -2088,7 +2088,7 @@
 		" ",
 		"",
 		" ",
-		"§6How it works:§r A train will not assemble without Train Controls; a second set facing backwards lets it run both ways. Right-click the controls and the train follows your movement keys. Fuel (coal, logs) in a chest or barrel on the train makes it faster; fuel in a Vault is not used.",
+		"§6How it works:§r A train will not assemble without Train Controls; a second set facing backwards lets it run both ways. Right-click the controls and the train follows your movement keys. Trains here are realistic: without fuel the train will not move. Coal, logs or other furnace fuel go in a chest or barrel on the train (fuel in a Vault is not used); later, TFMG diesel, gasoline or kerosene in a Steam 'n' Rails fuel tank.",
 		" ",
 		"§6Why:§r manual driving and a seat for the schedule driver.",
 	]
@@ -2123,6 +2123,8 @@
 		"",
 		" ",
 		"Trains do not load chunks themselves: a train runs while someone is near and stops at unattended stations. Keep the stations where it must work without you loaded.",
+		" "
+		"§6Fuel:§r trains here are realistic: without fuel the train will not move. Put coal, logs or other furnace fuel in a chest or barrel on the train (fuel in a Vault is not used). Later, a Steam 'n' Rails fuel tank with diesel."
 	]
 	quest.135D2D76A1165B42.title: "Train Doors"
 	quest.135D2D76A1165B42.quest_desc: [
@@ -2184,7 +2186,11 @@
 	]
 	quest.0C7817597691E087.title: "Fuel Tank"
 	quest.0C7817597691E087.quest_desc: [
-		"Liquid-fuel trains: later, diesel becomes the main fuel of your lines.",
+		"Trains here run only on fuel. Coal in a barrel does for the first lines; main lines live on liquid fuel."
+		" "
+		"§6How it works:§r the Steam 'n' Rails fuel tank (a fluid tank and a sturdy sheet) goes into the train and is filled by pipe or bucket. Any combustible works: TFMG diesel, gasoline, kerosene, gases and creosote, Diesel Generators diesel and biodiesel, Propulsion turpentine. Water and the like will not go in."
+		" "
+		"§6Why:§r the tank holds a lot and refuels at a station hands-free, through a portable fuel interface."
 	]
 	quest.05CF54651EECE600.title: "Long Train"
 	quest.05CF54651EECE600.quest_desc: [
@@ -2264,7 +2270,7 @@
 	]
 	quest.54ACDA619631C266.title: "Buffer Stop"
 	quest.54ACDA619631C266.quest_desc: [
-		"The Misc and Things train buffer goes at the end of a dead end so the train stays on the rails.",
+		"The Steam 'n' Rails track buffer goes at the end of a dead end so the train stays on the rails. There are buffers for narrow and wide gauge and the monorail, and dye recolours them. The Misc and Things buffer works too."
 	]
 	quest.0D1630844C98F34A.title: "Track Factory"
 	quest.0D1630844C98F34A.quest_desc: [
@@ -3366,6 +3372,8 @@
 	quest.5539ED7AAC4C0048.title: "Coke Oven"
 	quest.5539ED7AAC4C0048.quest_desc: [
 		"How: the TFMG coke oven bakes coal into coke. Coal comes from mining, from haunting charcoal with a soul-fire fan, or from washing.",
+		" ",
+		"Carbon dioxide leaves through the top of the oven — pump it into a TFMG Exhaust: it is made of cast iron (cast iron pipe, cast iron, iron bars), no steel needed. Steel smokestacks come later.",
 		" ",
 		"Why: the blast furnace needs coke for steel — no coke, no steel era.",
 		" ",
@@ -5694,17 +5702,33 @@
 	]
 	quest.7250BC396A7E5C1A.title: "Blazing Stone"
 	quest.7250BC396A7E5C1A.quest_desc: [
-		"Fantasy Weapons: 76 legendary weapons: claymores, katanas, halberds, rapiers, hammers.",
-		" ",
-		"How to make: a Blazing Stone is 4 blaze powder, 4 glowstone dust and stone. Smithing table: the template slot takes the item that picks the weapon (iron ingot for the Hero Claymore, raw copper for the Kingslayer), then a netherite sword and the blazing stone. JEI shows every recipe.",
+		"Fantasy Weapons: 76 weapons — claymores, katanas, halberds, rapiers, hammers. They come in three steps: smith (from a brass sword), steel (from a TFMG steel sword) and legendary (from a netherite sword)."
+		" "
+		"How to make: a Blazing Stone is 4 blaze powder, 4 glowstone dust and stone. Smithing table: the template slot takes the item that picks the weapon (andesite for the Old Blade, iron ingot for the Hero Claymore), then the base sword and the blazing stone. JEI shows every recipe."
+	]
+	quest.FF881F5A0F3479A2.title: "Smith's Blade"
+	quest.FF881F5A0F3479A2.quest_desc: [
+		"Any smith-step Fantasy Weapons weapon counts: old, sharp and savage blades, Thief Dagger, estoc, misericorde, wakizashi, hefty club."
+		" "
+		"Smithing table: template (andesite, granite, diorite, string, leather and so on), a brass sword and the blazing stone."
+		" "
+		"Tier T2, a little stronger than a brass sword: daggers damage 6.3, speed 2; swords and rapiers 7.9 and 1.6; spears 9.3 and 1.35; hammers and clubs 11.5 and 1.1."
+	]
+	quest.C7070032327312BA.title: "Steel Blade"
+	quest.C7070032327312BA.quest_desc: [
+		"Any steel-step Fantasy Weapons weapon counts: knight greatswords and halberds, Hero Claymore, zweihander, golden halberds and battleaxes, katanas, fog guard weapons."
+		" "
+		"Smithing table: template, a TFMG steel sword and the blazing stone."
+		" "
+		"Tier T4, a little stronger than a steel sword: daggers damage 8, speed 2; swords and katanas 10 and 1.6; spears, halberds and glaives 11.9 and 1.35; greatswords and battleaxes 14.5 and 1.1."
 	]
 	quest.5D2B6635742EA1A0.title: "Weapon of Legends"
 	quest.5D2B6635742EA1A0.quest_desc: [
-		"Any Fantasy Weapons weapon counts.",
-		" ",
-		"",
-		" ",
-		"Tier T5, a little stronger than a netherite sword, and different by kind: daggers damage 8.8, speed 2; swords, katanas and rapiers 11 and 1.6; spears, halberds and glaives 13 and 1.35; greatswords, hammers and battleaxes 16 and 1.1.",
+		"Any legendary Fantasy Weapons weapon counts: Rivers of Blood, Hand of Malenia, Dragonslayer Halberd, Kingslayer and the other named blades."
+		" "
+		"Smithing table: template (some from the End and the Deep Dark), a netherite sword and the blazing stone."
+		" "
+		"Tier T5, a little stronger than a netherite sword, and different by kind: daggers damage 8.8, speed 2; swords, katanas and rapiers 11 and 1.6; spears, halberds and glaives 13 and 1.35; greatswords, hammers and battleaxes 16 and 1.1."
 	]
 	task.33584954CDA1402B.title: "Any item from the list"
 	quest.40184F99961A1B00.title: "Geared Arsenal"
@@ -7143,4 +7167,108 @@
 	image.14257608E6E536AF.title: "Vanilla Guardians"
 	image.4A635952CE769FF5.title: "Cataclysm"
 	image.2FFD88A278348B9A.title: "Block Factory"
+	quest.0344DBE8C590C2BA.title: "Machine Under Glass"
+	quest.0344DBE8C590C2BA.quest_desc: [
+		"Prismatic Shine: glass casings for Create. Shafts, cogs and everything inside the machine show through the wall."
+		" "
+		"Chronicle: \"The Predecessors hid their machines behind stone. We put ours behind glass, so everyone can see them turn.\""
+		" "
+		"§6How it works:§r andesite alloy on glass (right-click) makes an andesite glass casing, a copper ingot on glass a copper one. Clear variants come from the stonecutter. There are also glass scaffolding and glass-encased pipes."
+		" "
+		"§6Why:§r it works like a normal casing, and you see at once what has stopped."
+	]
+	quest.771F138043DD4E9A.title: "Brass Under Glass"
+	quest.771F138043DD4E9A.quest_desc: [
+		"A brass ingot on glass makes a brass glass casing. Later come the train one (on a brass glass casing, in the rails era) and the steel one (in the steel era)."
+		" "
+		"§6Why:§r brass machines are the most complex of the era, worth seeing whole."
+	]
+	quest.27808AA5A81B22C5.title: "Blaze With a Straw"
+	quest.27808AA5A81B22C5.quest_desc: [
+		"Crafts & Additions: a blaze burner can drink liquid fuel. Put a straw on it and pipe the fuel in."
+		" "
+		"Chronicle: \"The blaze we fed lava through a pipe never went out all winter. The stoker was sent home.\""
+		" "
+		"§6How it works:§r use a straw (right-click) on a blaze burner, then pipe a liquid in. A bucket of lava heats for about 17 minutes; plant oil and ethanol less; later TFMG diesel and gasoline 20 minutes each. Bioethanol superheats, like a blaze cake. JEI lists every fuel under \"Liquid Burning\"."
+		" "
+		"§6Why:§r furnaces and mixers stay hot on their own, no coal, no hands."
+	]
+	quest.62AC52F4CEE9E32B.title: "Storage in a Terminal"
+	quest.62AC52F4CEE9E32B.quest_desc: [
+		"Tom's Simple Storage: one terminal shows every chest, barrel and vault linked to an inventory connector. Search, sorting and crafting straight from storage."
+		" "
+		"Chronicle: \"The Predecessors' archive had thousands of crates and one clerk. He knew where everything was.\""
+		" "
+		"§6How it works:§r place the inventory connector against your storage (cables reach farther ones), and a terminal on it. The crafting terminal adds a 3x3 grid. Parts need a brass casing and an electron tube; the wireless terminal needs a precision mechanism (rails era)."
+		" "
+		"§6Why:§r the whole warehouse in one window, while Create keeps filling the chests."
+	]
+	quest.13D4157F0CE0564A.title: "Bogies for Every Taste"
+	quest.13D4157F0CE0564A.quest_desc: [
+		"Blocks & Bogies: 57 train bogies — steam ones with valve gear, long freight trucks, heavy multi-axle ones."
+		" "
+		"§6How it works:§r hold a railway casing and press the bogey menu key (default ALT). The Steam 'n' Rails menu has an \"Open Blocks & Bogies Menu\" button: pick type, style, axle count and size there. Tick the task once you have placed one."
+		" "
+		"§6Why:§r a train that looks like a train."
+	]
+	quest.13C727521A4E83E7.title: "Terminal on a Train"
+	quest.13C727521A4E83E7.quest_desc: [
+		"Create Contraption Terminals: a storage terminal works on an assembled contraption too — a train, a ship, an elevator. Every crate and vault of the train shows as one storage."
+		" "
+		"§6How it works:§r put a Tom's storage terminal (or crafting terminal) on the train next to its crates and vaults and assemble it. Right-click the terminal while moving or at a station to open the whole train inventory. A terminal next to a Create vault sees it even without a connector. Tick the task once you have opened the train storage."
+		" "
+		"§6Why:§r unload a freight train from one window right at the station."
+	]
+	quest.2FB00610555EAA54.title: "Diesel for the Blaze"
+	quest.2FB00610555EAA54.quest_desc: [
+		"TFMG oil feeds more than engines. A bucket of diesel or gasoline keeps a burner with a straw going for 20 minutes, crude oil 8, creosote 4."
+		" "
+		"§6Why:§r one pipe from the distillation tower feeds engines, furnaces and train fuel tanks alike."
+	]
+	quest.2D6D8D8005C88273.title: "The Yellow Stone"
+	quest.2D6D8D8005C88273.quest_desc: [
+		"Create Nuclear: uranium ore lies deep, below Y 16. Don't carry it around for long: it is radioactive."
+		" "
+		"Chronicle: \"This stone was the last thing the Predecessors found. Their notes on it stop mid-sentence.\""
+		" "
+		"§6How it works:§r raw uranium through crushing wheels gives uranium powder, a mixer turns it into liquid uranium, a press into yellowcake. The cake is enriched by a fan blowing through enriched fire (JEI, \"Enriching\")."
+		" "
+		"§6Why:§r fuel for the atomic reactor."
+	]
+	quest.2EF0E1900B083F94.title: "Fuel Rod"
+	quest.2EF0E1900B083F94.quest_desc: [
+		"Five enriched yellowcakes make a uranium rod. A graphite rod (steel and graphene) cools its neighbours; a thorium rod is weaker than uranium but heats too."
+		" "
+		"§6How it works:§r thorium comes from New Age: thorium ground on a millstone gives thorium dust, a heated mixer liquid thorium, a press ingots, five ingots a thorium rod."
+		" "
+		"§6Why:§r placing uranium and graphite rods in the core is how you steer the reactor."
+	]
+	quest.3266F5427D80DEFC.title: "Atomic Reactor"
+	quest.3266F5427D80DEFC.quest_desc: [
+		"The Create Nuclear reactor is the strongest source of rotation in the pack: millions of stress units from one shaft."
+		" "
+		"§6How it works:§r the controller is made on a mechanical crafter (reactor casings, 4 netherite ingots, a nether star, electron tubes, a vault). Around it: the core, a frame of reinforced glass, a cooler, a rod input, a fluid input and a shaft output; the shape follows the reactor blueprint. Cool it with water or liquid nitrogen."
+		" "
+		"§cCareful:§r an overheated reactor explodes and leaves an irradiated wasteland; every player on the server is warned of overheating. Build it away from bases and watch the heat; a lead suit protects from radiation."
+		" "
+		"§6Why:§r power for the space era and the heaviest factories."
+	]
+	quest.00DCF38D76F36C03.title: "Handcar"
+	quest.00DCF38D76F36C03.quest_desc: [
+		"Steam 'n' Rails: the handcar is a small hand-powered rail cart. It needs no fuel: the driver pumps the lever."
+		" "
+		"Chronicle: \"The Predecessors walked their first lines on a handcar. The locomotive came later, once there was somewhere to go.\""
+		" "
+		"§6How it works:§r place the handcar on a track and sit down: it drives like a train with controls, only slowly. Pick it up with a wrench."
+		" "
+		"§6Why:§r ride your own rails right away, before the station and the first train."
+	]
+	quest.300961A4BF4DC3AE.title: "Refuelling at the Station"
+	quest.300961A4BF4DC3AE.quest_desc: [
+		"The Steam 'n' Rails portable fuel interface is a fuel pump for trains. It works like Create's portable fluid interface, only with fuel tanks."
+		" "
+		"§6How it works:§r place an interface by the track at the station with a pipe from a fuel tank, and a matching interface on the train facing it. While the train waits, its tanks fill up."
+		" "
+		"§6Why:§r a main line that never stops while the depot has diesel."
+	]
 }
