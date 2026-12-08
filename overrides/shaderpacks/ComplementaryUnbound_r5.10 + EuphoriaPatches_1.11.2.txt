@@ -1,6 +1,6 @@
 #AvgustovStory default: Complementary Unbound r5.10 through Euphoria Patches 1.11.2 (25.11.2026).
 #Plain r5.10 leaves whole chunks of the water surface undrawn; the Euphoria-patched build does not.
-#Owner-tuned: LOW base, shadows 6 chunks (96 blocks since 08.12.2026, was 128), SSAO off, water reflections Potato, block reflections off, Reimagined moon (Cubic Sun & Moon).
+#Owner-tuned: LOW base, shadows 4 chunks (64 blocks since 1.6.0; 96 on 08.12.2026, was 128), SSAO off, water reflections Potato, block reflections off, Reimagined moon (Cubic Sun & Moon).
 AAA_THIS_IS_A_EUPHORIA_PATCHES_SETTINGS_FILE=true
 AAB_FOR_EUPHORIA_PATCHES_VERSION_1_11_2=true
 BLOCK_REFLECT_QUALITY=0
@@ -11,4 +11,4 @@ SHADOW_QUALITY=0
 SSAO_QUALI_DEFINE=0
 SUN_MOON_STYLE_DEFINE=1
 WATER_REFLECT_QUALITY=1
-shadowDistance=96.0
+shadowDistance=64.0

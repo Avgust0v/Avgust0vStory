@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "AvgustovStory",
-  "version": "1.5.1",
+  "version": "1.6.0",
   "author": "Avgustov",
   "overrides": "overrides",
   "files": [
@@ -547,12 +547,6 @@
     {
       "projectID": 475117,
       "fileID": 7527945,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 1155936,
-      "fileID": 7208601,
       "required": true,
       "isLocked": false
     },
