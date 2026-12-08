@@ -6,15 +6,17 @@ Create: Trimmed — TorNato — MIT — https://modrinth.com/mod/create-trimmed
 Sable Explosion Fix — MIT — https://modrinth.com/mod/sable-explosions-fix
 Iris Veil Compat — LGPL-3.0 — https://modrinth.com/mod/iris-veil-compat (исходники на GitHub, мод не изменён)
 Create Aeronautics: Vapor Trails — Levi — MIT — https://modrinth.com/mod/MuzFaOWv (исходники: https://github.com/levisnakes/create-aeronautics-vapor-trails)
-Particle Interactions 0.6.2, неофициальный бэкпорт на 1.21.1 — Enchanted_Games — CC BY-NC 4.0 — https://modrinth.com/mod/particle-interactions (исходники: https://github.com/Enchanted-Games/block-place-particles)
-  Лицензия: https://creativecommons.org/licenses/by-nc/4.0/ — изменён: код 0.6.2 (для 1.21.4) перенесён на 1.21.1 — правки только под API 1.21.1, игровая логика та же; версия 0.6.2-avgustov+1.21.1, сборка некоммерческая.
-  Все моды не изменены.
+Particle Interactions 0.10.5 (наш форк avgustov.19), неофициальный бэкпорт на 1.21.1 — Enchanted_Games — CC BY-NC 4.0 — https://modrinth.com/mod/particle-interactions (исходники: https://github.com/Enchanted-Games/block-place-particles)
+  Лицензия: https://creativecommons.org/licenses/by-nc/4.0/ — изменён: код 0.10.5 перенесён на 1.21.1 и переработан под сборку: свои эффекты, стиль, настройки, ускорения; исходники форка — ветка backport-0.10-1.21.1
+  Остальные моды здесь не изменены, если не сказано иное.
+AAA Particles 2.2.3 — ChloePrime — MIT — https://modrinth.com/mod/aaa-particles (изменён: клиентские миксины, которые пропускают отрисовку Effekseer, пока нет ни одного эффекта)
+AvgustovStory Tweaks 1.0.0 (avgustov_tweaks, наш мод) — MIT — клиентские исправления: подсветка KubeJS и IrisVeil не работают вхолостую каждый кадр
 AvgustovStory CC RU (ресурспак, наш) — русские подписи для Colourful Containers из ванильного ru_ru Minecraft.
 AvgustovStory Hot Air (ресурспак, наш) — текстуры горячего воздуха Create Aeronautics (Create Aeronautics — MIT) в виде редких пиксельных клочьев и облачков с просветами, чтобы под шейдерами шар не закрывала сплошная пелена.
 
 Скачиваются с CurseForge по манифесту (с 19.11.2026, раньше лежали здесь): The Roads More Travelled, Paragliders, Create: Pillager Arise,
-Better Days, Explosive Enhancement, Euphoria Patches, Cut Through, Overflowing Bars, Jade Sable Compat, Create Optical, Basic Weapons,
-Backported Spears, Iron's Simple Blood, Charta, CorgiLib, Data Anchor, Just Enough Resources; ресурспаки Fast Better Grass, Cubic Leaves,
+Better Days, Euphoria Patches, Cut Through, Overflowing Bars, Jade Sable Compat, Create Optical, Basic Weapons,
+Backported Spears, Charta, CorgiLib, Data Anchor, Just Enough Resources; ресурспаки Fast Better Grass, Cubic Leaves,
 Fresh Patch - Rotten Creatures, FA+Spawn, Fresh Waystones; шейдер Photon.
 С 25.11.2026 (1.3.0) тоже по манифесту: Just Hammers, Camera Overhaul, Charta: Casino, Mine Chess, Traveler's Titles, VeinMiner,
 YUNG's Better Desert Temples, YUNG's Bridges, YUNG's Extras; ресурспаки RTF+, Pool Table and Billiards Balls, Fresh Patch - Variants and Ventures;

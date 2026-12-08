@@ -7,7 +7,7 @@
           {
             "type": "enhancedcelestials2core:min_nights_between",
             "settings": {
-              "min_nights": 48
+              "min_nights": 96
             }
           },
           {
@@ -19,7 +19,7 @@
             }
           }
         ],
-        "weight": 5
+        "weight": 2
       }
     }
   },

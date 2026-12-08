@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "bountifulbaubles:obsidian_skull",
+       "bountifulbaubles:wrath_pendant",
+       "bountifulbaubles:pride_pendant",
+       "bountifulbaubles:gluttony_pendant"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

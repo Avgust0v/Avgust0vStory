@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "connectedglass:borderless_glass",
+       "beautifulcampfires:spruce_campfire",
+       "beautifulcampfires:birch_campfire"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

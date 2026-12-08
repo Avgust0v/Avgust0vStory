@@ -2784,10 +2784,6 @@
 	quest.7B8F6AEC2CF0A28F.quest_desc: [
 		"A vehicle with a cutting head chews tunnels through rock as it drives.",
 	]
-	quest.5158C310BE2968DA.title: "Roller Coaster"
-	quest.5158C310BE2968DA.quest_desc: [
-		"Coaster tracks bend freely in space: loops, spirals, chain lifts. A fun park for your friends.",
-	]
 	quest.531D3ABE91DAFF2F.title: "Master of the Roads"
 	quest.531D3ABE91DAFF2F.quest_desc: [
 		"A wheeled car and a tracked tractor. Team goal: drive a convoy, the car and the tractor with a trailer on a swivel bearing, from one base to another and tick the checkmark.",
@@ -7270,5 +7266,155 @@
 		"§6How it works:§r place an interface by the track at the station with a pipe from a fuel tank, and a matching interface on the train facing it. While the train waits, its tanks fill up."
 		" "
 		"§6Why:§r a main line that never stops while the depot has diesel."
+	]
+	quest.156E3CABA6BF1F57.title: "Tank Hatch"
+	quest.156E3CABA6BF1F57.quest_desc: [
+		"Dragons Plus: the fluid hatch goes on a Create tank and makes it as handy as a barrel."
+		" "
+		"§6How it works:§r right-click the hatch with a bucket, bottle or other container. A full one is emptied into the tank, an empty one is filled from it. Made from a copper ingot and an item drain."
+		" "
+		"§6Also in the mod:§r fluid dyes (mixer recipes in JEI) and a dragon's breath cauldron."
+	]
+	quest.407EA05C3770CA0A.title: "A Workshop with Windows"
+	quest.407EA05C3770CA0A.quest_desc: [
+		"Create Deco: metal windows, doors, trapdoors, mesh fences, catwalks, hulls, lamps and bricks in Create colours: andesite, copper, brass, iron, zinc."
+		" "
+		"Chronicle: \"The Predecessors built not only machines but houses for them.\""
+		" "
+		"§6Task:§r any one of three: an andesite window, an andesite door or an andesite hull. The rest is in JEI by metal name."
+	]
+	quest.62ED13AA1AD82B30.title: "A Chair from a Casing"
+	quest.62ED13AA1AD82B30.quest_desc: [
+		"Create: Furnitures: chairs, tables, tall seats, pillars, fences and girders made from Create casings."
+		" "
+		"§6How it works:§r put a casing in a stonecutter: andesite, copper, brass or train casing. One casing gives any furniture of its metal."
+		" "
+		"§6Task:§r an andesite chair or an andesite table."
+	]
+	quest.6D79F37AA8A65B91.title: "A Call Bell"
+	quest.6D79F37AA8A65B91.quest_desc: [
+		"Broken Bad: a brass bell for the counter, to call the shopkeeper or gather the guild for dinner."
+		" "
+		"§6How it works:§r a brass sheet and a brass ingot on a crafting table; right-click to ring."
+		" "
+		"§6Also in the mod:§r long chemistry chains on Create machines: phosphorus, iodine, ammonia, catalysts. See JEI if you like big plants."
+	]
+	quest.230D95B20C06EEA7.title: "Magnet"
+	quest.230D95B20C06EEA7.quest_desc: [
+		"Simple Magnets: a magnet in your inventory pulls dropped items around you."
+		" "
+		"§6How it works:§r built on mechanical crafters from iron sheets, lapis, an ender pearl and redstone. Right-click to toggle. The advanced magnet (golden sheets, eye of ender, diamond, electron tube on a sequenced assembly line) reaches further and can be configured."
+		" "
+		"§6Also:§r a demagnetization coil next to a farm keeps magnets from stealing its output."
+	]
+	quest.0B5B5FA898ADC5B8.title: "Lifting Enchantments"
+	quest.0B5B5FA898ADC5B8.quest_desc: [
+		"Dis-Enchanting Table: lifts the enchantments off an item onto a book."
+		" "
+		"§6How it works:§r built on mechanical crafters: lapis, an electron tube, diamonds, a brass casing, obsidian. Put in an enchanted item and a plain book to get an enchanted book."
+		" "
+		"§6Why:§r good enchantments from loot junk move onto your own gear through an anvil."
+	]
+	quest.7A0949222D9B0662.title: "Factory Finish"
+	quest.7A0949222D9B0662.quest_desc: [
+		"Factory Blocks: finishes for a plant: grates, rusty plates, caution stripes, circuit panels, wall fans."
+		" "
+		"§6How it works:§r the base block is iron and stone on a crafting table. A stonecutter turns any block of the mod into any other."
+		" "
+		"§6Why:§r the workshop looks like a factory, not a stone box."
+	]
+	quest.478EACC6CA71464E.title: "Trash Can"
+	quest.478EACC6CA71464E.quest_desc: [
+		"Trash Cans: trash cans destroy whatever goes into them."
+		" "
+		"§6How it works:§r the item can is stone, cobblestone and a chest; the liquid one takes a bucket instead of the chest. Feed it a funnel or pipe with the surplus: cobblestone, gravel, extra water. The can has a filter."
+		" "
+		"§6Why:§r storage does not fill up with waste and the line keeps running."
+	]
+	quest.446C467D3AFABDA4.title: "Headlights and Grab Rails"
+	quest.446C467D3AFABDA4.quest_desc: [
+		"Bells & Whistles: train parts: headlights, grab rails, door and bogie steps, pilots, metro casing."
+		" "
+		"§6How it works:§r a headlight is an iron nugget and a torch; grab rails and steps come in andesite, brass or copper; metro casing is an iron sheet and green dye."
+		" "
+		"§6Task:§r a headlight, andesite grab rails or metro casing. Your train will look like a train, not a box on wheels."
+	]
+	quest.5897089C1462E775.title: "Create Trims"
+	quest.5897089C1462E775.quest_desc: [
+		"Create: Trimmed: brass, zinc, polished rose quartz and ender pearls work as armour trim materials."
+		" "
+		"§6How it works:§r smithing table: a trim template, the armour and the material (brass or zinc ingot, polished rose quartz, ender pearl). The pattern comes from the template, the colour from the material."
+		" "
+		"§6Task:§r tick the box once you have trimmed a piece."
+	]
+	quest.6344A85A3533284A.title: "Baubles"
+	quest.6344A85A3533284A.quest_desc: [
+		"BountifulBaubles: charms for accessory slots, like artifacts."
+		" "
+		"§6Examples:§r the obsidian skull (obsidian, blaze powder, magma cream, skeleton skull) halves fire damage and stops burning, but not lava. Sin pendants are made from an empty amulet of sin: wrath gives +2 damage, pride lets you step up blocks, gluttony makes you eat faster."
+		" "
+		"§6Task:§r any one of the four."
+	]
+	quest.08439ECB5C52D02C.title: "Grappling Hook"
+	quest.08439ECB5C52D02C.quest_desc: [
+		"Grappling Hook: the hook catches on a block; swing, climb up or down on it."
+		" "
+		"§6How it works:§r an iron pickaxe and a lead on a crafting table. Right-click to throw, jump to detach. Upgrades, the ender staff and long fall boots are in JEI."
+		" "
+		"§6Why:§r cliffs, ravines and towers without ladders."
+	]
+	quest.4052C76A931C5FF6.title: "A Sleeping Bag for the Road"
+	quest.4052C76A931C5FF6.quest_desc: [
+		"Comforts: sleeping bags and hammocks for trips."
+		" "
+		"§6How it works:§r place a sleeping bag while crouching, anywhere; sleep through the night while your spawn point stays at home. A hammock hangs from a rope and nail; nap in it during the day until evening."
+		" "
+		"§6Task:§r a white, brown or red sleeping bag, or a white hammock."
+	]
+	quest.211CAB26872AC2F6.title: "Cosy Home"
+	quest.211CAB26872AC2F6.quest_desc: [
+		"Two mods for the home. Connected Glass: borderless glass, so large windows merge into one pane. BeautifulCampfires: campfires from any wood, normal or soul."
+		" "
+		"§6How it works:§r borderless glass comes from plain glass on a crafting table, also coloured and as panes. A campfire is coal, logs of the wood you want and sticks."
+		" "
+		"§6Task:§r borderless glass, a spruce or a birch campfire."
+	]
+	quest.7D55180318047F4D.title: "Music by the Fire"
+	quest.7D55180318047F4D.quest_desc: [
+		"Immersive Melodies: lute, flute, bagpipe, piano, trumpet, drum and more."
+		" "
+		"§6How it works:§r hold an instrument and right-click to open the melody list. Load your own tune from a .midi or .abc file by dragging it into the window."
+		" "
+		"§6Task:§r a lute (string, sticks, planks) or a flute (stick and bone)."
+	]
+	quest.54D2858E1679C484.title: "Radio and Walkie-Talkies"
+	quest.54D2858E1679C484.quest_desc: [
+		"Analog Audio: radios, cassettes, a cassette deck, speakers and walkie-talkies."
+		" "
+		"§6How it works:§r radios and walkie-talkies tune to a frequency with a dial. Cassettes play on the deck, with pause, loop and volume."
+		" "
+		"§6Task:§r a radio (copper and a note block), a walkie-talkie or a cassette deck."
+	]
+	quest.17290B5B1699660A.title: "Target Dummy"
+	quest.17290B5B1699660A.quest_desc: [
+		"MmmMmmMmmMmm: a straw dummy for practice that shows the damage of every hit."
+		" "
+		"§6How it works:§r a hay bale and an armour stand. Put armour on it to see how much it absorbs."
+		" "
+		"§6Why:§r compare blades of different tiers in practice, not by tooltip numbers."
+	]
+	quest.3D2F5C8388E23F41.title: "Blended Potion"
+	quest.3D2F5C8388E23F41.quest_desc: [
+		"Potion Combiner: the blending stand merges the effects of several potions into one bottle."
+		" "
+		"§6How it works:§r iron and a brewing stand on a crafting table. Put potions in the stand and get one potion with their effects."
+		" "
+		"§6Why:§r one sip instead of three in a dungeon."
+	]
+	quest.5CEF530057BF08B6.title: "Strange Forests"
+	quest.5CEF530057BF08B6.quest_desc: [
+		"Biomes O' Plenty: dozens of new biomes: redwood forests, jacaranda groves, willow swamps, palm shores, maple woods, dead wastes. A nature's compass finds any of them."
+		" "
+		"§6Task:§r a log of a tree the plain world does not have: fir, redwood, jacaranda, mahogany, palm, willow, pine, maple, magic or dead wood; in other dimensions, umbran, hellbark or empyreal."
 	]
 }

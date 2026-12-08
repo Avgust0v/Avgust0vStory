@@ -1942,6 +1942,131 @@
 			x: 6.0d
 			y: 0d
 		}
+		{
+			dependencies: ["7A6C07F193B2B8EB"]
+			icon: {
+				id: "create_dragons_plus:fluid_hatch"
+			}
+			id: "156E3CABA6BF1F57"
+			optional: true
+			rewards: [
+				{
+					id: "7862938A689E7436"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0B56757796A82E62"
+					item: {
+						count: 1
+						id: "create_dragons_plus:fluid_hatch"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -5d
+		}
+		{
+			dependencies: ["4EFDEBDB7A6D75CA"]
+			icon: {
+				id: "createdeco:andesite_window"
+			}
+			id: "407EA05C3770CA0A"
+			optional: true
+			rewards: [
+				{
+					id: "BB7FCD9C54B44812"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4505C504E6C2F025"
+					item: {
+						count: 1
+						id: "createdeco:andesite_window"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4BCBA758D9ACC8FD"
+					item: {
+						count: 1
+						id: "createdeco:andesite_door"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "11111E31D9F0B95C"
+					item: {
+						count: 1
+						id: "createdeco:andesite_hull"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q151_deco"
+					criterion: ""
+					id: "FB56D44C87CD7B26"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 0d
+		}
+		{
+			dependencies: ["407EA05C3770CA0A"]
+			icon: {
+				id: "create_furnitures:andesite_chair"
+			}
+			id: "62ED13AA1AD82B30"
+			optional: true
+			rewards: [
+				{
+					id: "DF7AA8FD2FAC21E2"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "D2B9C92E1D4AC623"
+					item: {
+						count: 1
+						id: "create_furnitures:andesite_chair"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3802ECFA2DCD1FE2"
+					item: {
+						count: 1
+						id: "create_furnitures:andesite_table"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q151_furn"
+					criterion: ""
+					id: "4588A9A90C8FDA10"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 1.25d
+		}
 	]
 	tags: ["grp_eras"]
 }

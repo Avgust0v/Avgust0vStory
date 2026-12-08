@@ -13,7 +13,7 @@
   "entityVanillaHologramOverrides": {},
   "modelsNamesDisabled": [],
   "allowEBEModConfigModify": true,
-  "animationLODDistance": 12,
+  "animationLODDistance": 8,
   "retainDetailOnLowFps": false,
   "retainDetailOnLargerMobs": true,
   "animationFrameSkipDuringIrisShadowPass": true,

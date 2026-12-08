@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "analogaudio:radio",
+       "analogaudio:walkie_talkie",
+       "analogaudio:cassette_deck"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

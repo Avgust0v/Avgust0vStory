@@ -473,6 +473,103 @@
 			x: 2.0d
 			y: -1.25d
 		}
+		{
+			dependencies: ["1312B8235E100152"]
+			icon: {
+				id: "immersive_melodies:lute"
+			}
+			id: "7D55180318047F4D"
+			optional: true
+			rewards: [
+				{
+					id: "424DAD417A4F7A18"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "7C003DF9482E2729"
+					item: {
+						count: 1
+						id: "immersive_melodies:lute"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7F013960DBA43E48"
+					item: {
+						count: 1
+						id: "immersive_melodies:flute"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q151_melodies"
+					criterion: ""
+					id: "ED079F705FDBB1F2"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["1312B8235E100152"]
+			icon: {
+				id: "analogaudio:radio"
+			}
+			id: "54D2858E1679C484"
+			optional: true
+			rewards: [
+				{
+					id: "722B43ABE6EA3425"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1886D8540D9B8577"
+					item: {
+						count: 1
+						id: "analogaudio:radio"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "BE5B56BB4616361B"
+					item: {
+						count: 1
+						id: "analogaudio:walkie_talkie"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "BDC656C5BED1E5AE"
+					item: {
+						count: 1
+						id: "analogaudio:cassette_deck"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q151_analog"
+					criterion: ""
+					id: "EFF86ECB9223016B"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 2.5d
+		}
 	]
 	tags: ["grp_eras"]
 }

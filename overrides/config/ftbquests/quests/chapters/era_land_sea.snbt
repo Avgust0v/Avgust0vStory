@@ -361,49 +361,6 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["62B835803C5DFED9"]
-			id: "5158C310BE2968DA"
-			optional: true
-			rewards: [
-				{
-					id: "4E02E5FD45A497D4"
-					type: "xp"
-					xp: 60
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					count: 32L
-					id: "54D43E05553BBE9D"
-					item: {
-						count: 1
-						id: "simulatedcoasters:coaster_track"
-					}
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "68C34835AE0BE519"
-					item: {
-						count: 1
-						id: "simulatedcoasters:coaster_anchorpoint"
-					}
-					type: "item"
-				}
-				{
-					id: "19DB342769E1E6E1"
-					item: {
-						count: 1
-						id: "simulatedcoasters:coaster_cart"
-					}
-					type: "item"
-				}
-			]
-			x: 4.0d
-			y: -1.25d
-		}
-		{
 			dependencies: ["49DC399AE57E1357", "1BD56EAA43EB5EBD"]
 			icon: {
 				id: "offroad:monstrous_tire"

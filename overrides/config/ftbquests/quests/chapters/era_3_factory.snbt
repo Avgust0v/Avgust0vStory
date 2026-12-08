@@ -1360,6 +1360,78 @@
 			x: 10.0d
 			y: 2.5d
 		}
+		{
+			dependencies: ["5EB3BA9F3F56F287"]
+			icon: {
+				id: "factory_blocks:factory"
+			}
+			id: "7A0949222D9B0662"
+			optional: true
+			rewards: [
+				{
+					id: "827E8D90A66A6FCE"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "27FE77999854CD4F"
+					item: {
+						count: 1
+						id: "factory_blocks:factory"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["5EB3BA9F3F56F287"]
+			icon: {
+				id: "trashcans:item_trash_can"
+			}
+			id: "478EACC6CA71464E"
+			optional: true
+			rewards: [
+				{
+					id: "5A14471D2E139920"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "64DC86C7DA5309B0"
+					item: {
+						count: 1
+						id: "trashcans:item_trash_can"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "BF3AE24D9FBCA98B"
+					item: {
+						count: 1
+						id: "trashcans:liquid_trash_can"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q151_trash"
+					criterion: ""
+					id: "1FB60B2228A500C8"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -1.25d
+		}
 	]
 	tags: ["grp_eras"]
 }

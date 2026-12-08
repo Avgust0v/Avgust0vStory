@@ -533,6 +533,121 @@
 			x: 12.0d
 			y: 2.5d
 		}
+		{
+			dependencies: ["4CC5DAA24F887D91"]
+			icon: {
+				id: "comforts:sleeping_bag_white"
+			}
+			id: "4052C76A931C5FF6"
+			optional: true
+			rewards: [
+				{
+					id: "9E0F4F4A0C79AB66"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "F9AABEB77365DC85"
+					item: {
+						count: 1
+						id: "comforts:sleeping_bag_white"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7BAB7DB164736100"
+					item: {
+						count: 1
+						id: "comforts:sleeping_bag_brown"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "BC9A392194977A01"
+					item: {
+						count: 1
+						id: "comforts:sleeping_bag_red"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "550701F114CE53AE"
+					item: {
+						count: 1
+						id: "comforts:hammock_white"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q151_comforts"
+					criterion: ""
+					id: "82936042A40B5429"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["4BBD41D376ABCC53"]
+			icon: {
+				id: "connectedglass:borderless_glass"
+			}
+			id: "211CAB26872AC2F6"
+			optional: true
+			rewards: [
+				{
+					id: "1AFAEA5B2F1C816E"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "70F52CF46B0ABAA8"
+					item: {
+						count: 1
+						id: "connectedglass:borderless_glass"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "363098EA076E1A95"
+					item: {
+						count: 1
+						id: "beautifulcampfires:spruce_campfire"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3797C28B7342D93C"
+					item: {
+						count: 1
+						id: "beautifulcampfires:birch_campfire"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q151_cozy"
+					criterion: ""
+					id: "B810D3B73AE26F49"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: -2.5d
+		}
 	]
 	tags: ["grp_eras"]
 }

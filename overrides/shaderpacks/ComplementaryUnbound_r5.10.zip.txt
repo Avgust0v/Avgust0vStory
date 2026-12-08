@@ -1,7 +1,7 @@
 #AvgustovStory default: owner-tuned Complementary Unbound (2026-11-17)
-#LOW base + shadows 8 chunks, SSAO off, water reflections Potato, block reflections off.
+#LOW base + shadows 6 chunks (96 blocks since 08.12.2026, was 128), SSAO off, water reflections Potato, block reflections off.
 SHADOW_QUALITY=0
-shadowDistance=128.0
+shadowDistance=96.0
 LIGHTSHAFT_QUALI_DEFINE=0
 DETAIL_QUALITY=2
 CLOUD_QUALITY=2

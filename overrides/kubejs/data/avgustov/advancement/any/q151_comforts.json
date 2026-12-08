@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "comforts:sleeping_bag_white",
+       "comforts:sleeping_bag_brown",
+       "comforts:sleeping_bag_red",
+       "comforts:hammock_white"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

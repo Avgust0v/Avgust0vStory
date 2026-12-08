@@ -1142,6 +1142,267 @@
 			x: 4.0d
 			y: -5.0d
 		}
+		{
+			dependencies: ["2D1F7C5D0EA6A458"]
+			icon: {
+				id: "bountifulbaubles:obsidian_skull"
+			}
+			id: "6344A85A3533284A"
+			optional: true
+			rewards: [
+				{
+					id: "759F26B2C8D986BF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "D13E2BC4CCC3B7E3"
+					item: {
+						count: 1
+						id: "bountifulbaubles:obsidian_skull"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4B555F1401F7D481"
+					item: {
+						count: 1
+						id: "bountifulbaubles:wrath_pendant"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "9BA30B9DCFC40AFD"
+					item: {
+						count: 1
+						id: "bountifulbaubles:pride_pendant"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7F1A549CA22ADCDF"
+					item: {
+						count: 1
+						id: "bountifulbaubles:gluttony_pendant"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q151_baubles"
+					criterion: ""
+					id: "B82FB5C58DD2C4C6"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1EC1218CE11C10F0"]
+			icon: {
+				id: "grapplemod:grappling_hook"
+			}
+			id: "08439ECB5C52D02C"
+			optional: true
+			rewards: [
+				{
+					id: "EE23EFC55B2C39BB"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "647D7C0F7D24297F"
+					item: {
+						count: 1
+						id: "grapplemod:grappling_hook"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["7E1F90B300B465D7"]
+			icon: {
+				id: "potion_blending:potion_blending_stand"
+			}
+			id: "3D2F5C8388E23F41"
+			optional: true
+			rewards: [
+				{
+					id: "E4A3DDAFF8BF91C8"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "8604B784681333F0"
+					item: {
+						count: 1
+						id: "potion_blending:potion_blending_stand"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["05B4081B9721AB3B"]
+			icon: {
+				id: "biomesoplenty:redwood_log"
+			}
+			id: "5CEF530057BF08B6"
+			optional: true
+			rewards: [
+				{
+					id: "AAE756C53DB34F01"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6F4225FC4C3731AB"
+					item: {
+						count: 1
+						id: "biomesoplenty:fir_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "C309AF2CD7CD31CD"
+					item: {
+						count: 1
+						id: "biomesoplenty:redwood_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "75BDA31B60445B83"
+					item: {
+						count: 1
+						id: "biomesoplenty:jacaranda_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2214C3805C79C90E"
+					item: {
+						count: 1
+						id: "biomesoplenty:mahogany_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "B5A231988CAFFFF7"
+					item: {
+						count: 1
+						id: "biomesoplenty:palm_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "A971AD6407C37CC9"
+					item: {
+						count: 1
+						id: "biomesoplenty:willow_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "CBB8CDDCF7307376"
+					item: {
+						count: 1
+						id: "biomesoplenty:pine_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "1FF62F416E5F6581"
+					item: {
+						count: 1
+						id: "biomesoplenty:maple_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "B39C677018C020C7"
+					item: {
+						count: 1
+						id: "biomesoplenty:magic_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "407EB009D63A29A4"
+					item: {
+						count: 1
+						id: "biomesoplenty:dead_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0ACD26CBBD108E1D"
+					item: {
+						count: 1
+						id: "biomesoplenty:umbran_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3678D243DB37A512"
+					item: {
+						count: 1
+						id: "biomesoplenty:hellbark_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "D9D360043FFCF490"
+					item: {
+						count: 1
+						id: "biomesoplenty:empyreal_log"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q151_bop"
+					criterion: ""
+					id: "09B577400AA36DFF"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -1.25d
+		}
 	]
 	tags: ["grp_adv"]
 }

@@ -12,7 +12,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "AvgustovStory",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "author": "Avgustov",
   "overrides": "overrides",
   "files": [
@@ -845,12 +845,6 @@
       "isLocked": false
     },
     {
-      "projectID": 1601871,
-      "fileID": 9654233,
-      "required": true,
-      "isLocked": false
-    },
-    {
       "projectID": 1281336,
       "fileID": 9702624,
       "required": true,
@@ -907,12 +901,6 @@
     {
       "projectID": 491794,
       "fileID": 7892943,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 1219053,
-      "fileID": 9595392,
       "required": true,
       "isLocked": false
     },
@@ -2162,12 +2150,6 @@
       "isLocked": false
     },
     {
-      "projectID": 580683,
-      "fileID": 5944547,
-      "required": true,
-      "isLocked": false
-    },
-    {
       "projectID": 1241234,
       "fileID": 7381066,
       "required": true,
@@ -2290,12 +2272,6 @@
     {
       "projectID": 1530988,
       "fileID": 8681404,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 1579118,
-      "fileID": 9207475,
       "required": true,
       "isLocked": false
     },
@@ -2516,12 +2492,6 @@
       "isLocked": false
     },
     {
-      "projectID": 704256,
-      "fileID": 8559477,
-      "required": true,
-      "isLocked": false
-    },
-    {
       "projectID": 521594,
       "fileID": 9229094,
       "required": true,
@@ -2546,12 +2516,6 @@
       "isLocked": false
     },
     {
-      "projectID": 463155,
-      "fileID": 9225531,
-      "required": true,
-      "isLocked": false
-    },
-    {
       "projectID": 782814,
       "fileID": 5860567,
       "required": true,
@@ -2560,12 +2524,6 @@
     {
       "projectID": 1452982,
       "fileID": 9777751,
-      "required": true,
-      "isLocked": false
-    },
-    {
-      "projectID": 1036246,
-      "fileID": 8965905,
       "required": true,
       "isLocked": false
     },

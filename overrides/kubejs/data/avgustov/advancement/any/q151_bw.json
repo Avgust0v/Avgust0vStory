@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "bellsandwhistles:headlight",
+       "bellsandwhistles:andesite_grab_rails",
+       "bellsandwhistles:metro_casing"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

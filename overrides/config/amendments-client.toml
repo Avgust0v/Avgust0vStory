@@ -116,9 +116,9 @@
 	#Makes snowballs render in 3D
 	snowball_3d = true
 	#Makes ghast & blazes fireballs render in 3D
-	fireball_3d = true
+	fireball_3d = false
 	#Makes ghast & blazes fireballs leave a trail of particles when moving
-	ghast_fireball_trail = true
+	ghast_fireball_trail = false
 	#Makes dragon fireballs leave a trail of particles when moving
 	dragon_fireball_trail = true
 	#Makes 3D charges tumble in the air when moving

@@ -2962,6 +2962,30 @@
 			x: 8.0d
 			y: -2.5d
 		}
+		{
+			dependencies: ["27A9A632D062727C"]
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "5897089C1462E775"
+			optional: true
+			rewards: [
+				{
+					id: "425B04B50B83C7E7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "78C3E883D4D51CA0"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: -1.25d
+		}
 	]
 	tags: ["grp_adv"]
 }

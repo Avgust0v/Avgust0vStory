@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "immersive_melodies:lute",
+       "immersive_melodies:flute"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

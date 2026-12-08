@@ -1675,6 +1675,59 @@
 			x: 14.0d
 			y: -1.25d
 		}
+		{
+			dependencies: ["6CEC049A0BB60DFF"]
+			icon: {
+				id: "bellsandwhistles:headlight"
+			}
+			id: "446C467D3AFABDA4"
+			optional: true
+			rewards: [
+				{
+					id: "DFC135A8A933B20E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "240D402729AF52DB"
+					item: {
+						count: 1
+						id: "bellsandwhistles:headlight"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "ACF4F18FE3EC4D80"
+					item: {
+						count: 1
+						id: "bellsandwhistles:andesite_grab_rails"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "57B284D7864A5815"
+					item: {
+						count: 1
+						id: "bellsandwhistles:metro_casing"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q151_bw"
+					criterion: ""
+					id: "762FC3E654F92C71"
+					type: "advancement"
+				}
+			]
+			x: 16.0d
+			y: -5d
+		}
 	]
 	tags: ["grp_eras"]
 }

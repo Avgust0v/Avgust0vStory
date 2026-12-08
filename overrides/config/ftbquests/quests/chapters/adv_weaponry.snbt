@@ -3205,6 +3205,34 @@
 			x: 8.0d
 			y: -2.5d
 		}
+		{
+			dependencies: ["79A5EFDD69A29C72"]
+			icon: {
+				id: "dummmmmmy:target_dummy"
+			}
+			id: "17290B5B1699660A"
+			optional: true
+			rewards: [
+				{
+					id: "BC37B3A1B95D2AD7"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "B2DAF793D5288788"
+					item: {
+						count: 1
+						id: "dummmmmmy:target_dummy"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.25d
+		}
 	]
 	tags: ["grp_adv"]
 }

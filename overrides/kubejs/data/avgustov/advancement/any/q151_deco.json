@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "createdeco:andesite_window",
+       "createdeco:andesite_door",
+       "createdeco:andesite_hull"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

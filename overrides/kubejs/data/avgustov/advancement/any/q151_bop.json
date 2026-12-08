@@ -1,0 +1,28 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "biomesoplenty:fir_log",
+       "biomesoplenty:redwood_log",
+       "biomesoplenty:jacaranda_log",
+       "biomesoplenty:mahogany_log",
+       "biomesoplenty:palm_log",
+       "biomesoplenty:willow_log",
+       "biomesoplenty:pine_log",
+       "biomesoplenty:maple_log",
+       "biomesoplenty:magic_log",
+       "biomesoplenty:dead_log",
+       "biomesoplenty:umbran_log",
+       "biomesoplenty:hellbark_log",
+       "biomesoplenty:empyreal_log"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

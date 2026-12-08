@@ -1668,6 +1668,90 @@
 			x: -2.0d
 			y: 3.75d
 		}
+		{
+			dependencies: ["2C8F1AF81F0DCA24"]
+			icon: {
+				id: "createbb:brass_call_bell"
+			}
+			id: "6D79F37AA8A65B91"
+			optional: true
+			rewards: [
+				{
+					id: "EBD2BB1B23C4BC5D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "DA155A233182897A"
+					item: {
+						count: 1
+						id: "createbb:brass_call_bell"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["09F002BF6428A02A"]
+			icon: {
+				id: "simplemagnets:basicmagnet"
+			}
+			id: "230D95B20C06EEA7"
+			optional: true
+			rewards: [
+				{
+					id: "5E41CDE6B1110BF1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3E68D3C58EB1DF73"
+					item: {
+						count: 1
+						id: "simplemagnets:basicmagnet"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["09F002BF6428A02A"]
+			icon: {
+				id: "disenchanting_table:disenchanting_table"
+			}
+			id: "0B5B5FA898ADC5B8"
+			optional: true
+			rewards: [
+				{
+					id: "C4584E9FF02CFCA1"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1E2DD4C7C92B8D8A"
+					item: {
+						count: 1
+						id: "disenchanting_table:disenchanting_table"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.5d
+		}
 	]
 	tags: ["grp_eras"]
 }

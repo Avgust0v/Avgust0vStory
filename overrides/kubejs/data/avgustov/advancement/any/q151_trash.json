@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "trashcans:item_trash_can",
+       "trashcans:liquid_trash_can"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}
