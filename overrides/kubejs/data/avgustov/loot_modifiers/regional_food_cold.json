@@ -11,6 +11,10 @@
     },
     {
      "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:snow/basic_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
      "loot_table_id": "ctov:chests/village/village_mountain_house"
     },
     {

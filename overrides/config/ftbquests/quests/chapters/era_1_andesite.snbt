@@ -2067,6 +2067,59 @@
 			x: 4.0d
 			y: 1.25d
 		}
+		{
+			dependencies: ["407EA05C3770CA0A"]
+			icon: {
+				id: "dndecor:red_cogwheel"
+			}
+			id: "214E924757B2CAD8"
+			optional: true
+			rewards: [
+				{
+					id: "4F2C8D6839F84817"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4E9803F47F84FBDF"
+					item: {
+						count: 1
+						id: "dndecor:red_cogwheel"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "54EF745A746C0789"
+					item: {
+						count: 1
+						id: "dndecor:andesite_catwalk"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6E60BE4D6B147A45"
+					item: {
+						count: 1
+						id: "dndecor:andesite_boiler"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q161_dnd"
+					criterion: ""
+					id: "AC6F80ACDD72D565"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -1.25d
+		}
 	]
 	tags: ["grp_eras"]
 }

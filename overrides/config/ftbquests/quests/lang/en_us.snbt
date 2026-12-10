@@ -1835,9 +1835,14 @@
 		" ",
 		"",
 		" ",
-		"Ingots roll into rods, sheets into wires.",
+		"Ingots roll into rods, sheets into wire.",
 	]
-	quest.4C51493BC599030A.title: "Wires"
+	quest.4C51493BC599030A.title: "Wire and Spools"
+	quest.4C51493BC599030A.quest_desc: [
+		"The Rolling Mill turns copper sheets into Copper Wire. Four Copper Wires in a cross around an Empty Spool on a crafting table make a Copper Spool, which runs wires between Crafts & Additions connectors.",
+		" ",
+		"§6Why:§r spools are what a power grid is built with: without them a generator cannot reach a motor.",
+	]
 	quest.3E53F78D09A3DDFA.title: "Capacitor"
 	quest.633ACAF83A600B2C.title: "Alternator"
 	quest.633ACAF83A600B2C.quest_desc: [
@@ -1861,7 +1866,7 @@
 	]
 	quest.2D4BC9494DB51701.title: "The Grid"
 	quest.2D4BC9494DB51701.quest_desc: [
-		"Right-click two connectors with a Copper Spool to run a wire between them. A Wrench switches a connector's mode: Pull on a generator, Push on a consumer, None for a plain pylon.",
+		"Right-click one Connector with a Copper Spool, then the second one, and a wire runs between them, up to 16 blocks. A Large Connector reaches 32 blocks and takes only a Gold or Electrum Spool. A Wrench switches a connector's mode: Pull on a generator, Push on a consumer, None for a plain pylon. The Electrical Connector belongs to another mod, New Age: spools do not fit it, it needs its own wires (the New Age Wiring quest).",
 		" ",
 		"§6Why:§r a power grid between bases instead of kilometres of shafts.",
 	]
@@ -3269,7 +3274,7 @@
 		" ",
 		"",
 		" ",
-		"Everyone starts with 8 hearts. 10, 15, 35, 50, 75, 100, 135, 165, 210, 250, 310 and 360 points each add a heart, so the kitchen gives up to 20. Stages bring kitchen ranks, from Kitchen Boy to Kitchen Legend, and coins. A Crystal Heart (9 fragments from mineshaft, buried treasure, jungle temple and bastion chests) gives one more heart on right click, up to 30 hearts in total.",
+		"Everyone starts with 8 hearts. 10, 20, 45, 65, 100, 130, 175, 220, 275, 330, 405 and 470 points each add a heart, so the kitchen gives up to 20. Dishes with one name and different fillings (Create: Food) count as one. Stages bring kitchen ranks, from Kitchen Boy to Kitchen Legend, and coins. A Crystal Heart (9 fragments from mineshaft, buried treasure, jungle temple and bastion chests) gives one more heart on right click, up to 30 hearts in total.",
 		" ",
 		"",
 		" ",
@@ -7416,5 +7421,48 @@
 		"Biomes O' Plenty: dozens of new biomes: redwood forests, jacaranda groves, willow swamps, palm shores, maple woods, dead wastes. A nature's compass finds any of them."
 		" "
 		"§6Task:§r a log of a tree the plain world does not have: fir, redwood, jacaranda, mahogany, palm, willow, pine, maple, magic or dead wood; in other dimensions, umbran, hellbark or empyreal."
+	]
+	quest.38DF7E72CFA124BF.title: "New Age Wiring"
+	quest.38DF7E72CFA124BF.quest_desc: [
+		"New Age has its own power grid: Electrical Connectors and New Age wires. Crafts & Additions spools and connectors do not fit it.",
+		" ",
+		"§6How it works:§r New Age Copper Wire is cut from a copper sheet with a Mechanical Saw, 4 at a time. Holding a wire, right-click one Electrical Connector, then the second one, and the wire runs between them, up to 16 blocks. Put connectors right next to the generator's carbon brushes and to the energiser or motor. To take power from a Crafts & Additions alternator, put a connector on it and switch it to Pull with a wrench.",
+		"§6Why:§r power from a New Age generator to energisers and motors.",
+	]
+	quest.4E2E8A731CAA80B6.title: "Searchlight"
+	quest.4E2E8A731CAA80B6.quest_desc: [
+		"Create: Lightworks: searchlights, floodlights, headlights, tail and brake lights, warning lights and a rotating beacon. The light works on Create contraptions, trains and ships too."
+		" "
+		"§6How it works:§r a searchlight casts a narrow beam up to 32 blocks, a floodlight a wide cone up to 12. No power needed: the light is on at once, a redstone signal dims it and a full signal turns it off. Hold right-click on the pan or tilt part to aim it. Right-click with a dye to colour the beam, with an andesite, copper or industrial iron casing to change the finish."
+		" "
+		"§6Also in the mod:§r a pan-tilt head under a searchlight turns it with a shaft, and a beam sensor gives a redstone signal while a beam hits it."
+		" "
+		"§6Task:§r a searchlight or a floodlight."
+	]
+	quest.277727B75BADE9A8.title: "Headlamp"
+	quest.277727B75BADE9A8.quest_desc: [
+		"Lightworks: a hand flashlight casts a narrow beam up to 20 blocks. Right-click to switch it on or off."
+		" "
+		"§6Headlamp:§r craft the flashlight together with engineer's goggles or a diving helmet and it is fitted to them. Toggle it with §eAlt+H§r (change it in Controls). To take it off, craft the goggles or helmet alone."
+		" "
+		"§6Colour:§r a flashlight crafted with a dye casts a coloured beam; washing it with a water fan turns it white again."
+	]
+	quest.214E924757B2CAD8.title: "Coloured Cogwheels"
+	quest.214E924757B2CAD8.quest_desc: [
+		"Create: Design n' Decor: coloured cogwheels and flywheels, display boards, containers, catwalks, boilers, bolts, lamps, breaker switches, stone crushing wheels and millstones."
+		" "
+		"§6How it works:§r a cogwheel, large cogwheel, flywheel or display board crafted with a dye turns coloured and works as before. Catwalks, boilers, bolts and sheet metal are cut on a stonecutter from andesite alloy, copper, brass, iron, gold or industrial iron. Stone crushing wheels and millstones are made from the plain ones and a stone block."
+		" "
+		"§6Task:§r any one of three: a red cogwheel, andesite catwalks or an andesite boiler."
+	]
+	quest.45CC085E248CD22D.title: "Burger Joint"
+	quest.45CC085E248CD22D.quest_desc: [
+		"Create: Food: about two thousand dishes: burgers, tacos, pizza, pasta, soups, ice cream, cakes, coffee and chocolate."
+		" "
+		"§6How it works:§r nearly everything is assembled by Create machines. A deployer puts the filling on a bun or a tortilla, a spout pours sauces and creams, a mechanical mixer kneads the dough. Much of it also works on a crafting table, but machines do it in a stream. Recipes are in JEI."
+		" "
+		"§6Hearts:§r the new dishes count in the gourmet journal too. Dishes with one name and different fillings count as one."
+		" "
+		"§6Task:§r any one of four: a hamburger, a taco, a pizza slice or chicken nuggets."
 	]
 }

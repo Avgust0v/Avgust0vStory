@@ -47,6 +47,10 @@
     },
     {
      "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:nether/basic_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
      "loot_table_id": "dungeons_arise:chests/foundry/foundry_chains"
     },
     {

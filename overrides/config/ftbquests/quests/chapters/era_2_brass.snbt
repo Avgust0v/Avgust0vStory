@@ -1752,6 +1752,78 @@
 			x: 6.0d
 			y: 2.5d
 		}
+		{
+			dependencies: ["2741FB41F86956F1"]
+			icon: {
+				id: "lightworks:searchlight"
+			}
+			id: "4E2E8A731CAA80B6"
+			optional: true
+			rewards: [
+				{
+					id: "A830F8D70580C094"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "777E7A97C314E2E9"
+					item: {
+						count: 1
+						id: "lightworks:searchlight"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "A34261627F8E49AF"
+					item: {
+						count: 1
+						id: "lightworks:floodlight"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q161_lw_light"
+					criterion: ""
+					id: "FF8EE1AB3CD54E66"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 5d
+		}
+		{
+			dependencies: ["4E2E8A731CAA80B6"]
+			icon: {
+				id: "lightworks:flashlight"
+			}
+			id: "277727B75BADE9A8"
+			optional: true
+			rewards: [
+				{
+					id: "EB3E16B19D16E325"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "63CD366F9140B8E7"
+					item: {
+						count: 1
+						id: "lightworks:flashlight"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 1.25d
+		}
 	]
 	tags: ["grp_eras"]
 }

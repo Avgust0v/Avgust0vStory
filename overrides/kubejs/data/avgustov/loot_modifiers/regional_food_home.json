@@ -179,6 +179,10 @@
     },
     {
      "condition": "neoforge:loot_table_id",
+     "loot_table_id": "exposure:chests/village_plains_house"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
      "loot_table_id": "farmersdelight:chests/fd_abandoned_mineshaft"
     },
     {

@@ -42,4 +42,10 @@ ServerEvents.recipes(event => {
   event.stonecutting('unusualend:gloopslate', 'unusualend:gloopstone').id(id('gloopslate'))
   event.remove({ id: 'unusualend:gneiss_pillar_via_crafting' })
   event.remove({ id: 'create_connected:crafting/palettes/copycat_step_from_conversion' })
+  // 1.6.1 (10.12, recipe_health): a beetroot alone gave red dye or Create: Food shredded beetroot - the shredded one keeps
+  // the press (2 per beetroot) and the knife; six string gave Epic Knights woolen fabric (2) or Create Nuclear white cloth -
+  // the cloth is now sewn from two woolen fabrics (the same six string)
+  event.remove({ id: 'createfood:minecraft/crafting/shredded_beetroot_from_crafting' })
+  event.remove({ id: 'createnuclear:crafting/crafting/white_cloth' })
+  event.shapeless('createnuclear:white_cloth', ['magistuarmory:woolen_fabric', 'magistuarmory:woolen_fabric']).id(id('white_cloth'))
 })

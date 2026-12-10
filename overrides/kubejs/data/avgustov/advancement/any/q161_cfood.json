@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "createfood:hamburger",
+       "createfood:beef_taco",
+       "createfood:bacon_pizza_slice",
+       "createfood:chicken_nuggets"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

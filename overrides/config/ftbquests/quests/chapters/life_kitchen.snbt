@@ -1351,6 +1351,68 @@
 			x: 8.0d
 			y: -2.5d
 		}
+		{
+			dependencies: ["2743BFBEE92E78B2"]
+			icon: {
+				id: "createfood:hamburger"
+			}
+			id: "45CC085E248CD22D"
+			optional: true
+			rewards: [
+				{
+					id: "5D40500213EC6241"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0969630AE465E409"
+					item: {
+						count: 1
+						id: "createfood:hamburger"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "400F943CE197A57B"
+					item: {
+						count: 1
+						id: "createfood:beef_taco"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "D120E3EDF22FEE83"
+					item: {
+						count: 1
+						id: "createfood:bacon_pizza_slice"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "B523520E14E0BB5A"
+					item: {
+						count: 1
+						id: "createfood:chicken_nuggets"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:any/q161_cfood"
+					criterion: ""
+					id: "059751B9332725E6"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 1.25d
+		}
 	]
 	tags: ["grp_life"]
 }

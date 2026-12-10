@@ -1432,6 +1432,44 @@
 			x: 0.0d
 			y: -1.25d
 		}
+		{
+			dependencies: ["0E5275852E2AAD12"]
+			icon: {
+				id: "create_new_age:electrical_connector"
+			}
+			id: "38DF7E72CFA124BF"
+			optional: true
+			rewards: [
+				{
+					id: "4358F5554B961FD9"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 4L
+					id: "9495ED3578AB6C13"
+					item: {
+						count: 1
+						id: "create_new_age:electrical_connector"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "E9B7953D27485879"
+					item: {
+						count: 1
+						id: "create_new_age:copper_wire"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: -6.5d
+		}
 	]
 	tags: ["grp_eras"]
 }

@@ -6,7 +6,7 @@ Create: Trimmed — TorNato — MIT — https://modrinth.com/mod/create-trimmed
 Sable Explosion Fix — MIT — https://modrinth.com/mod/sable-explosions-fix
 Iris Veil Compat — LGPL-3.0 — https://modrinth.com/mod/iris-veil-compat (исходники на GitHub, мод не изменён)
 Create Aeronautics: Vapor Trails — Levi — MIT — https://modrinth.com/mod/MuzFaOWv (исходники: https://github.com/levisnakes/create-aeronautics-vapor-trails)
-Particle Interactions 0.10.5 (наш форк avgustov.20), неофициальный бэкпорт на 1.21.1 — Enchanted_Games — CC BY-NC 4.0 — https://modrinth.com/mod/particle-interactions (исходники: https://github.com/Enchanted-Games/block-place-particles)
+Particle Interactions 0.10.5 (наш форк avgustov.21), неофициальный бэкпорт на 1.21.1 — Enchanted_Games — CC BY-NC 4.0 — https://modrinth.com/mod/particle-interactions (исходники: https://github.com/Enchanted-Games/block-place-particles)
   Лицензия: https://creativecommons.org/licenses/by-nc/4.0/ — изменён: код 0.10.5 перенесён на 1.21.1 и переработан под сборку: свои эффекты, стиль, настройки, ускорения; исходники форка — ветка backport-0.10-1.21.1
   Остальные моды здесь не изменены, если не сказано иное.
 AAA Particles 2.2.3 — ChloePrime — MIT — https://modrinth.com/mod/aaa-particles (изменён: клиентские миксины, которые пропускают отрисовку Effekseer, пока нет ни одного эффекта)

@@ -63,6 +63,10 @@
     },
     {
      "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:desert/basic_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
      "loot_table_id": "ctov:chests/village/village_badlands_house"
     },
     {

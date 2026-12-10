@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "dndecor:red_cogwheel",
+       "dndecor:andesite_catwalk",
+       "dndecor:andesite_boiler"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

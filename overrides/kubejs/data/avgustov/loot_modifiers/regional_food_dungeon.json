@@ -131,6 +131,50 @@
     },
     {
      "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:core/basic_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:core/legend_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:core/rare_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:normal/basic2_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:normal/basic3_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:normal/basic4_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:normal/basic_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:normal/legend_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:normal/rare_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:normal/trash_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "create_ltab:water/basic_loot"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
      "loot_table_id": "creatingspace:chests/abandoned_moon_base_loot"
     },
     {
@@ -540,6 +584,18 @@
     {
      "condition": "neoforge:loot_table_id",
      "loot_table_id": "explorify:chest/supply_cache"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "exposure:chests/abandoned_mineshaft"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "exposure:chests/simple_dungeon"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "exposure:chests/stronghold_crossing"
     },
     {
      "condition": "neoforge:loot_table_id",
