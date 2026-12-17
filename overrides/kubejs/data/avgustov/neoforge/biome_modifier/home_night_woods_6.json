@@ -1,0 +1,28 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:bayou",
+  "biomesoplenty:bog",
+  "biomesoplenty:dead_forest",
+  "biomesoplenty:floodplain",
+  "biomesoplenty:marsh",
+  "biomesoplenty:moor",
+  "biomesoplenty:muskeg",
+  "biomesoplenty:old_growth_dead_forest",
+  "biomesoplenty:ominous_woods",
+  "biomesoplenty:wetland",
+  "minecraft:dark_forest",
+  "minecraft:mangrove_swamp",
+  "minecraft:swamp",
+  "terralith:ice_marsh",
+  "terralith:orchid_swamp"
+ ],
+ "spawners": [
+  {
+   "type": "enderzoology:wither_witch",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

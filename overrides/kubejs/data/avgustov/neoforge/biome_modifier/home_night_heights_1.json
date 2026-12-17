@@ -1,0 +1,23 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:crag",
+  "biomesoplenty:jade_cliffs",
+  "minecraft:stony_peaks",
+  "minecraft:windswept_forest",
+  "minecraft:windswept_gravelly_hills",
+  "terralith:alpine_highlands",
+  "terralith:haze_mountain",
+  "terralith:stony_spires",
+  "terralith:windswept_spires",
+  "terralith:yosemite_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "endermanoverhaul:windswept_hills_enderman",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

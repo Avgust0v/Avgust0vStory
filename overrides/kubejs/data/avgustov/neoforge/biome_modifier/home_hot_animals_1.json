@@ -1,0 +1,15 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:dryland",
+  "terralith:red_oasis"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:armadillo",
+   "weight": 6,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

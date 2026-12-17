@@ -1,6 +1,6 @@
 // AvgustovStory 1.4.0 (03.12.2026; user: "брать идеи из других сборок, форумов"; the mid-game analysis W3_midgame.md:
 // 0 hand-ins to Ratibor because orders are handed in by hand from the inventory, and Create packages delivered nothing;
-// idea "Казённый заказ" from Brassworks Missions, R_mods.md §5.1 and R2_community.md 1.4): «Казна гильдии».
+// idea "Казённый заказ" from Brassworks Missions, R_mods.md §5.1 and R2_community.md 1.4): «Казна клана».
 // A single chest or a barrel named «Казна» (anvil) placed by a guild member becomes the guild's treasury (one per guild, the
 // last one placed). Every 5 s, while somebody of the guild is online and its chunk is loaded, the treasury takes the goods
 // of this week's open Ratibor orders (board of avgustov_ratibor.js) out of the container and adds them to the order's own
@@ -117,7 +117,7 @@ BlockEvents.placed(function (e) {
       stale.forEach(function (k) { pd.remove(k); });
       pd.putString('avtr_' + team, here);
       var note = prev && prev !== here ? ' Прежняя казна (' + prev.split('|').slice(1).join(' ') + ') больше не работает.' : '';
-      avtrTell(s, team, [{ text: 'гильдия открыла казну на ' + x + ' ' + y + ' ' + z + '. Товары заказов Ратибора можно привозить сюда — лентами, воронками, посылками через упаковщик.' + note, color: 'yellow' }]);
+      avtrTell(s, team, [{ text: 'клан открыл казну на ' + x + ' ' + y + ' ' + z + '. Товары заказов Ратибора можно привозить сюда — лентами, воронками, посылками через упаковщик.' + note, color: 'yellow' }]);
       console.info('[treasury] team ' + team + ' treasury at ' + here);
     } catch (err) { console.error('[treasury] place: ' + err); }
   });
@@ -143,7 +143,7 @@ ServerEvents.tick(function (e) {
       var be = lvl.getBlockEntity(pos);
       if (!avtrIsTreasury(be) || !avtrSingle(lvl, pos)) {
         pd.remove('avtr_' + team);
-        avtrTell(s, team, [{ text: 'казна гильдии разобрана, переименована или стала двойным сундуком. Поставьте новую — одинарный сундук или бочку с именем «Казна».', color: 'gray' }]);
+        avtrTell(s, team, [{ text: 'казна клана разобрана, переименована или стала двойным сундуком. Поставьте новую — одинарный сундук или бочку с именем «Казна».', color: 'gray' }]);
         return;
       }
       avtrServe(s, p, team, be);

@@ -8,7 +8,7 @@
 	}
 	id: "0FE0B49642FB6CD5"
 	images: [ ]
-	order_index: 1
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -468,79 +468,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["7A379864171045A0", "1C133A562A6AA6C2"]
-			icon: {
-				id: "creatingspace:cryogenic_tank"
-			}
-			id: "29DEC34A72369A8E"
-			optional: true
-			rewards: [
-				{
-					id: "2E10CD745C244152"
-					type: "xp"
-					xp: 250
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "7875A69AE997810D"
-					item: {
-						count: 1
-						id: "creatingspace:mechanical_electrolyzer"
-					}
-					type: "item"
-				}
-				{
-					id: "6422881863478C76"
-					item: {
-						count: 1
-						id: "creatingspace:air_liquefier"
-					}
-					type: "item"
-				}
-				{
-					id: "13146B826134165D"
-					item: {
-						count: 1
-						id: "creatingspace:cryogenic_tank"
-					}
-					type: "item"
-				}
-			]
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["29DEC34A72369A8E"]
-			icon: {
-				id: "creatingspace:moon_stone"
-			}
-			id: "037F7593A8C97FE0"
-			optional: true
-			rewards: [
-				{
-					id: "7CD49B184B616F82"
-					type: "xp"
-					xp: 200
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					count: 128L
-					id: "6D0822B42B3F1D4C"
-					item: {
-						count: 1
-						id: "creatingspace:moon_stone"
-					}
-					type: "item"
-				}
-			]
-			x: 8.0d
-			y: 0.0d
-		}
-		{
 			dependencies: ["57DC511E55D14451"]
 			icon: {
 				id: "minecraft:iron_golem_spawn_egg"
@@ -563,6 +490,32 @@
 			]
 			x: 2.0d
 			y: -1.25d
+		}
+		{
+			dependencies: ["01265E4D3384E645", "57DC511E55D14451"]
+			id: "5C2D893952034C06"
+			optional: true
+			rewards: [
+				{
+					id: "4A1AEEDA6853430D"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 4L
+					id: "37B34CEAEF69703E"
+					item: {
+						count: 1
+						id: "create:tree_fertilizer"
+					}
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 2.5d
 		}
 	]
 	tags: ["grp_life"]

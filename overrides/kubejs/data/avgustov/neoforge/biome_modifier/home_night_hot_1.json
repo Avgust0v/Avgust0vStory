@@ -1,0 +1,16 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:lush_desert",
+  "terralith:ancient_sands",
+  "terralith:desert_canyon"
+ ],
+ "spawners": [
+  {
+   "type": "rottencreatures:mummy",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

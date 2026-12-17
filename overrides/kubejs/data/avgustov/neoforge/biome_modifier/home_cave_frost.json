@@ -1,0 +1,44 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:cave/frostfire_caves"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:skeleton",
+   "weight": 100,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "earthmobsmod:bouldering_zombie",
+   "weight": 80,
+   "minCount": 3,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:zombie",
+   "weight": 60,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "rottencreatures:undead_miner",
+   "weight": 60,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "earthmobsmod:bone_spider",
+   "weight": 60,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "endermanoverhaul:ice_spikes_enderman",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

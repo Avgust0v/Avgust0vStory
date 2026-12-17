@@ -1,0 +1,11 @@
+{
+ "replace": false,
+ "values": [
+  "#minecraft:terracotta",
+  "minecraft:coarse_dirt",
+  {
+   "id": "biomesoplenty:dried_salt",
+   "required": false
+  }
+ ]
+}

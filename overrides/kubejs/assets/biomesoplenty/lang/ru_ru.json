@@ -2,5 +2,8 @@
  "biome.biomesoplenty.end_corruption": "Порча Края",
  "biome.biomesoplenty.end_reef": "Риф Края",
  "biome.biomesoplenty.withered_abyss": "Иссохшая бездна",
- "advancements.biomesoplenty.all_biomes.description": "Найдите все биомы Biomes O' Plenty"
+ "advancements.biomesoplenty.all_biomes.description": "Найдите все биомы Biomes O' Plenty",
+ "block.biomesoplenty.pine_log": "Сосновое бревно",
+ "block.biomesoplenty.maple_log": "Кленовое бревно",
+ "block.biomesoplenty.empyreal_log": "Эмпирейное бревно"
 }

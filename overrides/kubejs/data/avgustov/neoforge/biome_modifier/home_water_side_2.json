@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "climaterivers:cold_river",
+  "climaterivers:lukewarm_river",
+  "climaterivers:warm_river",
+  "minecraft:river",
+  "terralith:warm_river"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:frog",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

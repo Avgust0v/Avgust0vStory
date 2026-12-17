@@ -8,15 +8,15 @@
 	#0 = perfectly steady wind, 1 = gusts from nothing to double strength.
 	# Default: 0.25
 	# Range: 0.0 ~ 2.0
-	gustAmplitude = 0.25
+	gustAmplitude = 0.35
 	#Extra wind while it rains, as a fraction of the baseline.
 	# Default: 0.8
 	# Range: 0.0 ~ 5.0
-	rainBoost = 0.8
+	rainBoost = 1.0
 	#Extra wind during a thunderstorm, as a fraction of the baseline.
 	# Default: 1.6
 	# Range: 0.0 ~ 5.0
-	thunderBoost = 1.6
+	thunderBoost = 2.6
 	#How much terrain upwind can steal from the wind.
 	#0 = terrain never blocks wind, 1 = a cliff can cut it entirely.
 	# Default: 0.5

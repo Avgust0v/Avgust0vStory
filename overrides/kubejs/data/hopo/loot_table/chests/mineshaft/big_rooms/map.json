@@ -89,15 +89,19 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
           "weight": 2,
+          "name": "minecraft:map",
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
+              "function": "minecraft:exploration_map",
+              "destination": "minecraft:village",
+              "decoration": "red_x",
+              "zoom": 2,
+              "skip_existing_chunks": true
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": "Village Explorer Map"
             }
           ]
         },

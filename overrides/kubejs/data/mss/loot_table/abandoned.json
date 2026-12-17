@@ -1,0 +1,304 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 2,
+    "max": 5
+   },
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "weight": 8,
+     "name": "minecraft:rotten_flesh",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 6
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 2,
+       "max": 6
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 6,
+     "name": "minecraft:bone",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 4
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 5,
+     "name": "minecraft:string",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 4
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:arrow",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 8
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 2,
+       "max": 8
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:gunpowder",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 3
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:spider_eye",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 3
+      }
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "weight": 5,
+     "name": "minecraft:iron_nugget",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 6
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 2,
+       "max": 6
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:gold_nugget",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 4
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:iron_ingot",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 2
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 2,
+     "name": "minecraft:emerald"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 1,
+     "name": "minecraft:iron_sword",
+     "functions": [
+      {
+       "function": "minecraft:set_damage",
+       "damage": {
+        "type": "minecraft:uniform",
+        "min": 0.3,
+        "max": 0.7
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_damage",
+      "damage": {
+       "type": "minecraft:uniform",
+       "min": 0.3,
+       "max": 0.7
+      },
+      "add": false
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:map",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:exploration_map",
+       "destination": "mss:on_leaf_hollow_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 2,
+       "skip_existing_chunks": false
+      },
+      {
+       "function": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.leaf_hollow_map",
+        "fallback": "Leaf Hollow Map"
+       },
+       "target": "item_name"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_item",
+       "item": "minecraft:buried_treasure_map"
+      },
+      {
+       "type": "minecraft:exploration_map",
+       "destination": "#mss:on_leaf_hollow_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 2,
+       "skip_existing_chunks": false
+      },
+      {
+       "type": "minecraft:filtered",
+       "item_filter": {
+        "predicates": {
+         "minecraft:map_id": {}
+        }
+       },
+       "on_fail": {
+        "type": "minecraft:discard"
+       }
+      },
+      {
+       "type": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.leaf_hollow_map",
+        "fallback": "Leaf Hollow Map"
+       },
+       "target": "item_name"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 3
+    }
+   ]
+  }
+ ]
+}

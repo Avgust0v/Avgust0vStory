@@ -1410,6 +1410,38 @@
         },
         {
           "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/hanging_spire/vault"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/hanging_spire/forge"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/hanging_spire/stores"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/warped_citadel/treasure"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/nether_tower/top"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/nether_tower/barrel"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/warped_tower/top"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "mns:chests/warped_tower/barrel"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
           "loot_table_id": "mns:chests/uncommon"
         },
         {

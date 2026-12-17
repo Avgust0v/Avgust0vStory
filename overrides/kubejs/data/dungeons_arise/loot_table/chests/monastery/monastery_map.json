@@ -6,27 +6,27 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "minecraft:map",
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
+              "function": "minecraft:exploration_map",
+              "destination": "dungeons_arise:explorer_maps/infested_temple",
+              "decoration": "target_x",
+              "zoom": 2,
+              "skip_existing_chunks": false
             }
           ]
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "minecraft:map",
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
+              "function": "minecraft:exploration_map",
+              "destination": "dungeons_arise:explorer_maps/thornborn_towers",
+              "decoration": "target_x",
+              "zoom": 2,
+              "skip_existing_chunks": false
             }
           ]
         }

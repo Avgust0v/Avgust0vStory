@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "foosball:foosball_table",
+       "foosball:modern_foosball_table",
+       "foosball:nether_foosball_table"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

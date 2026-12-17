@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "climaterivers:cold_river",
+  "climaterivers:lukewarm_river",
+  "climaterivers:warm_river",
+  "minecraft:river"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:catfish",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

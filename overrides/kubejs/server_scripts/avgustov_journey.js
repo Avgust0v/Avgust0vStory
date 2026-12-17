@@ -71,7 +71,9 @@ function avjCommit(p, pd, add) {
   // pay: 1 sprocket per km, at most AVJ_CAP an hour
   var hour = Math.floor(Date.now() / 3600000), paid = pd.getInt('avj_hp');
   if (pd.getLong('avj_h') !== hour) { pd.putLong('avj_h', hour); paid = 0; }
-  var coins = Math.max(0, Math.min(k - k0, AVJ_CAP - paid));
+  var dbl = typeof avweMul === 'function' ? avweMul('road') : 1; // weekend «Дальняя дорога»: double pay and cap
+  if (typeof avweAdd === 'function') avweAdd(s, p, 'road', k - k0);
+  var coins = Math.max(0, Math.min((k - k0) * dbl, AVJ_CAP * dbl - paid));
   if (coins > 0) { pd.putInt('avj_hp', paid + coins); pd.putInt('avj_owe', pd.getInt('avj_owe') + coins); }
   s.runCommandSilent('title ' + name + ' actionbar ' + JSON.stringify([{ text: '⚓ Судовой журнал: ', color: 'gold' }, { text: k + ' км', color: 'yellow' },
     { text: coins > 0 ? ' (+' + coins + ' звёздочк' + (coins === 1 ? 'а' : 'и') + ' на счёт в банке)' : '', color: 'gray' }]));

@@ -1,0 +1,16 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:basalt_cliffs",
+  "terralith:granite_cliffs",
+  "terralith:white_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "mowziesmobs:naga",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

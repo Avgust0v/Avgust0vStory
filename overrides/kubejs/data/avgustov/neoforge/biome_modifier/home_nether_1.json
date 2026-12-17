@@ -1,0 +1,19 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:erupting_inferno",
+  "biomesoplenty:undergrowth",
+  "incendium:ash_barrens",
+  "incendium:infernal_dunes",
+  "incendium:volcanic_deltas",
+  "minecraft:basalt_deltas"
+ ],
+ "spawners": [
+  {
+   "type": "rottencreatures:burned",
+   "weight": 20,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

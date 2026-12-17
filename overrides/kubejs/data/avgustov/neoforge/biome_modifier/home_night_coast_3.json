@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "minecraft:stony_shore",
+  "spawn:sandy_island",
+  "terralith:basalt_cliffs",
+  "terralith:granite_cliffs",
+  "terralith:white_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "rottencreatures:dead_beard",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

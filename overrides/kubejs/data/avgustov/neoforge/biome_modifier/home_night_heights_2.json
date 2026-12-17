@@ -1,0 +1,31 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:crag",
+  "biomesoplenty:jade_cliffs",
+  "minecraft:frozen_peaks",
+  "minecraft:jagged_peaks",
+  "minecraft:snowy_slopes",
+  "minecraft:stony_peaks",
+  "minecraft:windswept_gravelly_hills",
+  "minecraft:windswept_hills",
+  "terralith:alpine_highlands",
+  "terralith:emerald_peaks",
+  "terralith:frozen_cliffs",
+  "terralith:glacial_chasm",
+  "terralith:haze_mountain",
+  "terralith:rocky_mountains",
+  "terralith:scarlet_mountains",
+  "terralith:stony_spires",
+  "terralith:windswept_spires",
+  "terralith:yosemite_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:bouldering_zombie",
+   "weight": 30,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

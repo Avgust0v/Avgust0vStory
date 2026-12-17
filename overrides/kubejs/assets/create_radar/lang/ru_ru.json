@@ -139,5 +139,14 @@
  "create_radar.guided_fuze.linked_monitor": "Привязанный сетевой контроллер: ",
  "item.create_radar.ident_filter_item": "Фильтр идентификации",
  "item.create_radar.radar_filter_item": "Фильтр обнаружения",
- "item.create_radar.target_filter_item": "Фильтр наведения"
+ "item.create_radar.target_filter_item": "Фильтр наведения",
+ "block.create_radar.fire_controller": "Блок управления огнём",
+ "block.create_radar.identification_transponder": "Опознавательный ответчик",
+ "block.create_radar.jammer": "Глушилка радаров",
+ "block.create_radar.sky_radar": "Зенитная установка радара",
+ "block.create_radar.network_filterer": "Сетевой контроллер",
+ "block.create_radar.radar_warning_receiver": "Датчик облучения радаром",
+ "block.create_radar.sonar_bearing": "Подшипник сонара",
+ "block.create_radar.arad_guidance": "Противорадарный блок наведения",
+ "item.create_radar.binoculars": "Бинокль"
 }

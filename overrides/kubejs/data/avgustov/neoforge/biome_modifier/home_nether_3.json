@@ -1,0 +1,27 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:visceral_heap",
+  "incendium:weeping_valley"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:baby_ghast",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "endermanoverhaul:crimson_forest_enderman",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "netherdepthsupgrade:eyeball_fish",
+   "weight": 3,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

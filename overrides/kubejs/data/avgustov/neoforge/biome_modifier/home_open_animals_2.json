@@ -1,0 +1,22 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:field",
+  "biomesoplenty:highland",
+  "biomesoplenty:rocky_shrubland"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:horse",
+   "weight": 3,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:donkey",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

@@ -1,3 +1,25 @@
 {
- "commands.sophisticatedbackpacks.template.unsupported_host": "Для шаблонов нужна группа связанных хранилищ с рюкзаком в качестве главного"
+ "commands.sophisticatedbackpacks.template.unsupported_host": "Для шаблонов нужна группа связанных хранилищ с рюкзаком в качестве главного",
+ "gui.sophisticatedbackpacks.upgrades.sleeping.tooltip": "Настройки улучшения «Сон»",
+ "item.sophisticatedbackpacks.sleeping_upgrade": "Улучшение «Сон»",
+ "item.sophisticatedbackpacks.sleeping_upgrade.tooltip": "Добавляет к рюкзаку спальник\nЕго можно расстелить на земле и спать в нём",
+ "jei.sophisticatedbackpacks.sleeping_upgrade.mixed_wool": "Из разной шерсти выйдет спальник обычного цвета.",
+ "jei.sophisticatedbackpacks.sleeping_upgrade.matching_wool": "Три блока шерсти одного цвета дадут этот цвет.",
+ "item.sophisticatedbackpacks.sleeping_bag_preview": "Вид спальника",
+ "block.sophisticatedbackpacks.sleeping_bag": "Спальник",
+ "upgrade_group.sophisticatedbackpacks.sleeping": "Сон",
+ "sleeping.sophisticatedbackpacks.deploy": "Расстелить спальник",
+ "sleeping.sophisticatedbackpacks.pick_up": "Убрать спальник",
+ "sleeping.sophisticatedbackpacks.key_enabled": "Расстилать спальник клавишей",
+ "sleeping.sophisticatedbackpacks.key_disabled": "Не расстилать спальник клавишей",
+ "sleeping.sophisticatedbackpacks.key_detail": "Клавиша %s",
+ "gui.sophisticatedbackpacks.status.sleeping_bag_occupied": "В этом спальнике уже кто-то есть.",
+ "gui.sophisticatedbackpacks.status.sleeping_bag_unsafe_dimension": "В этом измерении спать в спальнике нельзя.",
+ "gui.sophisticatedbackpacks.status.sleeping_bag_unsafe_space": "Здесь нет безопасного места, чтобы лечь и проснуться.",
+ "gui.sophisticatedbackpacks.status.sleeping_bag_look_at_ground": "Посмотрите на поверхность рядом, чтобы поставить рюкзак и спальник.",
+ "gui.sophisticatedbackpacks.status.sleeping_bag_no_space": "Нет безопасного места для рюкзака и спальника.",
+ "gui.sophisticatedbackpacks.status.sleeping_bag_protected": "Здесь нельзя убрать спальник.",
+ "gui.sophisticatedbackpacks.status.sleeping_bag_physical_backpack_required": "Расстелить и убрать спальник можно только с самого рюкзака.",
+ "gui.sophisticatedbackpacks.status.sleeping_bag_primary_backpack_required": "Расстелить и убрать спальник можно только с основного связанного рюкзака.",
+ "sleeping.sophisticatedbackpacks.remove_deployed": "Сначала уберите спальник, потом снимайте улучшение."
 }

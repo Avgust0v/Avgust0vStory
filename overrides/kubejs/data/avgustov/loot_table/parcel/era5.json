@@ -7,12 +7,13 @@
         {
           "type": "minecraft:item",
           "name": "numismatics:cog",
+          "weight": 1,
           "functions": [
             {
               "function": "minecraft:set_count",
               "count": {
-                "min": 2,
-                "max": 5
+                "min": 3,
+                "max": 6
               }
             }
           ]
@@ -22,41 +23,13 @@
     {
       "rolls": {
         "min": 1,
-        "max": 4
+        "max": 3
       },
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "tfmg:steel_ingot",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 1,
-                "max": 2
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:diamond",
-          "weight": 8,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 1,
-                "max": 2
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
           "name": "minecraft:netherite_scrap",
-          "weight": 6,
+          "weight": 8,
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -70,7 +43,21 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:netherite_ingot",
-          "weight": 3
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple",
+          "weight": 2,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
         }
       ]
     },
@@ -79,7 +66,7 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.5
+          "chance": 0.6
         }
       ],
       "entries": [
@@ -139,8 +126,8 @@
     },
     {
       "rolls": {
-        "min": 2,
-        "max": 3
+        "min": 3,
+        "max": 4
       },
       "entries": [
         {
@@ -220,13 +207,30 @@
       "conditions": [
         {
           "condition": "minecraft:random_chance",
-          "chance": 0.25
+          "chance": 0.35
         }
       ],
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "kubejs:guardian_token"
+          "name": "kubejs:guardian_token",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.2
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "avgustov:gear/any5",
+          "weight": 1
         }
       ]
     },

@@ -198,5 +198,9 @@
  "message.create_aeronautics_automated_logistics.lift_calibration.started_rotorcraft": "Калибровка подъёма винтокрылой машины начата",
  "message.create_aeronautics_automated_logistics.lift_calibration.cancelled": "Калибровка подъёма отменена",
  "jade.create_aeronautics_automated_logistics.station": "Станция: %s",
- "jade.create_aeronautics_automated_logistics.ship": "Корабль: %s"
+ "jade.create_aeronautics_automated_logistics.ship": "Корабль: %s",
+ "item.create_aeronautics_automated_logistics.airship_station": "Станция воздушных кораблей",
+ "item.create_aeronautics_automated_logistics.ship_transponder": "Корабельный транспондер",
+ "block.create_aeronautics_automated_logistics.airship_station": "Станция воздушных кораблей",
+ "block.create_aeronautics_automated_logistics.ship_transponder": "Корабельный транспондер"
 }

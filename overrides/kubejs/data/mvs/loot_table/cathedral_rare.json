@@ -1,0 +1,257 @@
+{
+ "pools": [
+  {
+   "rolls": {
+    "min": 1,
+    "max": 2
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "weight": 7,
+     "name": "minecraft:candle"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:cobblestone",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 0,
+        "max": 8
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 0,
+       "max": 8
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 1,
+     "name": "minecraft:wither_rose"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 1,
+     "name": "minecraft:flower_pot"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:stick",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 4
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 2,
+       "max": 4
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 8,
+     "name": "minecraft:string",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 6
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 2,
+       "max": 6
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 6,
+     "name": "minecraft:redstone",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 12
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 12
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 7,
+     "name": "minecraft:dirt",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 3
+      }
+     }
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "min": 4,
+    "max": 6
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "weight": 12,
+     "name": "minecraft:iron_ingot"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 12,
+     "name": "minecraft:gold_ingot"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:diamond"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 8,
+     "name": "minecraft:lapis_lazuli"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 12,
+     "name": "minecraft:redstone"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:redstone_block"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 7,
+     "name": "minecraft:book"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:book",
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "options": "#minecraft:on_random_loot",
+       "levels": 20
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "options": "#minecraft:on_random_loot",
+      "levels": 20
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:map",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:exploration_map",
+       "destination": "mvs:on_large_floating_island_maps",
+       "decoration": "target_x",
+       "zoom": 3,
+       "search_radius": 4,
+       "skip_existing_chunks": false
+      },
+      {
+       "function": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mvs.large_floating_island_map",
+        "fallback": "Large Floating Island Map"
+       },
+       "target": "item_name"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_item",
+       "item": "minecraft:buried_treasure_map"
+      },
+      {
+       "type": "minecraft:exploration_map",
+       "destination": "#mvs:on_large_floating_island_maps",
+       "decoration": "target_x",
+       "zoom": 3,
+       "search_radius": 4,
+       "skip_existing_chunks": false
+      },
+      {
+       "type": "minecraft:filtered",
+       "item_filter": {
+        "predicates": {
+         "minecraft:map_id": {}
+        }
+       },
+       "on_fail": {
+        "type": "minecraft:discard"
+       }
+      },
+      {
+       "type": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mvs.large_floating_island_map",
+        "fallback": "Large Floating Island Map"
+       },
+       "target": "item_name"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 7
+    }
+   ]
+  }
+ ]
+}

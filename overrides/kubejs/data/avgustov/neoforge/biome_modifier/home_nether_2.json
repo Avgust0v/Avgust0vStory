@@ -1,0 +1,15 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:erupting_inferno",
+  "incendium:volcanic_deltas"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:magma_cow",
+   "weight": 40,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

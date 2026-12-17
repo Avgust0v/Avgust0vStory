@@ -1,0 +1,20 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "spawn:cold_island",
+  "spawn:sandy_island",
+  "spawn:tide_pool",
+  "spawn:tropical_island",
+  "terralith:basalt_cliffs",
+  "terralith:granite_cliffs",
+  "terralith:white_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:crab",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

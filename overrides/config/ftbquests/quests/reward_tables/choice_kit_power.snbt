@@ -4,19 +4,19 @@
 	order_index: 27
 	rewards: [
 		{
-			count: 24
+			count: 64
 			id: "5B2F8B8981159218"
 			item: {
 				count: 1
-				id: "createaddition:copper_spool"
+				id: "tfmg:copper_wire"
 			}
 		}
 		{
-			count: 4
+			count: 8
 			id: "1758E25CBB4759B9"
 			item: {
 				count: 1
-				id: "createaddition:capacitor"
+				id: "tfmg:capacitor"
 			}
 		}
 		{
@@ -24,7 +24,7 @@
 			id: "71EF0D01807CDA40"
 			item: {
 				count: 1
-				id: "createaddition:copper_wire"
+				id: "tfmg:constantan_ingot"
 			}
 		}
 	]

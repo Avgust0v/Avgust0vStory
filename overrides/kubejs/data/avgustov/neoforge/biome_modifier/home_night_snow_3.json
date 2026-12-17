@@ -1,0 +1,29 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:cold_desert",
+  "biomesoplenty:snowy_coniferous_forest",
+  "biomesoplenty:snowy_fir_clearing",
+  "biomesoplenty:snowy_maple_woods",
+  "biomesoplenty:tundra",
+  "minecraft:ice_spikes",
+  "minecraft:snowy_plains",
+  "minecraft:snowy_taiga",
+  "terralith:cold_shrubland",
+  "terralith:frozen_cliffs",
+  "terralith:glacial_chasm",
+  "terralith:gravel_desert",
+  "terralith:rocky_shrubland",
+  "terralith:siberian_taiga",
+  "terralith:wintry_forest",
+  "terralith:wintry_lowlands"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:bouldering_frozen_zombie",
+   "weight": 20,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

@@ -64,7 +64,7 @@ Object.keys(AV_STORY_TITLES).forEach(function (id) {
       s.runCommandSilent('execute as ' + n + ' at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 0.7 0.8');
     });
     s.runCommandSilent('tellraw @a ' + JSON.stringify([
-      { text: (guild ? 'Гильдия «' + guild + '»' : 'Гильдия') + (first ? ' первой' : '') + ' открыла главу: ', color: 'gold' },
+      { text: (guild ? 'Клан «' + guild + '»' : 'Клан') + (first ? ' первым' : '') + ' открыл главу: ', color: 'gold' },
       { text: t[0] + (t[1] ? '. ' + t[1] : ''), color: 'yellow' },
       { text: ' — письмо мастера Августа ждёт в книге квестов.', color: 'gray' }]));
   });

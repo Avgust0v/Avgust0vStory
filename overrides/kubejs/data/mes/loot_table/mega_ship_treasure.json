@@ -1,0 +1,689 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 4,
+    "max": 8
+   },
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_chestplate",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 25,
+        "max": 45
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 25,
+       "max": 45
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_helmet",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 25,
+        "max": 45
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 25,
+       "max": 45
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_leggings",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 25,
+        "max": 45
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 25,
+       "max": 45
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_boots",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 25,
+        "max": 45
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 25,
+       "max": 45
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_sword",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 25,
+        "max": 45
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 25,
+       "max": 45
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:diamond_pickaxe",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 25,
+        "max": 45
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 25,
+       "max": 45
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:shulker_box",
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:dragon_head",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:enchanted_golden_apple",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:golden_carrot",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 8,
+        "max": 16
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 8,
+       "max": 16
+      },
+      "add": false
+     },
+     "weight": 10
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:end_crystal",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 3
+      },
+      "add": false
+     },
+     "weight": 4
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_chestplate",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 20,
+        "max": 39
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 20,
+       "max": 39
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_helmet",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 20,
+        "max": 39
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 20,
+       "max": 39
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_leggings",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 20,
+        "max": 39
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 20,
+       "max": 39
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_boots",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 20,
+        "max": 39
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 20,
+       "max": 39
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_sword",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 20,
+        "max": 39
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 20,
+       "max": 39
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_pickaxe",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 20,
+        "max": 39
+       },
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 20,
+       "max": 39
+      },
+      "options": "#minecraft:on_random_loot"
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:netherite_ingot",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 2
+      },
+      "add": false
+     },
+     "weight": 2
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:iron_block",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 1
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:nether_star",
+     "weight": 1
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 31
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 0,
+    "max": 2
+   },
+   "bonus_rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:spire_armor_trim_smithing_template",
+     "weight": 5
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:silence_armor_trim_smithing_template",
+     "weight": 3
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:ward_armor_trim_smithing_template",
+     "weight": 3
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:end_stone",
+     "weight": 100,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 16
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 16
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:purpur_block",
+     "weight": 100,
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 16
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 16
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 150
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:map",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:exploration_map",
+       "destination": "mes:on_enderkeep_courtyard_maps",
+       "decoration": "mansion",
+       "zoom": 3,
+       "search_radius": 7,
+       "skip_existing_chunks": false
+      },
+      {
+       "function": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mes.enderkeep_courtyard_map",
+        "fallback": "Enderkeep Courtyard Map"
+       },
+       "target": "item_name"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_item",
+       "item": "minecraft:woodland_mansion_map"
+      },
+      {
+       "type": "minecraft:exploration_map",
+       "destination": "#mes:on_enderkeep_courtyard_maps",
+       "decoration": "mansion",
+       "zoom": 3,
+       "search_radius": 7,
+       "skip_existing_chunks": false
+      },
+      {
+       "type": "minecraft:filtered",
+       "item_filter": {
+        "predicates": {
+         "minecraft:map_id": {}
+        }
+       },
+       "on_fail": {
+        "type": "minecraft:discard"
+       }
+      },
+      {
+       "type": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mes.enderkeep_courtyard_map",
+        "fallback": "Enderkeep Courtyard Map"
+       },
+       "target": "item_name"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:map",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:exploration_map",
+       "destination": "mes:on_phantom_citadel_maps",
+       "decoration": "mansion",
+       "zoom": 3,
+       "search_radius": 7,
+       "skip_existing_chunks": false
+      },
+      {
+       "function": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mes.phantom_citadel_map",
+        "fallback": "Phantom Citadel Map"
+       },
+       "target": "item_name"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_item",
+       "item": "minecraft:woodland_mansion_map"
+      },
+      {
+       "type": "minecraft:exploration_map",
+       "destination": "#mes:on_phantom_citadel_maps",
+       "decoration": "mansion",
+       "zoom": 3,
+       "search_radius": 7,
+       "skip_existing_chunks": false
+      },
+      {
+       "type": "minecraft:filtered",
+       "item_filter": {
+        "predicates": {
+         "minecraft:map_id": {}
+        }
+       },
+       "on_fail": {
+        "type": "minecraft:discard"
+       }
+      },
+      {
+       "type": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mes.phantom_citadel_map",
+        "fallback": "Phantom Citadel Map"
+       },
+       "target": "item_name"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:map",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:exploration_map",
+       "destination": "mes:on_mystical_archway_maps",
+       "decoration": "mansion",
+       "zoom": 3,
+       "search_radius": 5,
+       "skip_existing_chunks": false
+      },
+      {
+       "function": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mes.mystical_archway_map",
+        "fallback": "Mystical Archway Map"
+       },
+       "target": "item_name"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_item",
+       "item": "minecraft:buried_ancient_city_map"
+      },
+      {
+       "type": "minecraft:exploration_map",
+       "destination": "#mes:on_mystical_archway_maps",
+       "decoration": "mansion",
+       "zoom": 3,
+       "search_radius": 5,
+       "skip_existing_chunks": false
+      },
+      {
+       "type": "minecraft:filtered",
+       "item_filter": {
+        "predicates": {
+         "minecraft:map_id": {}
+        }
+       },
+       "on_fail": {
+        "type": "minecraft:discard"
+       }
+      },
+      {
+       "type": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mes.mystical_archway_map",
+        "fallback": "Mystical Archway Map"
+       },
+       "target": "item_name"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 9
+    }
+   ]
+  }
+ ],
+ "random_sequence": "mes:mega_ship_treasure"
+}

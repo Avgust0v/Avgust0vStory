@@ -1,0 +1,1 @@
+{"type":"minecraft:chest","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"create:brass_ingot","weight":2,"functions":[{"function":"minecraft:set_count","count":{"min":6,"max":10}}]},{"type":"minecraft:item","name":"create:andesite_alloy","weight":1,"functions":[{"function":"minecraft:set_count","count":{"min":24,"max":32}}]}]}]}

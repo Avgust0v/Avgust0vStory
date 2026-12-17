@@ -1,0 +1,29 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:coniferous_forest",
+  "biomesoplenty:field",
+  "biomesoplenty:fir_clearing",
+  "biomesoplenty:forested_field",
+  "minecraft:cherry_grove",
+  "minecraft:meadow",
+  "minecraft:old_growth_pine_taiga",
+  "minecraft:old_growth_spruce_taiga",
+  "minecraft:taiga",
+  "terralith:blooming_plateau",
+  "terralith:forested_highlands",
+  "terralith:lush_valley",
+  "terralith:shield",
+  "terralith:shield_clearing",
+  "terralith:shrubland",
+  "terralith:valley_clearing"
+ ],
+ "spawners": [
+  {
+   "type": "crittersandcompanions:ferret",
+   "weight": 3,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

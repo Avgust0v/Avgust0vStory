@@ -1,6 +1,10 @@
 {
   "_comment": "Presets replace vanilla structures with Moogs ones. Frequency multipliers say how common structures are: 2.0 means about twice as many, 0.5 about half as many; effective = universal x per_mod x per_structure. Changes apply on world reload and only affect newly generated chunks. AvgustovStory 1.1-dev.9: mvs back to 1.0 (1.6 gave 2609 of 4371 surface structures on a 10x10 km map, one per 150x150 blocks); tiny roadside decor (piles, haystacks, lanterns, log piles, dead trees, carts, benches) at 0.5 on top; big landmarks rarer as before.",
-  "presets": {},
+  "presets": {
+    "mns": {
+      "replace_nether_fortress": false
+    }
+  },
   "frequency": {
     "universal_multiplier": 1,
     "per_mod": {
@@ -26,6 +30,7 @@
       "mvs:gallows": 0.6,
       "mns:mega_fortress": 0.7,
       "mns:mega_arenas": 0.7,
+      "mns:hanging_spire": 0.15,
       "mes:mega_ship": 0.8,
       "mes:mega_ship_basic": 0.8,
       "mvs:pile": 0.5,

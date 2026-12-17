@@ -1,3 +1,6 @@
+// ignored: true
+// 1.7.0 (16.12.2026): заменён модом avgustov_threat (mark/Lands.java, mark/SpawnRules.java). Файл есть на живом сервере 1.6.1, поэтому остаётся в сборке выключенным: так он заменит старый.
+// Вернуть скрипту работу: убрать первую строку, мод тогда сам отойдёт (core/Sys.java). avgustov_elites.js и avgustov_mob_zones.js возвращайте только вместе.
 // AvgustovStory 1.1-dev.11j: mob zones (mob audit 2026-11-19, tested on boottest-1.1).
 // Overworld monsters get harder with distance from 0 0 (same rings as tools/distance_loot.js) and with the world era:
 //   zone: core < 800 | home < 2000 | far < 3500 | remote (max(|x|,|z|), like the loot rings)
@@ -7,7 +10,12 @@
 // 1. Gate: listed mini-bosses do not spawn NATURALLY below their level (structures, spawners, eggs untouched).
 // 2. Scaling: once, at spawn, permanent attribute modifiers (survive reloads); bosses in AVBS (avgustov_bosses.js) are skipped,
 //    they have the B1-B6 ladder and party scaling. Normal mobs get no party scaling: every player already has own mob cap.
-// 3. Elites: a small share gets x2 health and Speed I; persistentData.avElite for a later loot/xp hook.
+// 3. Elites: a small share gets x2 health and Speed I; since 1.6.2 they are «Меченые» with a name, a look and one or two
+//    traits, and their reward lives there too (avgustov_elites.js).
+// 4. Other dimensions (1.6.2, 16.12.2026; before, the Nether and the End stayed vanilla in every era, so past steel they
+//    were safer than the overworld's edge): Nether rings 300 / 900 / 1800 blocks + the same era bonus, with milder
+//    health and attack (AVMZ_SOFT: half the overworld's bonus; Nether mobs are stronger to begin with); the End: the
+//    dragon's island (300 blocks) stays as it was, beyond it level 2 + (era 6+: 1).
 // Every hook is wrapped (Neruina stops the server after repeated entity-tick exceptions).
 const AVMZ_Finalize = Java.loadClass('net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent');
 const AVMZ_Enemy = Java.loadClass('net.minecraft.world.entity.monster.Enemy');
@@ -21,6 +29,8 @@ const AVMZ_Effects = Java.loadClass('net.minecraft.world.effect.MobEffects');
 const AVMZ_ScoreHolder = Java.loadClass('net.minecraft.world.scores.ScoreHolder');
 
 const AVMZ_RINGS = [800, 2000, 3500];                 // zone 0..3
+const AVMZ_NETHER = [300, 900, 1800];
+const AVMZ_SOFT = 0.5;                                // share of the health / attack / armour bonus outside the overworld
 const AVMZ_HP = [0, 0.2, 0.5, 1.0, 1.5];               // ADD_MULTIPLIED_BASE on max health, by level
 const AVMZ_ATK = [0, 0, 1, 2, 3];                      // + attack damage
 const AVMZ_ARMOR = [0, 0, 2, 4, 6];                    // + armor
@@ -60,22 +70,27 @@ NativeEvents.onEvent(AVMZ_Finalize, function (e) {
     var m = e.getEntity(); if (!(m instanceof AVMZ_Enemy)) return;
     var lv = m.level; if (typeof lv === 'function') lv = m.level();   // KubeJS: level is a property
     var dm = lv.dimension; if (typeof dm === 'function') dm = lv.dimension();
-    if (String(dm).indexOf('minecraft:overworld') < 0) return;
+    dm = String(dm);
+    var over = dm.indexOf('minecraft:overworld') >= 0, nether = dm.indexOf('minecraft:the_nether') >= 0, end = dm.indexOf('minecraft:the_end') >= 0;
+    if (!over && !nether && !end) return;
     var tt = m.getType(), ts = String(tt), id = (ts.indexOf(':') > 0 && ts.indexOf(' ') < 0) ? ts : String(AVMZ_EntityType.getKey(tt)), why = String(e.getSpawnType());
     var d = Math.max(Math.abs(e.getX()), Math.abs(e.getZ())), zone = 0;
-    while (zone < AVMZ_RINGS.length && d >= AVMZ_RINGS[zone]) zone++;
-    var lvl = Math.min(4, zone + (AVMZ_ERA >= 6 ? 2 : AVMZ_ERA >= 2 ? 1 : 0));
-    var gate = AVMZ_GATE[id];
+    var rings = nether ? AVMZ_NETHER : AVMZ_RINGS, bonus = AVMZ_ERA >= 6 ? 2 : AVMZ_ERA >= 2 ? 1 : 0;
+    while (zone < rings.length && d >= rings[zone]) zone++;
+    var lvl = end ? (d < 300 ? 0 : AVMZ_ERA >= 6 ? 3 : 2) : Math.min(4, zone + bonus), soft = over ? 1 : AVMZ_SOFT;
+    var gate = over ? AVMZ_GATE[id] : undefined;
     if (gate !== undefined && lvl < gate && (why === 'NATURAL' || why === 'CHUNK_GENERATION')) { e.setSpawnCancelled(true); return; }
     if (typeof AVBS !== 'undefined' && AVBS[id]) return;
     if (!lvl || !AVMZ_SCALE[why]) return;
-    avmzAdd(m, AVMZ_Attributes.MAX_HEALTH, 'zone_hp', AVMZ_HP[lvl], AVMZ_Op.ADD_MULTIPLIED_BASE);
-    avmzAdd(m, AVMZ_Attributes.ATTACK_DAMAGE, 'zone_atk', AVMZ_ATK[lvl], AVMZ_Op.ADD_VALUE);
-    avmzAdd(m, AVMZ_Attributes.ARMOR, 'zone_armor', AVMZ_ARMOR[lvl], AVMZ_Op.ADD_VALUE);
-    if (Math.random() < AVMZ_ELITE[lvl]) {
+    avmzAdd(m, AVMZ_Attributes.MAX_HEALTH, 'zone_hp', AVMZ_HP[lvl] * soft, AVMZ_Op.ADD_MULTIPLIED_BASE);
+    avmzAdd(m, AVMZ_Attributes.ATTACK_DAMAGE, 'zone_atk', AVMZ_ATK[lvl] * soft, AVMZ_Op.ADD_VALUE);
+    avmzAdd(m, AVMZ_Attributes.ARMOR, 'zone_armor', AVMZ_ARMOR[lvl] * soft, AVMZ_Op.ADD_VALUE);
+    if (Math.random() < AVMZ_ELITE[lvl] * (typeof avweMul === 'function' ? avweMul('hunt') : 1)) { // weekend «Большая охота»: twice as many
       avmzAdd(m, AVMZ_Attributes.MAX_HEALTH, 'zone_elite', 1.0, AVMZ_Op.ADD_MULTIPLIED_BASE);
       m.addEffect(new AVMZ_Effect(AVMZ_Effects.MOVEMENT_SPEED, -1, 0));
-      m.persistentData.putBoolean('avElite', true);   // reward: see the death hook below
+      m.persistentData.putBoolean('avElite', true);
+      m.persistentData.putInt('avZone', lvl);
+      avelMark(m, lvl);                               // name, look, traits; the reward is in avgustov_elites.js
     }
     m.persistentData.putInt('avZone', lvl);
     m.setHealth(m.getMaxHealth());
@@ -84,17 +99,3 @@ NativeEvents.onEvent(AVMZ_Finalize, function (e) {
 // Era-gate quests (first quest of era_2_brass, era_6_steel, ...): command reward, elevated permissions:
 //   execute unless score #world av_era matches 2.. run scoreboard players set #world av_era 2
 
-// dev.11j: elite reward. When a player kills an elite (x2 health, Speed I) it drops 8 xp per zone level and, with a
-// 35-65% chance, 2 Numismatics spurs per level (spur = the smallest coin, so the contract economy is not touched).
-EntityEvents.death(function (e) {
-  try {
-    var m = e.entity; if (!m || !m.persistentData || !m.persistentData.getBoolean('avElite')) return;
-    var killer = null; try { killer = e.source.getPlayer(); } catch (x) {}
-    // 1.4.0 (audit A11): a Create deployer is a FakePlayer and farmed elite rewards with no player around
-    if (!killer || killer instanceof Java.loadClass('net.neoforged.neoforge.common.util.FakePlayer')) return;
-    var lvl = Math.max(1, Math.min(4, m.persistentData.getInt('avZone')));
-    var pos = m.getX().toFixed(2) + ' ' + (m.getY() + 0.5).toFixed(2) + ' ' + m.getZ().toFixed(2);
-    e.server.runCommandSilent('execute in minecraft:overworld run summon minecraft:experience_orb ' + pos + ' {Value:' + (8 * lvl) + '}');
-    if (Math.random() < 0.25 + 0.1 * lvl) e.server.runCommandSilent('execute in minecraft:overworld run summon minecraft:item ' + pos + ' {Item:{id:"numismatics:spur",count:' + (2 * lvl) + '}}');
-  } catch (err) { avmzOops(err); }
-});

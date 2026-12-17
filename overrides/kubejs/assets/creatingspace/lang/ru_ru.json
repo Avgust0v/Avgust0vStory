@@ -259,5 +259,6 @@
  "propellant_type.creatingspace.metalic_hydrogen": "Металлический водород",
  "propellant_type.creatingspace.methalox": "Метан/LOX",
  "propellant_type.creatingspace.monoprop": "Готовая смесь метан/LOX",
- "rocket.assemble.new_rocket": "Создать новую ракету"
+ "rocket.assemble.new_rocket": "Создать новую ракету",
+ "block.creatingspace.flight_recorder": "Бортовой самописец"
 }

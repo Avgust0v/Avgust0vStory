@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:crag",
+  "biomesoplenty:jade_cliffs",
+  "minecraft:stony_peaks",
+  "terralith:alpine_highlands",
+  "terralith:yosemite_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "creeperoverhaul:hills_creeper",
+   "weight": 50,
+   "minCount": 2,
+   "maxCount": 2
+  }
+ ]
+}

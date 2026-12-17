@@ -53,6 +53,21 @@
 			x: -2.7d
 			y: -1.25d
 		}
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "679D87C4150ACC95"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: -3.0d
+			y: 10.0d
+		}
 	]
 	order_index: 6
 	quest_links: [ ]
@@ -997,6 +1012,364 @@
 			]
 			x: 14.0d
 			y: 0.0d
+		}
+		{
+			icon: {
+				id: "kubejs:guardian_token"
+			}
+			id: "0E9C1EA1DBD67058"
+			rewards: [
+				{
+					id: "50FA0E9A9A675215"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "476F9CD8CBAA458A"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0E9C1EA1DBD67058"]
+			icon: {
+				id: "minecraft:netherite_sword"
+			}
+			id: "7B5CB2E618AE6C89"
+			rewards: [
+				{
+					id: "5817CB04823636E2"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 3
+					id: "3DF5B55B0DF45C13"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6CB0AF699759B8A6"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:boss/fierce"
+					criterion: ""
+					id: "3A2067AB3B184228"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0E9C1EA1DBD67058"]
+			icon: {
+				id: "avgustov_threat:trial_stone"
+			}
+			id: "0D491E742D8390C4"
+			rewards: [
+				{
+					id: "70EB082A6237514B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "16EC30275E190E58"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "01BB3FAE7085AC00"
+					item: {
+						count: 1
+						id: "avgustov_threat:trial_stone"
+					}
+					type: "item"
+				}
+				{
+					advancement: "avgustov:boss/echo"
+					criterion: ""
+					id: "5C67AE94B8CA0E3E"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["7B5CB2E618AE6C89"]
+			icon: {
+				id: "minecraft:diamond"
+			}
+			id: "43B62C53D77D6D58"
+			rewards: [
+				{
+					id: "3E6006D60A193594"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "0887B5B25CD38C39"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "avgustov:boss/fierce5"
+					criterion: ""
+					id: "540459DEE375E304"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["43B62C53D77D6D58"]
+			icon: {
+				id: "minecraft:netherite_ingot"
+			}
+			id: "6563605EF0737767"
+			optional: true
+			rewards: [
+				{
+					id: "30E25A39B44B055A"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 3
+					id: "3AC668BD6D980244"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "avgustov:boss/fierce15"
+					criterion: ""
+					id: "3EA6DF92A1FD42B7"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["7B5CB2E618AE6C89"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "3EB0FD1B5D30BAB6"
+			rewards: [
+				{
+					id: "422E814EC0C6FEA5"
+					type: "xp"
+					xp: 600
+				}
+				{
+					count: 6
+					id: "26BA17308ABF3A36"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "24BD5B1CB75D5B1E"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:boss/ancient"
+					criterion: ""
+					id: "462319DA65407046"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["3EB0FD1B5D30BAB6"]
+			icon: {
+				id: "minecraft:black_banner"
+			}
+			id: "0C2CBF2518CDC55D"
+			optional: true
+			rewards: [
+				{
+					id: "40E59443BEA9B438"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 3
+					id: "05C762BDE9A6DBB7"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "avgustov:boss/ancient5"
+					criterion: ""
+					id: "7AEFC4E2426E8A4F"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["6563605EF0737767", "0C2CBF2518CDC55D"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "1DB38EAECB0E97E1"
+			optional: true
+			rewards: [
+				{
+					id: "331D7FA0AE75B99E"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					id: "0D506E4EF6B5AB70"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "avgustov:boss/top"
+					criterion: ""
+					id: "1C56B312C16C1588"
+					type: "advancement"
+				}
+			]
+			x: 8.25d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0D491E742D8390C4"]
+			icon: {
+				id: "avgustov_threat:altar"
+			}
+			id: "2B6DEF713D7437B2"
+			optional: true
+			rewards: [
+				{
+					id: "36018594908687F3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 8
+					id: "7AB72B763507BECA"
+					item: {
+						count: 1
+						id: "minecraft:amethyst_shard"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "17F118F76B59B5E6"
+					item: {
+						count: 1
+						id: "avgustov_threat:altar"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0E9C1EA1DBD67058"]
+			icon: {
+				id: "avgustov_threat:pedestal"
+			}
+			id: "4F1D6FD1DAF06774"
+			optional: true
+			rewards: [
+				{
+					id: "155C90A812AF80C5"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2C9336F58828F36D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3CD8FFE6C0F03C32"
+					item: {
+						count: 1
+						id: "avgustov_threat:pedestal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.5d
 		}
 	]
 	tags: ["grp_adv"]

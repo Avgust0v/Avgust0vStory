@@ -55,6 +55,26 @@
     },
     {
      "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mes:astral_hideaway_chest"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mes:starlight_voyager_chest"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mes:manuscript_shrine_chest"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mes:bloody_mary_treasure"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mes:bloody_mary_plunder"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
      "loot_table_id": "mes:end_uncommon"
     },
     {

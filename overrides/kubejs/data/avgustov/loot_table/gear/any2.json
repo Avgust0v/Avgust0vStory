@@ -1,0 +1,1 @@
+{"type":"minecraft:chest","pools":[{"rolls":1,"entries":[{"type":"minecraft:loot_table","value":"avgustov:gear/weapon2","weight":3},{"type":"minecraft:loot_table","value":"avgustov:gear/armor2","weight":3},{"type":"minecraft:loot_table","value":"avgustov:gear/tool2","weight":2},{"type":"minecraft:loot_table","value":"avgustov:gear/artifact","weight":2}]}]}

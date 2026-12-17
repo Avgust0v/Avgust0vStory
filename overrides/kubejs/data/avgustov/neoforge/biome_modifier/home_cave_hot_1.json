@@ -1,0 +1,15 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:cave/mantle_caves",
+  "terralith:cave/thermal_caves"
+ ],
+ "spawners": [
+  {
+   "type": "rottencreatures:burned",
+   "weight": 120,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

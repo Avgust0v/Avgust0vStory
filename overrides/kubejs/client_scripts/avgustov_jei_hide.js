@@ -3,5 +3,7 @@
 // duplicated the Backported Spears ones.
 RecipeViewerEvents.removeEntries('item', function (e) {
   e.remove(/^magistuarmory:(tin|silver)_/)
+  // 16.12.2026: no recipes since 1.7.0 (avgustov_recipe_fixes.js)
+  e.remove(/^analogaudio:(radio|cassette_tape|cassette_deck|cassette_bag)$/)
   e.remove(/^basicweapons:(wooden|stone|iron|golden|diamond)_spear$/)
 })

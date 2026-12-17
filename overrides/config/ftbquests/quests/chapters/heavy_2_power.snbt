@@ -1,0 +1,1288 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "heavy_2_power"
+	group: "305B9E00F351DF61"
+	icon: {
+		id: "tfmg:generator"
+	}
+	id: "3A616ED96EEB0BB9"
+	images: [
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "72AE9483AA59B8E4"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: 1.75d
+			y: -3.1d
+		}
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "143B88696F122B8B"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: 4.25d
+			y: 2.75d
+		}
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "60434A3752E407CC"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: 13.25d
+			y: -4.9d
+		}
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "675DE1880704D5A8"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: 17.5d
+			y: 5.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["60975C4024C61525"]
+			icon: {
+				id: "tfmg:light_bulb"
+			}
+			id: "5C3249390F8F02FB"
+			rewards: [
+				{
+					id: "2840EB8D13EBB8EC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4A585C129283F1B4"
+					item: {
+						count: 1
+						id: "tfmg:light_bulb"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "33C4D3106581BEA3"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C3249390F8F02FB", "2C41FDB7641E97E8"]
+			id: "42285B4A71E6F6B4"
+			rewards: [
+				{
+					id: "592C3E38BB1956EB"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "42A14F5D9057068B"
+					item: {
+						count: 1
+						id: "tfmg:empty_spool"
+					}
+					type: "item"
+				}
+			]
+			x: 2.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42285B4A71E6F6B4"]
+			id: "1D696CDA722ED7E5"
+			rewards: [
+				{
+					id: "76438FD78C40B81A"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "027785EFF9E55310"
+					item: {
+						count: 1
+						id: "tfmg:copper_wire"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "63605C6030062A3D"
+					item: {
+						count: 1
+						id: "tfmg:copper_spool"
+					}
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1D696CDA722ED7E5", "27B4C24E5610E416"]
+			id: "75279DF503C45022"
+			rewards: [
+				{
+					id: "6A41B3169EF5F7CE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					count: 2
+					id: "4D27572AFD2A4F2D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0C9214AF81C108A7"
+					item: {
+						count: 1
+						id: "tfmg:winding_machine"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: -1.5d
+		}
+		{
+			dependencies: ["42285B4A71E6F6B4", "4E2604D2D8405D96"]
+			id: "2E84D0B4DAF17CE8"
+			rewards: [
+				{
+					id: "1AECBAF81FAA68BC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "2EE520BD936D6E8B"
+					item: {
+						count: 1
+						id: "tfmg:constantan_ingot"
+					}
+					type: "item"
+				}
+				{
+					id: "5A0229E66C874693"
+					item: {
+						count: 1
+						id: "tfmg:constantan_spool"
+					}
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5C3249390F8F02FB"]
+			id: "05FE6537FB0D1FE5"
+			rewards: [
+				{
+					id: "5484EF8E80156212"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "335F25772B8366D5"
+					item: {
+						count: 1
+						id: "tfmg:capacitor"
+					}
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["75279DF503C45022", "2E84D0B4DAF17CE8"]
+			id: "475428974C456598"
+			rewards: [
+				{
+					id: "09468569E7BBBD85"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "6B98026644FAB949"
+					item: {
+						count: 1
+						id: "tfmg:resistor"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5C3249390F8F02FB"]
+			id: "5DA687A2019346FC"
+			rewards: [
+				{
+					id: "7BE9AD5778A9C2DE"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "0135408A5791C66C"
+					item: {
+						count: 1
+						id: "tfmg:silicon_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 2.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5DA687A2019346FC", "4E2604D2D8405D96"]
+			id: "66379D2828504FAB"
+			rewards: [
+				{
+					id: "3BAF5E1A1EF23C35"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "2FD90E4B47934364"
+					item: {
+						count: 1
+						id: "tfmg:magnetic_alloy_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["66379D2828504FAB"]
+			icon: {
+				id: "tfmg:magnet"
+			}
+			id: "1861D68E672E6AC3"
+			rewards: [
+				{
+					id: "4EE53A0CC711129D"
+					type: "xp"
+					xp: 120
+				}
+				{
+					count: 4
+					id: "75B295A61B7A9ADC"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 8
+					id: "08A5BA1B83A129FD"
+					item: {
+						count: 1
+						id: "tfmg:steel_ingot"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					count: 3L
+					id: "6011CDC7B5D9E73B"
+					item: {
+						count: 1
+						id: "tfmg:magnet"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1861D68E672E6AC3", "475428974C456598", "05FE6537FB0D1FE5"]
+			icon: {
+				id: "tfmg:generator"
+			}
+			id: "754A2BEB65158F3D"
+			rewards: [
+				{
+					id: "100D6050FB7BC1C7"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "79B7EA97B862770D"
+					table_id: 1635433816416000414L
+					type: "choice"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					id: "795254D57D85819D"
+					item: {
+						count: 1
+						id: "tfmg:generator"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["754A2BEB65158F3D"]
+			id: "2E5E7D010F1E1EDF"
+			rewards: [
+				{
+					id: "224B9DE14E0C132B"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "3D62D2AB719487BF"
+					item: {
+						count: 1
+						id: "tfmg:copper_cable_hub"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "00D2D5CF32A4BFB6"
+					item: {
+						count: 1
+						id: "tfmg:electric_post"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E5E7D010F1E1EDF"]
+			id: "6BC6E1D3671595CF"
+			rewards: [
+				{
+					id: "51E81A6A3FC7D541"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4E5EB90D9DF22C35"
+					item: {
+						count: 1
+						id: "tfmg:cable_connector"
+					}
+					type: "item"
+				}
+			]
+			x: 10.75d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6BC6E1D3671595CF"]
+			id: "2F892549F669E117"
+			optional: true
+			rewards: [
+				{
+					id: "147C3BDE122320F9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 2L
+					id: "61A5AAF2D7AF217F"
+					item: {
+						count: 1
+						id: "tfmg:glass_cable_insulator"
+					}
+					type: "item"
+				}
+			]
+			x: 10.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2E5E7D010F1E1EDF"]
+			id: "2DF957DA2B08EEFA"
+			rewards: [
+				{
+					id: "2A6F95D3234E25E7"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "302729B3631AF34B"
+					item: {
+						count: 1
+						id: "tfmg:light_bulb"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["2DF957DA2B08EEFA"]
+			id: "50DA6AA6085C8279"
+			optional: true
+			rewards: [
+				{
+					id: "6873AD00556557EC"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 2L
+					id: "183E36511C494814"
+					item: {
+						count: 1
+						id: "tfmg:circular_light"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "75C494326EE23E4B"
+					item: {
+						count: 1
+						id: "tfmg:modern_light"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2E5E7D010F1E1EDF"]
+			id: "1901A39DBFDD39A4"
+			rewards: [
+				{
+					id: "0D165A04F64E0078"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "43F6330D7A9737C9"
+					item: {
+						count: 1
+						id: "tfmg:voltmeter"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["1901A39DBFDD39A4"]
+			id: "798FF938ECC30886"
+			rewards: [
+				{
+					id: "5799401ADD17134C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 3
+					id: "7E71FC8884B141B5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3B4D2D9431E17228"
+					item: {
+						count: 1
+						id: "tfmg:polarizer"
+					}
+					type: "item"
+				}
+			]
+			x: 13.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["798FF938ECC30886"]
+			id: "0170498320F8C964"
+			rewards: [
+				{
+					id: "43549B9CD78F4CE8"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "68D93EE23841F635"
+					item: {
+						count: 1
+						id: "tfmg:electric_motor"
+					}
+					type: "item"
+				}
+			]
+			x: 15.25d
+			y: -2.25d
+		}
+		{
+			dependencies: ["0170498320F8C964"]
+			id: "56DF4E071A589C1E"
+			optional: true
+			rewards: [
+				{
+					id: "0FC0EB1DF1475BA0"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "3A41FE86EE83A951"
+					item: {
+						count: 1
+						id: "tfmg:heavy_electric_motor"
+					}
+					type: "item"
+				}
+			]
+			x: 15.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["1901A39DBFDD39A4"]
+			id: "7E33FEE8FDC2B4C3"
+			optional: true
+			rewards: [
+				{
+					id: "0A848C90962DE6EC"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "45B55D39A10816F3"
+					item: {
+						count: 1
+						id: "tfmg:multimeter"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: -3.75d
+		}
+		{
+			dependencies: ["5C3249390F8F02FB"]
+			hide_dependency_lines: true
+			id: "40F225D9FBA9B6E4"
+			rewards: [
+				{
+					id: "710D5285C707EB0F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "30913D59A127CCFB"
+					item: {
+						count: 1
+						id: "tfmg:bauxite_powder"
+					}
+					type: "item"
+				}
+			]
+			x: 13.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E5E7D010F1E1EDF"]
+			id: "6308C70AFEE0E521"
+			rewards: [
+				{
+					id: "0FF0AF23BB1C36ED"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1B2C68CDC6494003"
+					item: {
+						count: 1
+						id: "tfmg:electrode_holder"
+					}
+					type: "item"
+				}
+				{
+					id: "56FA1FC565F3800A"
+					item: {
+						count: 1
+						id: "tfmg:copper_electrode"
+					}
+					type: "item"
+				}
+				{
+					id: "7917019D490D5902"
+					item: {
+						count: 1
+						id: "tfmg:zinc_electrode"
+					}
+					type: "item"
+				}
+			]
+			x: 13.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["40F225D9FBA9B6E4", "6308C70AFEE0E521", "6F33439F4138ACC0"]
+			icon: {
+				id: "tfmg:aluminum_ingot"
+			}
+			id: "485F971FBE660B5F"
+			rewards: [
+				{
+					id: "03216B336A88E02E"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 5
+					id: "594FDA15E2560CB3"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					count: 8L
+					id: "0B74F1B162BE43F5"
+					item: {
+						count: 1
+						id: "tfmg:aluminum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["485F971FBE660B5F"]
+			id: "0C902479D0998716"
+			rewards: [
+				{
+					id: "7803F3D72117102F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "459C32FAE7C7BB46"
+					item: {
+						count: 1
+						id: "tfmg:industrial_aluminum_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "15E326313A5CF252"
+					item: {
+						count: 1
+						id: "tfmg:aluminum_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 17.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0C902479D0998716", "53A7366ACB0C6AB0"]
+			id: "7A3BBE447015B2A8"
+			rewards: [
+				{
+					id: "2387E9099B5D9965"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [
+				{
+					id: "690E0CFD51D31EBA"
+					item: {
+						count: 1
+						id: "tfmg:accumulator"
+					}
+					type: "item"
+				}
+			]
+			x: 19.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["485F971FBE660B5F"]
+			id: "43FD492D90F3938F"
+			rewards: [
+				{
+					id: "62F35FFFB7AFECDC"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "3AF76073F6A8DD06"
+					item: {
+						count: 1
+						id: "tfmg:electricians_wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 17.25d
+			y: -1.75d
+		}
+		{
+			dependencies: ["2E5E7D010F1E1EDF"]
+			id: "7FD966617DA10E9C"
+			rewards: [
+				{
+					id: "770B4ED090588362"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "52F888910A6F7DCE"
+					item: {
+						count: 1
+						id: "tfmg:electrical_switch"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: -1.75d
+		}
+		{
+			dependencies: ["7FD966617DA10E9C", "05EC7A1C985DCE74"]
+			id: "5B25A779EE25DCF3"
+			optional: true
+			rewards: [
+				{
+					id: "1DF0D2668DFD2A9F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "54A2620B8FC0D1A0"
+					item: {
+						count: 1
+						id: "tfmg:electric_diode"
+					}
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: -3.25d
+		}
+		{
+			dependencies: ["0170498320F8C964", "6AF8EFB02FE633F1"]
+			id: "77A69352D53CA1F2"
+			optional: true
+			rewards: [
+				{
+					id: "6DCEC3BAE918E7B9"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "565D9DD258C5CD7D"
+					item: {
+						count: 1
+						id: "tfmg:potentiometer"
+					}
+					type: "item"
+				}
+			]
+			x: 17.25d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2E5E7D010F1E1EDF"]
+			id: "5516469DD61693B6"
+			rewards: [
+				{
+					id: "3F398BBCB687B62B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "40A1A91FF9931041"
+					item: {
+						count: 1
+						id: "tfmg:electromagnetic_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5516469DD61693B6"]
+			id: "51BEE24F71EB74FF"
+			rewards: [
+				{
+					id: "55618D2BFE0794A9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 3
+					id: "1E544D910B658F5B"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "52A49175E894E9C9"
+					item: {
+						count: 1
+						id: "tfmg:transformer"
+					}
+					type: "item"
+				}
+			]
+			x: 15.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["51BEE24F71EB74FF", "6AF8EFB02FE633F1"]
+			id: "354770713D9CCA27"
+			optional: true
+			rewards: [
+				{
+					id: "629C6B0A5E226DEE"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 2L
+					id: "317443D44C390C42"
+					item: {
+						count: 1
+						id: "tfmg:large_coil"
+					}
+					type: "item"
+				}
+				{
+					id: "65FBB36531C85252"
+					item: {
+						count: 1
+						id: "tfmg:laminated_magnetic_alloy_block"
+					}
+					type: "item"
+				}
+			]
+			x: 17.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["485F971FBE660B5F", "51BEE24F71EB74FF"]
+			icon: {
+				id: "tfmg:rotor"
+			}
+			id: "26472CAF928A1DE6"
+			rewards: [
+				{
+					id: "13CD09A570BBF135"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 6
+					id: "093EA1BE1CB339F9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2C9F309B8FC54BDA"
+					item: {
+						count: 1
+						id: "tfmg:rotor"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1B6E9107576B2196"
+					item: {
+						count: 1
+						id: "tfmg:stator"
+					}
+					type: "item"
+				}
+			]
+			x: 18.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5516469DD61693B6", "4664BA7269053B79"]
+			id: "20F2BCAA467BFDCD"
+			optional: true
+			rewards: [
+				{
+					id: "3B59ED6D21727D69"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "084CB27BB7386086"
+					item: {
+						count: 1
+						id: "tfmg:electric_pump"
+					}
+					type: "item"
+				}
+			]
+			x: 13.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0C902479D0998716", "4664BA7269053B79"]
+			id: "3F08F64F30E3D7A5"
+			optional: true
+			rewards: [
+				{
+					id: "427929FCC66B5A52"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 4L
+					id: "7F0C655671DBF069"
+					item: {
+						count: 1
+						id: "tfmg:segmented_display"
+					}
+					type: "item"
+				}
+			]
+			x: 19.75d
+			y: -1.25d
+		}
+		{
+			dependencies: ["2DF957DA2B08EEFA", "4664BA7269053B79"]
+			id: "45FC5EA52A52C08B"
+			optional: true
+			rewards: [
+				{
+					id: "3DD09982452D0513"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "4AA65243B0070A0B"
+					item: {
+						count: 1
+						id: "tfmg:traffic_light"
+					}
+					type: "item"
+				}
+			]
+			x: 8.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["44AF77F3A30155B7", "2DF957DA2B08EEFA"]
+			id: "33FCB27EEA2B1BE4"
+			optional: true
+			rewards: [
+				{
+					id: "2CDFD4BB3652A1F0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 4L
+					id: "4B6E3973B35CC367"
+					item: {
+						count: 1
+						id: "tfmg:neon_tube"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 3.25d
+		}
+		{
+			dependencies: ["0C902479D0998716", "05EC7A1C985DCE74"]
+			id: "7CE8EDDA3A13F55B"
+			optional: true
+			rewards: [
+				{
+					id: "1D9C60AF4D86730E"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1883AEBC125A321F"
+					item: {
+						count: 1
+						id: "tfmg:voltage_observer"
+					}
+					type: "item"
+				}
+			]
+			x: 19.75d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6BC6E1D3671595CF"]
+			icon: {
+				id: "tfmg:cable_connector"
+			}
+			id: "6794ADFFD93E73C1"
+			rewards: [
+				{
+					id: "5D402583C95DF61F"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "340EA2687FAC6429"
+					item: {
+						count: 1
+						id: "tfmg:cable_connector"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5E01072632D96F5C"
+					type: "checkmark"
+				}
+			]
+			x: 11.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["26472CAF928A1DE6", "7A3BBE447015B2A8", "0170498320F8C964", "7FD966617DA10E9C"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tfmg:stator"
+			}
+			id: "383065DB1775EDF2"
+			rewards: [
+				{
+					id: "4BE3F21D90A398B6"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 8
+					id: "05FD98A6907B3E29"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1208105CA4AA6114"
+					item: {
+						count: 1
+						id: "tfmg:steel_block"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2551D95E4CBD3B14"
+					item: {
+						count: 1
+						id: "tfmg:stator"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "09F754676918AE25"
+					type: "checkmark"
+				}
+			]
+			x: 21.0d
+			y: 2.0d
+		}
+	]
+	tags: ["grp_heavy"]
+}

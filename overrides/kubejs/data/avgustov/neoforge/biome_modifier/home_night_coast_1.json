@@ -1,0 +1,23 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:dune_beach",
+  "biomesoplenty:gravel_beach",
+  "minecraft:beach",
+  "minecraft:stony_shore",
+  "spawn:rocky_shore",
+  "spawn:sandy_island",
+  "terralith:basalt_cliffs",
+  "terralith:granite_cliffs",
+  "terralith:gravel_beach",
+  "terralith:white_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:bouldering_drowned",
+   "weight": 15,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

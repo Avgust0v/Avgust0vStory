@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "minecraft:grove",
+  "minecraft:ice_spikes",
+  "minecraft:snowy_beach",
+  "minecraft:snowy_taiga",
+  "terralith:gravel_desert"
+ ],
+ "spawners": [
+  {
+   "type": "endermanoverhaul:snowy_enderman",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

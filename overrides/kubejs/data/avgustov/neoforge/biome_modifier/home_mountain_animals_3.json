@@ -1,0 +1,21 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "minecraft:windswept_gravelly_hills",
+  "minecraft:windswept_hills",
+  "terralith:alpine_highlands",
+  "terralith:frozen_cliffs",
+  "terralith:glacial_chasm",
+  "terralith:haze_mountain",
+  "terralith:windswept_spires",
+  "terralith:yosemite_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:horned_sheep",
+   "weight": 6,
+   "minCount": 3,
+   "maxCount": 5
+  }
+ ]
+}

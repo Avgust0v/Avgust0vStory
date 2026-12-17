@@ -6,28 +6,42 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "minecraft:map",
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
+              "function": "minecraft:exploration_map",
+              "destination": "unusualend:on_tower_explorer_maps",
+              "decoration": "red_x",
+              "zoom": 4,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "text": "Ancient End Tower Map",
+                "italic": false
               }
             }
           ]
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "minecraft:map",
           "weight": 3,
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
+              "function": "minecraft:exploration_map",
+              "destination": "unusualend:on_city_explorer_maps",
+              "decoration": "red_x",
+              "zoom": 4,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "text": "End City Map",
+                "italic": false
               }
             }
           ]

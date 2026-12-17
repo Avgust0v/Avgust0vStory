@@ -1,0 +1,57 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "biomesoplenty:fungal_jungle",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:rainforest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:rocky_rainforest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:tropics",
+   "required": false
+  },
+  {
+   "id": "minecraft:bamboo_jungle",
+   "required": false
+  },
+  {
+   "id": "minecraft:jungle",
+   "required": false
+  },
+  {
+   "id": "minecraft:sparse_jungle",
+   "required": false
+  },
+  {
+   "id": "spawn:tropical_island",
+   "required": false
+  },
+  {
+   "id": "terralith:amethyst_rainforest",
+   "required": false
+  },
+  {
+   "id": "terralith:cave/underground_jungle",
+   "required": false
+  },
+  {
+   "id": "terralith:jungle_mountains",
+   "required": false
+  },
+  {
+   "id": "terralith:rocky_jungle",
+   "required": false
+  },
+  {
+   "id": "terralith:tropical_jungle",
+   "required": false
+  }
+ ]
+}

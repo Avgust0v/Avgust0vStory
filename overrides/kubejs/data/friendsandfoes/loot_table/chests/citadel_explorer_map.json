@@ -6,7 +6,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "minecraft:map",
           "conditions": [
             {
               "condition": "minecraft:random_chance",
@@ -15,11 +15,17 @@
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
+              "function": "minecraft:exploration_map",
+              "destination": "friendsandfoes:on_citadel_maps",
+              "decoration": "friendsandfoes:citadel",
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.friendsandfoes.citadel"
+              },
+              "target": "item_name"
             }
           ]
         }

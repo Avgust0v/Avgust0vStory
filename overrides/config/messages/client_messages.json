@@ -5,7 +5,7 @@
     "type": "chat",
     "repeats": false,
     "pack_intro": true,
-    "text": "§6Добро пожаловать в AvgustovStory!§r\n§bКвесты§r — кнопка книги в инвентаре. Начните с главы «Справочник».\n§bГильдия:§r соберитесь по 2–4 игрока — §e/ftbteams party create <название>§r. Прогресс квестов общий внутри гильдии.\n§bСкин:§r §e/skin set mojang <ник>§r или §e/skin set web classic \"<ссылка на png>\"§r\n§bМетка для друзей§r — колесо Ping Wheel (клавиша в управлении).\nУдачной стройки!"
+    "text": "§6Добро пожаловать в AvgustovStory!§r\n§bКвесты§r — кнопка книги в инвентаре. Начните с главы «Справочник».\n§bКлан:§r соберитесь по 2–4 игрока — §e/ftbteams party create <название>§r. Прогресс квестов общий внутри клана.\n§bСкин:§r §e/skin set mojang <ник>§r или §e/skin set web classic \"<ссылка на png>\"§r\n§bМетка для друзей§r — колесо Ping Wheel (клавиша в управлении).\nУдачной стройки!"
   },
   {
     "identifier": "first_death",

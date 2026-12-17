@@ -1,0 +1,25 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:coniferous_forest",
+  "biomesoplenty:fir_clearing",
+  "biomesoplenty:forested_field",
+  "biomesoplenty:maple_woods",
+  "biomesoplenty:old_growth_woodland",
+  "biomesoplenty:ominous_woods",
+  "minecraft:old_growth_pine_taiga",
+  "minecraft:old_growth_spruce_taiga",
+  "minecraft:taiga",
+  "minecraft:windswept_forest",
+  "terralith:shield",
+  "terralith:shield_clearing"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:boar",
+   "weight": 8,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

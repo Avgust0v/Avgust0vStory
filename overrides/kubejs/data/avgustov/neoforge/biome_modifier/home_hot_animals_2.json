@@ -1,0 +1,19 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:ancient_sands",
+  "terralith:desert_canyon",
+  "terralith:desert_oasis",
+  "terralith:desert_spires",
+  "terralith:lush_desert",
+  "terralith:sandstone_valley"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:desert_scorpion",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

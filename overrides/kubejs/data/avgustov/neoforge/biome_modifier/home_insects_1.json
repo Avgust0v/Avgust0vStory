@@ -1,0 +1,30 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:maple_woods",
+  "biomesoplenty:old_growth_woodland",
+  "biomesoplenty:rainforest",
+  "biomesoplenty:rocky_rainforest",
+  "biomesoplenty:tropics",
+  "minecraft:bamboo_jungle",
+  "minecraft:cherry_grove",
+  "minecraft:jungle",
+  "minecraft:meadow",
+  "minecraft:sparse_jungle",
+  "minecraft:windswept_forest",
+  "terralith:amethyst_rainforest",
+  "terralith:jungle_mountains",
+  "terralith:lush_valley",
+  "terralith:rocky_jungle",
+  "terralith:tropical_jungle",
+  "terralith:valley_clearing"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:butterfly",
+   "weight": 8,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

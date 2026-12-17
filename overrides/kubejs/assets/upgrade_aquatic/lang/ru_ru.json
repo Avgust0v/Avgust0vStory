@@ -35,5 +35,9 @@
  "pike_variant.upgrade_aquatic.spotted_jade_northern": "Пятнистая нефритовая северная щука",
  "pike_variant.upgrade_aquatic.spotted_mahogany_northern": "Пятнистая махагоновая северная щука",
  "pike_variant.upgrade_aquatic.spotted_olive_northern": "Пятнистая оливковая северная щука",
- "pike_variant.upgrade_aquatic.supercharged": "Сверхзаряженная щука"
+ "pike_variant.upgrade_aquatic.supercharged": "Сверхзаряженная щука",
+ "block.upgrade_aquatic.driftwood_cabinet": "Плавниковый шкафчик",
+ "block.upgrade_aquatic.driftwood_shelf": "Плавниковая полка",
+ "block.upgrade_aquatic.river_cabinet": "Шкафчик из речного дерева",
+ "block.upgrade_aquatic.river_shelf": "Полка из речного дерева"
 }

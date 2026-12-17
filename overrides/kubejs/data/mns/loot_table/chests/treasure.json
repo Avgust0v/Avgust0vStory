@@ -15,7 +15,12 @@
        "count": 1,
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": 1,
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -27,7 +32,12 @@
        "count": 1,
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": 1,
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -39,7 +49,12 @@
        "count": 1,
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": 1,
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -51,7 +66,12 @@
        "count": 2,
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": 2,
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -69,6 +89,21 @@
       },
       {
        "function": "minecraft:enchant_randomly",
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_damage",
+       "damage": {
+        "type": "minecraft:uniform",
+        "min": 0.8,
+        "max": 1
+       },
+       "add": false
+      },
+      {
+       "type": "minecraft:enchant_randomly",
        "options": "#minecraft:on_random_loot"
       }
      ]
@@ -91,6 +126,21 @@
        "function": "minecraft:enchant_randomly",
        "options": "#minecraft:on_random_loot"
       }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_damage",
+       "damage": {
+        "type": "minecraft:uniform",
+        "min": 0.8,
+        "max": 1
+       },
+       "add": false
+      },
+      {
+       "type": "minecraft:enchant_randomly",
+       "options": "#minecraft:on_random_loot"
+      }
      ]
     },
     {
@@ -109,6 +159,21 @@
       },
       {
        "function": "minecraft:enchant_randomly",
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_damage",
+       "damage": {
+        "type": "minecraft:uniform",
+        "min": 0.8,
+        "max": 1
+       },
+       "add": false
+      },
+      {
+       "type": "minecraft:enchant_randomly",
        "options": "#minecraft:on_random_loot"
       }
      ]
@@ -131,6 +196,21 @@
        "function": "minecraft:enchant_randomly",
        "options": "#minecraft:on_random_loot"
       }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_damage",
+       "damage": {
+        "type": "minecraft:uniform",
+        "min": 0.8,
+        "max": 1
+       },
+       "add": false
+      },
+      {
+       "type": "minecraft:enchant_randomly",
+       "options": "#minecraft:on_random_loot"
+      }
      ]
     },
     {
@@ -149,6 +229,21 @@
       },
       {
        "function": "minecraft:enchant_randomly",
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_damage",
+       "damage": {
+        "type": "minecraft:uniform",
+        "min": 0.8,
+        "max": 1
+       },
+       "add": false
+      },
+      {
+       "type": "minecraft:enchant_randomly",
        "options": "#minecraft:on_random_loot"
       }
      ]
@@ -192,20 +287,33 @@
        },
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 2,
+       "max": 6
+      },
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
      "weight": 2,
      "name": "minecraft:enchanted_golden_apple",
-     "options": "#minecraft:on_random_loot",
      "functions": [
       {
        "function": "minecraft:set_count",
        "count": 1,
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": 1,
+      "add": false
+     }
     }
    ]
   },
@@ -230,7 +338,16 @@
        },
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 12,
+       "max": 25
+      },
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -245,7 +362,16 @@
        },
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 2,
+       "max": 5
+      },
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -260,7 +386,16 @@
        },
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 2,
+       "max": 5
+      },
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -275,7 +410,16 @@
        },
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 3,
+       "max": 9
+      },
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -290,7 +434,16 @@
        },
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 3,
+       "max": 9
+      },
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -305,7 +458,16 @@
        },
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 3,
+       "max": 5
+      },
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -320,7 +482,16 @@
        },
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 8,
+       "max": 23
+      },
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -335,7 +506,16 @@
        },
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 5,
+       "max": 15
+      },
+      "add": false
+     }
     },
     {
      "type": "minecraft:item",
@@ -350,7 +530,16 @@
        },
        "add": false
       }
-     ]
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 3,
+       "max": 8
+      },
+      "add": false
+     }
     }
    ]
   },
@@ -379,5 +568,5 @@
    ]
   }
  ],
- "random_sequence": "minecraft:chests/bastion_treasure"
+ "random_sequence": "mns:chests/treasure"
 }

@@ -1,0 +1,19 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:rocky_shrubland",
+  "biomesoplenty:shrubland",
+  "minecraft:wooded_badlands",
+  "terralith:bryce_canyon",
+  "terralith:red_oasis",
+  "terralith:steppe"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:lizard",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

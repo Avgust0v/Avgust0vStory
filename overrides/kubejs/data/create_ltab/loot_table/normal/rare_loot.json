@@ -192,15 +192,24 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "minecraft:map",
           "weight": 3,
           "quality": 2,
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
+              "function": "minecraft:exploration_map",
+              "destination": "create_ltab:core",
+              "decoration": "minecraft:banner_light_gray",
+              "zoom": 3,
+              "skip_existing_chunks": true,
+              "conditions": []
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "item.create_ltab.grot_map",
+                "fallback": "Grot Explorer Map",
+                "italic": false
               }
             }
           ]
@@ -216,7 +225,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "minecraft:map",
           "weight": 1,
           "conditions": [
             {
@@ -228,10 +237,19 @@
           ],
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
+              "function": "minecraft:exploration_map",
+              "destination": "create_ltab:kings_castle",
+              "decoration": "minecraft:banner_light_gray",
+              "zoom": 4,
+              "search_radius": 200,
+              "conditions": []
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "item.create_ltab.kings_castle_map",
+                "fallback": "Kings Castle Explorer Map",
+                "italic": false
               }
             }
           ]

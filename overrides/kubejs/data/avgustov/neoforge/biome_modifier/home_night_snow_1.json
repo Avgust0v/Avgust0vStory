@@ -1,0 +1,39 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:auroral_garden",
+  "biomesoplenty:cold_desert",
+  "biomesoplenty:snowblossom_grove",
+  "biomesoplenty:snowy_coniferous_forest",
+  "biomesoplenty:snowy_fir_clearing",
+  "biomesoplenty:snowy_maple_woods",
+  "biomesoplenty:tundra",
+  "minecraft:frozen_peaks",
+  "minecraft:grove",
+  "minecraft:jagged_peaks",
+  "minecraft:snowy_beach",
+  "minecraft:snowy_slopes",
+  "minecraft:snowy_taiga",
+  "terralith:alpine_grove",
+  "terralith:cold_shrubland",
+  "terralith:emerald_peaks",
+  "terralith:rocky_mountains",
+  "terralith:rocky_shrubland",
+  "terralith:scarlet_mountains",
+  "terralith:siberian_grove",
+  "terralith:siberian_taiga",
+  "terralith:snowy_cherry_grove",
+  "terralith:snowy_maple_forest",
+  "terralith:snowy_shield",
+  "terralith:wintry_forest",
+  "terralith:wintry_lowlands"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:stray",
+   "weight": 60,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

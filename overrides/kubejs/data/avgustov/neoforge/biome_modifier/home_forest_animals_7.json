@@ -1,0 +1,24 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:field",
+  "biomesoplenty:maple_woods",
+  "biomesoplenty:old_growth_woodland",
+  "biomesoplenty:orchard",
+  "biomesoplenty:overgrown_greens",
+  "minecraft:cherry_grove",
+  "minecraft:sunflower_plains",
+  "minecraft:windswept_forest",
+  "terralith:blooming_plateau",
+  "terralith:lush_valley",
+  "terralith:valley_clearing"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:mole",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

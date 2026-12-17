@@ -1,0 +1,14 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "climaterivers:warm_river"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:hippo",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

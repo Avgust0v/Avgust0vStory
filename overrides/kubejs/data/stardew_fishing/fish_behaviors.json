@@ -1,0 +1,156 @@
+{
+  "behaviors": {
+    "naturalist:bass": {
+      "idle_time": 10,
+      "top_speed": 2,
+      "up_acceleration": 0.7,
+      "down_acceleration": 0.7,
+      "avg_distance": 55,
+      "move_variation": 10
+    },
+    "naturalist:catfish": {
+      "idle_time": 25,
+      "top_speed": 8,
+      "up_acceleration": 0.4,
+      "down_acceleration": 0.8,
+      "avg_distance": 50,
+      "move_variation": 35
+    },
+    "naturalist:anglerfish": {
+      "idle_time": 25,
+      "top_speed": 6,
+      "up_acceleration": 0.6,
+      "down_acceleration": 0.9,
+      "avg_distance": 60,
+      "move_variation": 20
+    },
+    "naturalist:blobfish": {
+      "idle_time": 40,
+      "top_speed": 2,
+      "up_acceleration": 0.3,
+      "down_acceleration": 0.6,
+      "avg_distance": 40,
+      "move_variation": 8
+    },
+    "naturalist:piranha": {
+      "idle_time": 10,
+      "top_speed": 6,
+      "up_acceleration": 0.4,
+      "down_acceleration": 0.4,
+      "avg_distance": 30,
+      "move_variation": 15
+    },
+    "upgrade_aquatic:perch": {
+      "idle_time": 10,
+      "top_speed": 1.5,
+      "up_acceleration": 0.7,
+      "down_acceleration": 0.7,
+      "avg_distance": 55,
+      "move_variation": 10
+    },
+    "upgrade_aquatic:pike": {
+      "idle_time": 20,
+      "top_speed": 6,
+      "up_acceleration": 0.6,
+      "down_acceleration": 0.6,
+      "avg_distance": 60,
+      "move_variation": 15
+    },
+    "upgrade_aquatic:lionfish": {
+      "idle_time": 35,
+      "top_speed": 4,
+      "up_acceleration": 0.5,
+      "down_acceleration": 0.5,
+      "avg_distance": 65,
+      "move_variation": 10
+    },
+    "netherdepthsupgrade:searing_cod": {
+      "idle_time": 10,
+      "top_speed": 2,
+      "up_acceleration": 0.7,
+      "down_acceleration": 0.7,
+      "avg_distance": 55,
+      "move_variation": 10
+    },
+    "netherdepthsupgrade:lava_pufferfish": {
+      "idle_time": 50,
+      "top_speed": 2,
+      "up_acceleration": 0.7,
+      "down_acceleration": 0.7,
+      "avg_distance": 65,
+      "move_variation": 10
+    },
+    "netherdepthsupgrade:glowdine": {
+      "idle_time": 5,
+      "top_speed": 2,
+      "up_acceleration": 0.8,
+      "down_acceleration": 0.8,
+      "avg_distance": 40,
+      "move_variation": 10
+    },
+    "netherdepthsupgrade:magmacubefish": {
+      "idle_time": 12,
+      "top_speed": 4,
+      "up_acceleration": 1.2,
+      "down_acceleration": 0.5,
+      "avg_distance": 60,
+      "move_variation": 20
+    },
+    "netherdepthsupgrade:obsidianfish": {
+      "idle_time": 40,
+      "top_speed": 2,
+      "up_acceleration": 0.4,
+      "down_acceleration": 0.7,
+      "avg_distance": 45,
+      "move_variation": 10
+    },
+    "netherdepthsupgrade:bonefish": {
+      "idle_time": 15,
+      "top_speed": 3,
+      "up_acceleration": 0.8,
+      "down_acceleration": 0.8,
+      "avg_distance": 55,
+      "move_variation": 15
+    },
+    "netherdepthsupgrade:wither_bonefish": {
+      "idle_time": 15,
+      "top_speed": 5,
+      "up_acceleration": 0.9,
+      "down_acceleration": 0.9,
+      "avg_distance": 60,
+      "move_variation": 20
+    },
+    "netherdepthsupgrade:soulsucker": {
+      "idle_time": 20,
+      "top_speed": 5,
+      "up_acceleration": 0.5,
+      "down_acceleration": 0.5,
+      "avg_distance": 60,
+      "move_variation": 25
+    },
+    "netherdepthsupgrade:fortress_grouper": {
+      "idle_time": 30,
+      "top_speed": 6,
+      "up_acceleration": 0.6,
+      "down_acceleration": 0.6,
+      "avg_distance": 55,
+      "move_variation": 15
+    },
+    "netherdepthsupgrade:eyeball_fish": {
+      "idle_time": 8,
+      "top_speed": 4,
+      "up_acceleration": 0.7,
+      "down_acceleration": 0.7,
+      "avg_distance": 45,
+      "move_variation": 25
+    },
+    "netherdepthsupgrade:blazefish": {
+      "idle_time": 10,
+      "top_speed": 6,
+      "up_acceleration": 0.9,
+      "down_acceleration": 0.5,
+      "avg_distance": 60,
+      "move_variation": 20
+    }
+  }
+}

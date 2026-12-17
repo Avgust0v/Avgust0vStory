@@ -17,5 +17,9 @@
  "fieldguide.quark.orange_blossom_sapling.description": "Тёплые трубные деревья растут в саваннах, и их оранжевая листва сливается с сухой травой. Они возвышаются над окружающими акациями и светятся, как угли на закате.",
  "fieldguide.quark.red_blossom_sapling.description": "Огненные трубные деревья растут в бесплодных землях, и их красная листва перекликается с терракотой вокруг. Это самые распространённые трубные деревья и один из немногих источников тени в этом суровом краю.",
  "fieldguide.quark.yellow_blossom_sapling.description": "Солнечные трубные деревья растут на равнинах, где их ярко-жёлтую листву видно издалека. Они редко разбросаны по лугам, так что придётся побродить, прежде чем найти одно.",
- "gui.fieldguide.friend_moon": "Луна-друг"
+ "gui.fieldguide.friend_moon": "Луна-друг",
+ "option.fieldguide.show_variants_in_jade": "Разновидности в Jade",
+ "option.fieldguide.show_variants_in_jade.tooltip": "Jade показывает под именем моба его разновидность из полевого справочника.",
+ "option.fieldguide.uncopyable_categories": "Разделы без копирования",
+ "option.fieldguide.uncopyable_categories.tooltip": "Разделы, страницы которых нельзя копировать, даже если копирование разрешено. Указывайте ID, например fieldguide:bosses."
 }

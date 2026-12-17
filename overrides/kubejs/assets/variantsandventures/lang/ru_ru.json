@@ -4,5 +4,20 @@
  "yacl3.config.variantsandventures:variantsandventures.murkSpawnMinGroupSize": "Минимальный размер группы омута",
  "yacl3.config.variantsandventures:variantsandventures.murkSpawnMinGroupSize.desc": "Минимальное число омутов, появляющихся одновременно в тёплых океанах.",
  "yacl3.config.variantsandventures:variantsandventures.murkSpawnMaxGroupSize": "Максимальный размер группы омута",
- "yacl3.config.variantsandventures:variantsandventures.murkSpawnMaxGroupSize.desc": "Максимальное число омутов, появляющихся одновременно в тёплых океанах."
+ "yacl3.config.variantsandventures:variantsandventures.murkSpawnMaxGroupSize.desc": "Максимальное число омутов, появляющихся одновременно в тёплых океанах.",
+ "yacl3.config.variantsandventures:variantsandventures.category.vanilla_mobs.group.frostbite": "Обморозок",
+ "yacl3.config.variantsandventures:variantsandventures.enableBetterFrostbiteSpawns": "Особое появление обморозков",
+ "yacl3.config.variantsandventures:variantsandventures.enableBetterFrostbiteSpawns.desc": "В холодных биомах обморозок может появиться вместо зомби.",
+ "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnChance": "Шанс появления обморозка",
+ "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnChance.desc": "Например, 80% значит, что обморозки заменят 80% зомби в холодных биомах.",
+ "yacl3.config.variantsandventures:variantsandventures.frostbiteMinimumYLevel": "Наименьшая высота для обморозков",
+ "yacl3.config.variantsandventures:variantsandventures.frostbiteMinimumYLevel.desc": "Например, 62 значит, что обморозки появляются только выше уровня моря.",
+ "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawners": "Рассадники обморозков в подземельях",
+ "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawners.desc": "В подземельях холодных биомов вместо рассадника зомби может стоять рассадник обморозков.",
+ "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnerChance": "Шанс рассадника обморозков",
+ "yacl3.config.variantsandventures:variantsandventures.frostbiteSpawnerChance.desc": "Например, 80% значит, что рассадники обморозков заменят 80% рассадников зомби в холодных биомах.",
+ "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawnersInTrialChambers": "Обморозки в палатах испытаний",
+ "yacl3.config.variantsandventures:variantsandventures.enableFrostbiteSpawnersInTrialChambers.desc": "В палатах испытаний могут стоять и рассадники обморозков.",
+ "yacl3.config.variantsandventures:variantsandventures.enableParchedSpawnersInTrialChambers": "Иссохшие в палатах испытаний",
+ "yacl3.config.variantsandventures:variantsandventures.enableParchedSpawnersInTrialChambers.desc": "В палатах испытаний могут стоять и рассадники иссохших."
 }

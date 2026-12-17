@@ -66,7 +66,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["1C133A562A6AA6C2"]
+			dependencies: ["1C133A562A6AA6C2", "485F971FBE660B5F", "4E2604D2D8405D96"]
 			id: "031BAEFE8C990837"
 			rewards: [
 				{
@@ -96,7 +96,7 @@
 				}
 			]
 			x: 4.0d
-			y: 1.25d
+			y: 0.0d
 		}
 		{
 			dependencies: ["575ACA00F378EEF2"]
@@ -130,8 +130,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -2.5d
+			x: 12.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["1C133A562A6AA6C2"]
@@ -154,10 +154,10 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: -1.25d
 		}
 		{
-			dependencies: ["395D9CBF7783687A", "031BAEFE8C990837"]
+			dependencies: ["5E507EA77D2D215E"]
 			id: "52623177A13DE13C"
 			rewards: [
 				{
@@ -177,34 +177,10 @@
 				}
 			]
 			x: 6.0d
-			y: 0.0d
+			y: -2.5d
 		}
 		{
-			dependencies: ["1C133A562A6AA6C2"]
-			id: "76C9E9D3439B1365"
-			rewards: [
-				{
-					id: "0864D9AC1D10017C"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					count: 4L
-					id: "1D8D4050184234E2"
-					item: {
-						count: 1
-						id: "create_new_age:thorium"
-					}
-					type: "item"
-				}
-			]
-			x: 2.0d
-			y: -1.25d
-		}
-		{
-			dependencies: ["1C133A562A6AA6C2"]
+			dependencies: ["1C133A562A6AA6C2", "1ECD18322D14D8E0"]
 			id: "180F23FB6EF5DD37"
 			rewards: [
 				{
@@ -224,10 +200,10 @@
 				}
 			]
 			x: 4.0d
-			y: 3.75d
+			y: 1.25d
 		}
 		{
-			dependencies: ["180F23FB6EF5DD37", "031BAEFE8C990837"]
+			dependencies: ["180F23FB6EF5DD37", "031BAEFE8C990837", "4664BA7269053B79"]
 			id: "3D2BAE855354FD05"
 			rewards: [
 				{
@@ -249,94 +225,7 @@
 				}
 			]
 			x: 6.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["76C9E9D3439B1365"]
-			id: "41A045F9CA841BBB"
-			optional: true
-			rewards: [
-				{
-					id: "2210FCC19770DFAE"
-					type: "xp"
-					xp: 80
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					count: 2L
-					id: "095909F912FBECFD"
-					item: {
-						count: 1
-						id: "create_new_age:nuclear_fuel"
-					}
-					type: "item"
-				}
-			]
-			x: 4.0d
-			y: -2.5d
-		}
-		{
-			dependencies: ["41A045F9CA841BBB"]
-			id: "3E323B4F45F1A01B"
-			optional: true
-			rewards: [
-				{
-					id: "44D3A34272D9462D"
-					type: "xp"
-					xp: 120
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					count: 2L
-					id: "64A91095954CB705"
-					item: {
-						count: 1
-						id: "create_new_age:reactor_rod"
-					}
-					type: "item"
-				}
-				{
-					count: 16L
-					id: "74289A5F24EE6183"
-					item: {
-						count: 1
-						id: "create_new_age:reactor_casing"
-					}
-					type: "item"
-				}
-				{
-					count: 4L
-					id: "63971D2B46D4CFF4"
-					item: {
-						count: 1
-						id: "create_new_age:reactor_glass"
-					}
-					type: "item"
-				}
-				{
-					id: "79EC5FA5FDC05E4D"
-					item: {
-						count: 1
-						id: "create_new_age:reactor_fuel_acceptor"
-					}
-					type: "item"
-				}
-				{
-					count: 2L
-					id: "2767890D06E6F248"
-					item: {
-						count: 1
-						id: "create_new_age:reactor_heat_vent"
-					}
-					type: "item"
-				}
-			]
-			x: 6.0d
-			y: -2.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["1C133A562A6AA6C2"]
@@ -358,8 +247,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.25d
+			x: 2.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["129EFC7C2F4F85A2"]
@@ -381,8 +270,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -1.25d
+			x: 4.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["3E87A2803D715CDC"]
@@ -428,11 +317,11 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -1.25d
+			x: 6.0d
+			y: -3.75d
 		}
 		{
-			dependencies: ["3D2BAE855354FD05", "52623177A13DE13C", "318692E388708E7C"]
+			dependencies: ["3D2BAE855354FD05", "52623177A13DE13C", "318692E388708E7C", "29DEC34A72369A8E"]
 			icon: {
 				id: "creatingspace:rocket_controls"
 			}
@@ -446,7 +335,7 @@
 				}
 			]
 			x: 8.0d
-			y: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["09E687E6EA4026B2"]
@@ -498,7 +387,7 @@
 				}
 			]
 			x: 10.0d
-			y: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["575ACA00F378EEF2"]
@@ -522,8 +411,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: -1.25d
+			x: 10.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["575ACA00F378EEF2"]
@@ -547,8 +436,8 @@
 					type: "dimension"
 				}
 			]
-			x: 12.0d
-			y: 1.25d
+			x: 10.0d
+			y: -5.0d
 		}
 		{
 			dependencies: ["575ACA00F378EEF2"]
@@ -573,7 +462,7 @@
 				}
 			]
 			x: 12.0d
-			y: 0.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["575ACA00F378EEF2", "69D9D637AED315AB"]
@@ -622,8 +511,209 @@
 					type: "checkmark"
 				}
 			]
-			x: 10.0d
-			y: 2.5d
+			x: 12.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["3E87A2803D715CDC"]
+			icon: {
+				id: "creatingspace:cryogenic_tank"
+			}
+			id: "29DEC34A72369A8E"
+			rewards: [
+				{
+					id: "2E10CD745C244152"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "7875A69AE997810D"
+					item: {
+						count: 1
+						id: "creatingspace:mechanical_electrolyzer"
+					}
+					type: "item"
+				}
+				{
+					id: "6422881863478C76"
+					item: {
+						count: 1
+						id: "creatingspace:air_liquefier"
+					}
+					type: "item"
+				}
+				{
+					id: "13146B826134165D"
+					item: {
+						count: 1
+						id: "creatingspace:cryogenic_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["575ACA00F378EEF2"]
+			icon: {
+				id: "creatingspace:moon_stone"
+			}
+			id: "037F7593A8C97FE0"
+			optional: true
+			rewards: [
+				{
+					id: "7CD49B184B616F82"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 128L
+					id: "6D0822B42B3F1D4C"
+					item: {
+						count: 1
+						id: "creatingspace:moon_stone"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: -3.75d
+		}
+		{
+			dependencies: ["395D9CBF7783687A", "031BAEFE8C990837"]
+			icon: {
+				id: "creatingspace:power_pack"
+			}
+			id: "5E507EA77D2D215E"
+			rewards: [
+				{
+					id: "18C8F48DED197B19"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "294407212EDC53B2"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "00D63DF2537DC13E"
+					item: {
+						count: 1
+						id: "creatingspace:power_pack"
+					}
+					type: "item"
+				}
+				{
+					id: "08A30EAC2041728A"
+					item: {
+						count: 1
+						id: "creatingspace:exhaust_pack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["52623177A13DE13C"]
+			icon: {
+				id: "creatingspace:flight_recorder"
+			}
+			id: "5C3A584C2F95B1ED"
+			optional: true
+			rewards: [
+				{
+					id: "048A73B492331272"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "752AB49C8DD635D0"
+					item: {
+						count: 1
+						id: "creatingspace:flight_recorder"
+					}
+					type: "item"
+				}
+				{
+					id: "25379C0A8F675E6B"
+					item: {
+						count: 1
+						id: "creatingspace:flow_meter"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["02CF9D42370FBB20"]
+			icon: {
+				id: "creatingspace:advanced_spacesuit_helmet"
+			}
+			id: "1DB24E8F965CD1DD"
+			optional: true
+			rewards: [
+				{
+					id: "38BDE79F857830C5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "485F979ED82DE43F"
+					item: {
+						count: 1
+						id: "creatingspace:advanced_spacesuit_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "070B9CAF2323582E"
+					item: {
+						count: 1
+						id: "creatingspace:advanced_spacesuit_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "33112E564FB3C312"
+					item: {
+						count: 1
+						id: "creatingspace:advanced_spacesuit_boots"
+					}
+					type: "item"
+				}
+				{
+					id: "7A1E159B4F6A3266"
+					item: {
+						count: 1
+						id: "creatingspace:netherite_oxygen_backtank"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: -1.25d
 		}
 	]
 	tags: ["grp_eras"]

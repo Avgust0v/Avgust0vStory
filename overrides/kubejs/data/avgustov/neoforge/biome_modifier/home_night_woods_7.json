@@ -1,0 +1,15 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:dead_forest",
+  "biomesoplenty:old_growth_dead_forest"
+ ],
+ "spawners": [
+  {
+   "type": "creeperoverhaul:dark_oak_creeper",
+   "weight": 50,
+   "minCount": 2,
+   "maxCount": 2
+  }
+ ]
+}

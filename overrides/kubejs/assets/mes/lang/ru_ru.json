@@ -1,3 +1,24 @@
 {
- "mes.releases": "Релизы на GitHub"
+ "mes.releases": "Релизы на GitHub",
+ "filled_map.mes.enderkeep_courtyard_map": "Карта: двор эндерской крепости",
+ "filled_map.mes.phantom_citadel_map": "Карта: призрачная цитадель",
+ "filled_map.mes.mystical_archway_map": "Карта: мистическая арка",
+ "filled_map.mes.mega_ship_map": "Карта: мегакорабль",
+ "filled_map.mes.enderskog_map": "Карта: Эндерског",
+ "filled_map.mes.starlight_voyager_map": "Карта: звёздный странник",
+ "filled_map.mes.mythic_garden_map": "Карта: мифический сад",
+ "advancements.mes.root.title": "Moog's End Structures",
+ "advancements.mes.root.description": "Найдите одну из построек Края",
+ "advancements.mes.mega_ship.title": "На борт!",
+ "advancements.mes.mega_ship.description": "Поднимитесь на мегакорабль",
+ "advancements.mes.crashed_ship.title": "Жёсткая посадка",
+ "advancements.mes.crashed_ship.description": "Найдите рухнувший мегакорабль",
+ "advancements.mes.ship_treasure.title": "Капитанская доля",
+ "advancements.mes.ship_treasure.description": "Откройте сундук с сокровищем мегакорабля",
+ "advancements.mes.phantom_citadel.title": "Призрачная угроза",
+ "advancements.mes.phantom_citadel.description": "Найдите призрачную цитадель",
+ "advancements.mes.enderskog.title": "Заблудиться в трёх хорусах",
+ "advancements.mes.enderskog.description": "Найдите Эндерског, самую редкую рощу Края",
+ "advancements.mes.all_landmarks.title": "С края на Край",
+ "advancements.mes.all_landmarks.description": "Найдите двор эндерской крепости, призрачную цитадель, мистическую арку, мегакорабль, Эндерског, звёздного странника и мифический сад"
 }

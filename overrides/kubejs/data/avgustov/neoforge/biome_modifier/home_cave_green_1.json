@@ -1,0 +1,27 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "minecraft:lush_caves",
+  "terralith:cave/underground_jungle"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:bogged",
+   "weight": 60,
+   "minCount": 2,
+   "maxCount": 3
+  },
+  {
+   "type": "earthmobsmod:lobber_zombie",
+   "weight": 40,
+   "minCount": 2,
+   "maxCount": 3
+  },
+  {
+   "type": "naturalist:firefly",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

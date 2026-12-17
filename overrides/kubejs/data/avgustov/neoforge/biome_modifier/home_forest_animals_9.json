@@ -1,0 +1,27 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:coniferous_forest",
+  "biomesoplenty:fir_clearing",
+  "biomesoplenty:ominous_woods",
+  "minecraft:meadow",
+  "minecraft:old_growth_pine_taiga",
+  "minecraft:old_growth_spruce_taiga",
+  "minecraft:taiga",
+  "minecraft:windswept_forest",
+  "terralith:blooming_plateau",
+  "terralith:brushland",
+  "terralith:cloud_forest",
+  "terralith:shield",
+  "terralith:shield_clearing",
+  "terralith:yosemite_lowlands"
+ ],
+ "spawners": [
+  {
+   "type": "livingthings:raccoon",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

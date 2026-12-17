@@ -1,0 +1,137 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "biomesoplenty:auroral_garden",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:cold_desert",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:muskeg",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowblossom_grove",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_coniferous_forest",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_fir_clearing",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:snowy_maple_woods",
+   "required": false
+  },
+  {
+   "id": "biomesoplenty:tundra",
+   "required": false
+  },
+  {
+   "id": "minecraft:frozen_peaks",
+   "required": false
+  },
+  {
+   "id": "minecraft:grove",
+   "required": false
+  },
+  {
+   "id": "minecraft:ice_spikes",
+   "required": false
+  },
+  {
+   "id": "minecraft:jagged_peaks",
+   "required": false
+  },
+  {
+   "id": "minecraft:snowy_plains",
+   "required": false
+  },
+  {
+   "id": "minecraft:snowy_slopes",
+   "required": false
+  },
+  {
+   "id": "minecraft:snowy_taiga",
+   "required": false
+  },
+  {
+   "id": "terralith:alpine_grove",
+   "required": false
+  },
+  {
+   "id": "terralith:cold_shrubland",
+   "required": false
+  },
+  {
+   "id": "terralith:emerald_peaks",
+   "required": false
+  },
+  {
+   "id": "terralith:frozen_cliffs",
+   "required": false
+  },
+  {
+   "id": "terralith:glacial_chasm",
+   "required": false
+  },
+  {
+   "id": "terralith:gravel_desert",
+   "required": false
+  },
+  {
+   "id": "terralith:ice_marsh",
+   "required": false
+  },
+  {
+   "id": "terralith:rocky_mountains",
+   "required": false
+  },
+  {
+   "id": "terralith:rocky_shrubland",
+   "required": false
+  },
+  {
+   "id": "terralith:scarlet_mountains",
+   "required": false
+  },
+  {
+   "id": "terralith:siberian_grove",
+   "required": false
+  },
+  {
+   "id": "terralith:siberian_taiga",
+   "required": false
+  },
+  {
+   "id": "terralith:snowy_badlands",
+   "required": false
+  },
+  {
+   "id": "terralith:snowy_cherry_grove",
+   "required": false
+  },
+  {
+   "id": "terralith:snowy_maple_forest",
+   "required": false
+  },
+  {
+   "id": "terralith:snowy_shield",
+   "required": false
+  },
+  {
+   "id": "terralith:wintry_forest",
+   "required": false
+  },
+  {
+   "id": "terralith:wintry_lowlands",
+   "required": false
+  }
+ ]
+}

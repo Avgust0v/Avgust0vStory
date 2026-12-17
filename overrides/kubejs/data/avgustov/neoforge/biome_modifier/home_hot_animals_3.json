@@ -1,0 +1,25 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:lush_savanna",
+  "biomesoplenty:scrubland",
+  "minecraft:savanna",
+  "minecraft:savanna_plateau",
+  "minecraft:windswept_savanna",
+  "minecraft:wooded_badlands",
+  "terralith:arid_highlands",
+  "terralith:bryce_canyon",
+  "terralith:fractured_savanna",
+  "terralith:hot_shrubland",
+  "terralith:savanna_badlands",
+  "terralith:savanna_slopes"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:tortoise",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

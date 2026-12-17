@@ -9,8 +9,8 @@ Create Aeronautics: Vapor Trails — Levi — MIT — https://modrinth.com/mod/M
 Particle Interactions 0.10.5 (наш форк avgustov.21), неофициальный бэкпорт на 1.21.1 — Enchanted_Games — CC BY-NC 4.0 — https://modrinth.com/mod/particle-interactions (исходники: https://github.com/Enchanted-Games/block-place-particles)
   Лицензия: https://creativecommons.org/licenses/by-nc/4.0/ — изменён: код 0.10.5 перенесён на 1.21.1 и переработан под сборку: свои эффекты, стиль, настройки, ускорения; исходники форка — ветка backport-0.10-1.21.1
   Остальные моды здесь не изменены, если не сказано иное.
-AAA Particles 2.2.3 — ChloePrime — MIT — https://modrinth.com/mod/aaa-particles (изменён: клиентские миксины, которые пропускают отрисовку Effekseer, пока нет ни одного эффекта)
-AvgustovStory Tweaks 1.0.0 (avgustov_tweaks, наш мод) — MIT — клиентские исправления: подсветка KubeJS и IrisVeil не работают вхолостую каждый кадр
+AAA Particles 2.2.3 — ChloePrime — MIT — https://modrinth.com/mod/aaa-particles
+AvgustovStory Tweaks 1.1.0 (avgustov_tweaks, наш мод) — MIT — исправления чужих модов для клиента и сервера, сами моды не изменены
 AvgustovStory CC RU (ресурспак, наш) — русские подписи для Colourful Containers из ванильного ru_ru Minecraft.
 AvgustovStory Hot Air (ресурспак, наш) — текстуры горячего воздуха Create Aeronautics (Create Aeronautics — MIT) в виде редких пиксельных клочьев и облачков с просветами, чтобы под шейдерами шар не закрывала сплошная пелена.
 
@@ -19,5 +19,5 @@ Better Days, Euphoria Patches, Cut Through, Overflowing Bars, Jade Sable Compat,
 Backported Spears, Charta, CorgiLib, Data Anchor, Just Enough Resources; ресурспаки Fast Better Grass, Cubic Leaves,
 Fresh Patch - Rotten Creatures, FA+Spawn, Fresh Waystones; шейдер Photon.
 С 25.11.2026 (1.3.0) тоже по манифесту: Just Hammers, Camera Overhaul, Charta: Casino, Mine Chess, Traveler's Titles, VeinMiner,
-YUNG's Better Desert Temples, YUNG's Bridges, YUNG's Extras; ресурспаки RTF+, Pool Table and Billiards Balls, Fresh Patch - Variants and Ventures;
+YUNG's Better Desert Temples, YUNG's Bridges, YUNG's Extras; ресурспаки RTF+, Fresh Patch - Variants and Ventures;
 шейдеры MakeUp - Ultra Fast, Mellow.

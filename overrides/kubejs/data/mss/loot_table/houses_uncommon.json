@@ -1,0 +1,423 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 2,
+    "max": 5
+   },
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:charcoal",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 4
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 4
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:coal",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 4
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 4
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:iron_ingot",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 3
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:gold_nugget",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 8
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 2,
+       "max": 8
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 5,
+     "name": "minecraft:bread",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 4
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 4
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:cooked_chicken",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 3
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:flint_and_steel"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:emerald"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 2,
+     "name": "minecraft:clock"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 2,
+     "name": "minecraft:compass"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 2,
+     "name": "minecraft:leather_chestplate",
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "options": "#minecraft:on_random_loot",
+       "levels": 10
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "options": "#minecraft:on_random_loot",
+      "levels": 10
+     }
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 0,
+    "max": 1
+   },
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:empty",
+     "weight": 12
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:golden_apple"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 5,
+     "name": "minecraft:book",
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "options": "#minecraft:on_random_loot",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 15,
+        "max": 25
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "options": "#minecraft:on_random_loot",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 15,
+       "max": 25
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:potion",
+     "functions": [
+      {
+       "function": "minecraft:set_potion",
+       "id": "minecraft:healing"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_potion",
+      "id": "minecraft:healing"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:iron_sword",
+     "functions": [
+      {
+       "function": "minecraft:enchant_randomly",
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_randomly",
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:ender_pearl",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 2
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 2,
+     "name": "minecraft:diamond"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:map",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:exploration_map",
+       "destination": "mss:on_castle_ruin_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 2,
+       "skip_existing_chunks": false
+      },
+      {
+       "function": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.castle_ruin_map",
+        "fallback": "Castle Ruin Map"
+       },
+       "target": "item_name"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_item",
+       "item": "minecraft:buried_treasure_map"
+      },
+      {
+       "type": "minecraft:exploration_map",
+       "destination": "#mss:on_castle_ruin_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 2,
+       "skip_existing_chunks": false
+      },
+      {
+       "type": "minecraft:filtered",
+       "item_filter": {
+        "predicates": {
+         "minecraft:map_id": {}
+        }
+       },
+       "on_fail": {
+        "type": "minecraft:discard"
+       }
+      },
+      {
+       "type": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.castle_ruin_map",
+        "fallback": "Castle Ruin Map"
+       },
+       "target": "item_name"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:map",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:exploration_map",
+       "destination": "mss:on_taiga_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 2,
+       "skip_existing_chunks": false
+      },
+      {
+       "function": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.taiga_island_map",
+        "fallback": "Taiga Island Map"
+       },
+       "target": "item_name"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_item",
+       "item": "minecraft:buried_treasure_map"
+      },
+      {
+       "type": "minecraft:exploration_map",
+       "destination": "#mss:on_taiga_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 2,
+       "skip_existing_chunks": false
+      },
+      {
+       "type": "minecraft:filtered",
+       "item_filter": {
+        "predicates": {
+         "minecraft:map_id": {}
+        }
+       },
+       "on_fail": {
+        "type": "minecraft:discard"
+       }
+      },
+      {
+       "type": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.taiga_island_map",
+        "fallback": "Taiga Island Map"
+       },
+       "target": "item_name"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 23
+    }
+   ]
+  }
+ ]
+}

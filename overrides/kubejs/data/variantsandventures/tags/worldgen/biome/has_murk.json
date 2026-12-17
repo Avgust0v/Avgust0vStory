@@ -1,0 +1,25 @@
+{
+ "replace": false,
+ "values": [
+  {
+   "id": "minecraft:deep_lukewarm_ocean",
+   "required": false
+  },
+  {
+   "id": "minecraft:lukewarm_ocean",
+   "required": false
+  },
+  {
+   "id": "minecraft:warm_ocean",
+   "required": false
+  },
+  {
+   "id": "spawn:deep_warm_ocean",
+   "required": false
+  },
+  {
+   "id": "terralith:deep_warm_ocean",
+   "required": false
+  }
+ ]
+}

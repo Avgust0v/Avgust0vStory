@@ -1,0 +1,26 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:cave/andesite_caves"
+ ],
+ "spawners": [
+  {
+   "type": "rottencreatures:undead_miner",
+   "weight": 100,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "earthmobsmod:bone_spider",
+   "weight": 50,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "earthmobsmod:lobber_zombie",
+   "weight": 30,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

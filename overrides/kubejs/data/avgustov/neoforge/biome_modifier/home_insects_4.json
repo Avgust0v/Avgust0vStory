@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "climaterivers:cold_river",
+  "climaterivers:lukewarm_river",
+  "climaterivers:warm_river",
+  "minecraft:river"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:dragonfly",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

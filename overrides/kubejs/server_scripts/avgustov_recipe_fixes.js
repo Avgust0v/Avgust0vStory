@@ -65,4 +65,11 @@ ServerEvents.recipes(function (event) {
   // the Wither (B3 boss quest): an automated crusher made both free. Removed; corals and blackstone keep their other uses.
   event.remove({ id: 'create_ultimate_factory:crushing_coral' });
   event.remove({ id: 'create_ultimate_factory:crushing_blackstone' });
+
+  // 16.12.2026 (user: "Да, убирай"): Analog Audio keeps its walkie-talkies and speakers only. Cassettes need 140 MB of
+  // yt-dlp and ffmpeg on every client (AvgustovStory Tweaks no longer lets them download), and the radio plays nothing
+  // but cassettes. Blocks already placed stay; the items are hidden in JEI (client_scripts/avgustov_jei_hide.js).
+  ['cassette_tape', 'dye_cassette', 'direct_colored_cassette', 'cassette_bag', 'cassette_deck', 'radio'].forEach(function (n) {
+    event.remove({ id: 'analogaudio:' + n });
+  });
 });

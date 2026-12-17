@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:crystalline_chasm",
+  "biomesoplenty:undergrowth",
+  "biomesoplenty:visceral_heap",
+  "incendium:quartz_flats"
+ ],
+ "spawners": [
+  {
+   "type": "endermanoverhaul:nether_wastes_enderman",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

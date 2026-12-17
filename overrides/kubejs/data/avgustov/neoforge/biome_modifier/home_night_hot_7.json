@@ -1,0 +1,15 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:ancient_sands",
+  "terralith:desert_canyon"
+ ],
+ "spawners": [
+  {
+   "type": "endermanoverhaul:desert_enderman",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

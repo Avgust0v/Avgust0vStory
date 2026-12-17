@@ -1,0 +1,437 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 2,
+    "max": 4
+   },
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "weight": 6,
+     "name": "minecraft:candle",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 4
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 4
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 5,
+     "name": "minecraft:lantern"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:clock"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:compass"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:name_tag"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 5,
+     "name": "minecraft:gold_nugget",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 3,
+        "max": 12
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 3,
+       "max": 12
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:string",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 6
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 2,
+       "max": 6
+      }
+     }
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 4,
+    "max": 7
+   },
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "weight": 10,
+     "name": "minecraft:iron_ingot",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 3
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 3
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 10,
+     "name": "minecraft:gold_ingot",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 2
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:diamond"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 6,
+     "name": "minecraft:lapis_lazuli",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 8
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 2,
+       "max": 8
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 8,
+     "name": "minecraft:redstone",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 4,
+        "max": 12
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 4,
+       "max": 12
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:redstone_block"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 5,
+     "name": "minecraft:book",
+     "functions": [
+      {
+       "function": "minecraft:enchant_randomly"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_randomly"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:book",
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "options": "#minecraft:on_random_loot",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 20,
+        "max": 39
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "options": "#minecraft:on_random_loot",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 20,
+       "max": 39
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 2,
+     "name": "minecraft:golden_apple"
+    }
+   ]
+  },
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 0,
+    "max": 1
+   },
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:empty",
+     "weight": 8
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 5,
+     "name": "minecraft:book",
+     "functions": [
+      {
+       "function": "minecraft:enchant_with_levels",
+       "options": "#minecraft:on_random_loot",
+       "levels": {
+        "type": "minecraft:uniform",
+        "min": 30,
+        "max": 45
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_with_levels",
+      "options": "#minecraft:on_random_loot",
+      "levels": {
+       "type": "minecraft:uniform",
+       "min": 30,
+       "max": 45
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:diamond",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 2,
+        "max": 4
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 2,
+       "max": 4
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:golden_apple",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 1,
+        "max": 2
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 1,
+       "max": 2
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 4,
+     "name": "minecraft:experience_bottle",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "min": 3,
+        "max": 6
+       }
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "min": 3,
+       "max": 6
+      }
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:diamond_sword",
+     "functions": [
+      {
+       "function": "minecraft:enchant_randomly",
+       "options": "#minecraft:on_random_loot"
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:enchant_randomly",
+      "options": "#minecraft:on_random_loot"
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 3,
+     "name": "minecraft:saddle"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 1,
+     "name": "minecraft:enchanted_golden_apple"
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:map",
+     "weight": 1,
+     "functions": [
+      {
+       "function": "minecraft:exploration_map",
+       "destination": "mss:on_large_tower_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 2,
+       "skip_existing_chunks": false
+      },
+      {
+       "function": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.large_tower_map",
+        "fallback": "Large Tower Map"
+       },
+       "target": "item_name"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_item",
+       "item": "minecraft:buried_treasure_map"
+      },
+      {
+       "type": "minecraft:exploration_map",
+       "destination": "#mss:on_large_tower_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 2,
+       "skip_existing_chunks": false
+      },
+      {
+       "type": "minecraft:filtered",
+       "item_filter": {
+        "predicates": {
+         "minecraft:map_id": {}
+        }
+       },
+       "on_fail": {
+        "type": "minecraft:discard"
+       }
+      },
+      {
+       "type": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.large_tower_map",
+        "fallback": "Large Tower Map"
+       },
+       "target": "item_name"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 3
+    }
+   ]
+  }
+ ]
+}

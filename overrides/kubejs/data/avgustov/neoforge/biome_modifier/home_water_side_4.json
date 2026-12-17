@@ -1,0 +1,15 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "climaterivers:lukewarm_river",
+  "climaterivers:warm_river"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:alligator",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

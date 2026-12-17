@@ -1,0 +1,15 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:ominous_woods",
+  "minecraft:dark_forest"
+ ],
+ "spawners": [
+  {
+   "type": "enderzoology:dire_wolf",
+   "weight": 6,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

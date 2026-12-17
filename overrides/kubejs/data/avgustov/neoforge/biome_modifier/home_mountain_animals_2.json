@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:crag",
+  "minecraft:stony_peaks",
+  "terralith:alpine_highlands",
+  "terralith:yosemite_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:llama",
+   "weight": 4,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

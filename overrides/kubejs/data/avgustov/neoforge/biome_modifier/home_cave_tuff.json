@@ -1,0 +1,26 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:cave/tuff_caves"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:cave_spider",
+   "weight": 80,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "earthmobsmod:bone_spider",
+   "weight": 60,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "minecraft:witch",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

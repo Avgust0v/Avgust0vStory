@@ -127,7 +127,7 @@
 			y: -1.25d
 		}
 		{
-			dependencies: ["689955EBFEFBEE47"]
+			dependencies: ["689955EBFEFBEE47", "632AEE7F419978EA"]
 			id: "183F2694AA369842"
 			rewards: [
 				{
@@ -682,6 +682,211 @@
 			]
 			x: 4.0d
 			y: -5.0d
+		}
+		{
+			dependencies: ["2658DC25D6B3DA7D"]
+			icon: {
+				id: "avgustov_village:board"
+			}
+			id: "240B575CF219C4BC"
+			optional: true
+			rewards: [
+				{
+					id: "099636D560A16ADB"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 12
+					id: "14099AED0B6EFE31"
+					item: {
+						count: 1
+						id: "minecraft:bread"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 4L
+					id: "1CE3BA7F42EE5D67"
+					item: {
+						count: 1
+						id: "avgustov_village:board"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["240B575CF219C4BC"]
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "49513114BF308A21"
+			optional: true
+			rewards: [
+				{
+					id: "2E5648EE17FD2F5D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 6
+					id: "40980523EA2BD310"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "62895270E9484819"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["49513114BF308A21"]
+			icon: {
+				id: "avgustov_village:plaque"
+			}
+			id: "0B0FA1B2537C8630"
+			optional: true
+			rewards: [
+				{
+					id: "3DADEA4DF4F0B19A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6B58185074F8C2B9"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 2L
+					id: "3BACE86649CDA999"
+					item: {
+						count: 1
+						id: "avgustov_village:plaque"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["49513114BF308A21"]
+			icon: {
+				id: "avgustov_village:builder_table"
+			}
+			id: "1410C6490451FAE9"
+			optional: true
+			rewards: [
+				{
+					id: "6911CE858B0B8B38"
+					type: "xp"
+					xp: 120
+				}
+				{
+					count: 2
+					id: "3A5060B5E393032A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "32EAD07D89F38D20"
+					type: "checkmark"
+				}
+			]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1410C6490451FAE9"]
+			icon: {
+				id: "avgustov_village:elder_desk"
+			}
+			id: "3C2591A0E683191B"
+			optional: true
+			rewards: [
+				{
+					id: "7ED2F00DB9514337"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "6E6F37D50EE9F0F0"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4B05514B52200902"
+					type: "checkmark"
+				}
+			]
+			x: -1.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["1410C6490451FAE9"]
+			icon: {
+				id: "minecraft:chiseled_stone_bricks"
+			}
+			id: "4434F4123F5C6448"
+			optional: true
+			rewards: [
+				{
+					id: "661959C99F66B2EB"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "386A640C1333B7B3"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0F7088FF6F519F18"
+					type: "checkmark"
+				}
+			]
+			x: -1.5d
+			y: 1.75d
 		}
 	]
 	tags: ["grp_settle"]

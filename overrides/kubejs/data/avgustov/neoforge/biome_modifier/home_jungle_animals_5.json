@@ -1,0 +1,19 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:floodplain",
+  "biomesoplenty:marsh",
+  "biomesoplenty:rocky_rainforest",
+  "biomesoplenty:tropics",
+  "climaterivers:warm_river",
+  "terralith:warm_river"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:capybara",
+   "weight": 8,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

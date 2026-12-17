@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:field",
+  "biomesoplenty:overgrown_greens",
+  "terralith:lush_valley",
+  "terralith:valley_clearing"
+ ],
+ "spawners": [
+  {
+   "type": "friendsandfoes:moobloom",
+   "weight": 4,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

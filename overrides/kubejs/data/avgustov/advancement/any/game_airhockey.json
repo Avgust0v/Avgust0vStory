@@ -1,0 +1,27 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "airhockey:air_hockey_table",
+       "airhockey:neon_air_hockey_table",
+       "airhockey:wooden_air_hockey_table",
+       "airhockey:ice_rink_air_hockey_table",
+       "airhockey:retro_air_hockey_table",
+       "airhockey:obsidian_air_hockey_table",
+       "airhockey:large_air_hockey_table",
+       "airhockey:large_neon_air_hockey_table",
+       "airhockey:large_wooden_air_hockey_table",
+       "airhockey:large_ice_rink_air_hockey_table",
+       "airhockey:large_retro_air_hockey_table",
+       "airhockey:large_obsidian_air_hockey_table"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

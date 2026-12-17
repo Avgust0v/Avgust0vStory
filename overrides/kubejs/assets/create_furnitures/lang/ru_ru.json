@@ -1,0 +1,14 @@
+{
+ "block.create_furnitures.andesite_chair": "Андезитовый стул",
+ "block.create_furnitures.andesite_table": "Андезитовый стол",
+ "block.create_furnitures.andesite_tall_seat": "Андезитовый высокий стул",
+ "block.create_furnitures.brass_chair": "Латунный стул",
+ "block.create_furnitures.brass_table": "Латунный стол",
+ "block.create_furnitures.brass_tall_seat": "Латунный высокий стул",
+ "block.create_furnitures.copper_chair": "Медный стул",
+ "block.create_furnitures.copper_table": "Медный стол",
+ "block.create_furnitures.copper_tall_seat": "Медный высокий стул",
+ "block.create_furnitures.railway_chair": "Железнодорожный стул",
+ "block.create_furnitures.railway_table": "Железнодорожный стол",
+ "block.create_furnitures.railway_tall_seat": "Железнодорожный высокий стул"
+}

@@ -1,0 +1,23 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:volcanic_plains",
+  "biomesoplenty:volcano",
+  "terralith:volcanic_crater",
+  "terralith:volcanic_peaks"
+ ],
+ "spawners": [
+  {
+   "type": "rottencreatures:burned",
+   "weight": 50,
+   "minCount": 2,
+   "maxCount": 3
+  },
+  {
+   "type": "earthmobsmod:bone_spider",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

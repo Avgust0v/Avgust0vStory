@@ -1,3 +1,4 @@
 {
- "moogs_structures.cloth_required.message": "Экран настроек Moog's Structure Lib требует Cloth Config API. Установите его, чтобы настраивать в игре."
+ "moogs_structures.cloth_required.message": "Экран настроек Moog's Structure Lib требует Cloth Config API. Установите его, чтобы настраивать в игре.",
+ "moogs_structures.config.turned_off_by": "%s: отключает %s"
 }

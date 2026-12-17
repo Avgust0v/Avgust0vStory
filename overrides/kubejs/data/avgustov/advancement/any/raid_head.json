@@ -1,0 +1,19 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "avgustov_threat:trophy_marauders",
+       "avgustov_threat:trophy_tribe",
+       "avgustov_threat:trophy_coven",
+       "avgustov_threat:trophy_bastion"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

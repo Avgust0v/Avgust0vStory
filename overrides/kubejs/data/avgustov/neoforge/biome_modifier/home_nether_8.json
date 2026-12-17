@@ -1,0 +1,24 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:erupting_inferno",
+  "biomesoplenty:undergrowth",
+  "incendium:ash_barrens",
+  "incendium:infernal_dunes",
+  "incendium:volcanic_deltas"
+ ],
+ "spawners": [
+  {
+   "type": "netherdepthsupgrade:obsidianfish",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 5
+  },
+  {
+   "type": "netherdepthsupgrade:magmacubefish",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 // AvgustovStory quest book theme "Leather" (v1.3.0). Textures: avgustov:textures/questbook/ (procedural, own work).
-// Built by staging/questbook-theme/tools/ship.js. Group accents: chapters carry tags grp_eras/grp_life/grp_settle/grp_adv;
+// Built by staging/questbook-theme/tools/ship.js. Group accents: chapters carry tags grp_eras/grp_heavy/grp_life/grp_settle/grp_adv;
 // quests inherit them through the parent walk (quest -> chapter). Variables resolve inside the section that defines a key,
 // so every accented key is written out in full in each [#grp_*] section.
 [*]
@@ -38,6 +38,15 @@ quest_view_border: #EBA05D
 chapter_panel_background: hollow_rectangle:#906139; round_edges + {{qb_panel_texture}}; color=#A8A8A8; padding=1
 selected_chapter_highlight_1: #60EBA05D
 selected_chapter_highlight_2: #28EBA05D
+
+// chapter group grp_heavy: title colour #ADB5BD, accent = 80% group + 20% brass
+[#grp_heavy]
+quest_view_background: hollow_rectangle:#B3AFA6; round_edges + {{qb_panel_texture}}; color=#9C9C9C; padding=1
+key_reference_background: hollow_rectangle:#B3AFA6; round_edges + {{qb_panel_texture}}; color=#9C9C9C; padding=1
+quest_view_border: #B3AFA6
+chapter_panel_background: hollow_rectangle:#6E6B66; round_edges + {{qb_panel_texture}}; color=#A8A8A8; padding=1
+selected_chapter_highlight_1: #60B3AFA6
+selected_chapter_highlight_2: #28B3AFA6
 
 // chapter group grp_life: title colour #90BE6D, accent = 80% group + 20% brass
 [#grp_life]

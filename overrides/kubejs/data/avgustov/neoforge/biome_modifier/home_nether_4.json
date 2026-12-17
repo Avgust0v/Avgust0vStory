@@ -1,0 +1,27 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:withered_abyss",
+  "incendium:withered_forest"
+ ],
+ "spawners": [
+  {
+   "type": "endermanoverhaul:soulsand_valley_enderman",
+   "weight": 2,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "netherdepthsupgrade:soulsucker",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "netherdepthsupgrade:wither_bonefish",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

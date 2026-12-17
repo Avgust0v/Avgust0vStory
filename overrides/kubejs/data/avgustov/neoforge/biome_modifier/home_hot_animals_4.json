@@ -1,0 +1,22 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:lush_desert",
+  "biomesoplenty:wasteland",
+  "biomesoplenty:wasteland_steppe",
+  "terralith:ancient_sands",
+  "terralith:desert_canyon",
+  "terralith:desert_oasis",
+  "terralith:desert_spires",
+  "terralith:lush_desert",
+  "terralith:sandstone_valley"
+ ],
+ "spawners": [
+  {
+   "type": "friendsandfoes:mauler",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

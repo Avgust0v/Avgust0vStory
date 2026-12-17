@@ -1,0 +1,21 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:spider_nest",
+  "terralith:cave/infested_caves"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:cave_spider",
+   "weight": 90,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "earthmobsmod:bone_spider",
+   "weight": 80,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

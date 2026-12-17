@@ -1,0 +1,19 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:cold_desert",
+  "biomesoplenty:tundra",
+  "terralith:cold_shrubland",
+  "terralith:gravel_desert",
+  "terralith:rocky_shrubland",
+  "terralith:siberian_grove"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:mammoth",
+   "weight": 4,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

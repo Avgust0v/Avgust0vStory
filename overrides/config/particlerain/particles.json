@@ -1,0 +1,349 @@
+{
+  "fog_after_rain": {
+    "density": 0.65,
+    "biomeList": {
+      "entries": [],
+      "isWhitelist": false
+    }
+  },
+  "vertical_fog_after_rain": {
+    "density": 0.65,
+    "biomeList": {
+      "entries": [],
+      "isWhitelist": false
+    }
+  },
+  "avgustov_morning_mist": {
+    "density": 0,
+    "gravity": 0,
+    "windStrength": 0,
+    "stormWindStrength": 0,
+    "weather": "CLEAR",
+    "biomeList": {
+      "entries": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ],
+      "isWhitelist": false
+    },
+    "blockList": {
+      "entries": [
+        "minecraft:water"
+      ],
+      "isWhitelist": true
+    },
+    "spawnPos": "WORLD_SURFACE",
+    "renderType": "BLENDED",
+    "size": 2,
+    "distanceScaling": 0.1,
+    "fadeType": "IN_AND_OUT",
+    "lifetime": 250,
+    "tintType": "FOG",
+    "spriteLocations": [
+      "particlerain:fog_translucent"
+    ],
+    "rotationType": "HORIZONTAL"
+  },
+  "avgustov_morning_mist_vertical": {
+    "density": 0,
+    "gravity": 0,
+    "windStrength": 0,
+    "stormWindStrength": 0,
+    "weather": "CLEAR",
+    "biomeList": {
+      "entries": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean"
+      ],
+      "isWhitelist": false
+    },
+    "blockList": {
+      "entries": [
+        "minecraft:water"
+      ],
+      "isWhitelist": true
+    },
+    "spawnPos": "WORLD_SURFACE",
+    "renderType": "BLENDED",
+    "size": 2,
+    "distanceScaling": 0.1,
+    "fadeType": "IN_AND_OUT",
+    "lifetime": 250,
+    "tintType": "FOG",
+    "spriteLocations": [
+      "particlerain:horizontal_fog"
+    ],
+    "rotationType": "VERTICAL",
+    "rotationAmount": 0,
+    "bounciness": 0,
+    "opacity": 1
+  },
+  "avgustov_night_fog": {
+    "particleStyle": "CUSTOM",
+    "enabled": true,
+    "density": 0,
+    "weather": "CLEAR",
+    "precipitation": [
+      "RAIN",
+      "SNOW"
+    ],
+    "biomeList": {
+      "entries": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#c:is_dry",
+        "#c:is_desert",
+        "#minecraft:is_badlands",
+        "#c:is_badlands",
+        "#c:is_swamp"
+      ],
+      "isWhitelist": false
+    },
+    "blockList": {
+      "entries": [
+        "#minecraft:dirt",
+        "minecraft:short_grass",
+        "minecraft:tall_grass",
+        "minecraft:fern",
+        "minecraft:large_fern",
+        "#minecraft:flowers",
+        "minecraft:dirt_path",
+        "minecraft:farmland"
+      ],
+      "isWhitelist": true
+    },
+    "needsSkyAccess": false,
+    "spawnPos": "WORLD_SURFACE",
+    "windStrength": 0,
+    "stormWindStrength": 0,
+    "gravity": 0,
+    "rotationAmount": 0,
+    "bounciness": 0,
+    "lifetime": 250,
+    "opacity": 1,
+    "fadeType": "IN_AND_OUT",
+    "size": 2,
+    "distanceScaling": 0.1,
+    "renderType": "BLENDED",
+    "animateSprites": false,
+    "spriteLocations": [
+      "particlerain:fog_translucent"
+    ],
+    "tintType": "FOG",
+    "rotationType": "HORIZONTAL"
+  },
+  "avgustov_night_fog_vertical": {
+    "particleStyle": "CUSTOM",
+    "enabled": true,
+    "density": 0,
+    "weather": "CLEAR",
+    "precipitation": [
+      "RAIN",
+      "SNOW"
+    ],
+    "biomeList": {
+      "entries": [
+        "#minecraft:is_ocean",
+        "#c:is_ocean",
+        "#minecraft:is_deep_ocean",
+        "#c:is_dry",
+        "#c:is_desert",
+        "#minecraft:is_badlands",
+        "#c:is_badlands",
+        "#c:is_swamp"
+      ],
+      "isWhitelist": false
+    },
+    "blockList": {
+      "entries": [
+        "#minecraft:dirt",
+        "minecraft:short_grass",
+        "minecraft:tall_grass",
+        "minecraft:fern",
+        "minecraft:large_fern",
+        "#minecraft:flowers",
+        "minecraft:dirt_path",
+        "minecraft:farmland"
+      ],
+      "isWhitelist": true
+    },
+    "needsSkyAccess": false,
+    "spawnPos": "WORLD_SURFACE",
+    "windStrength": 0,
+    "stormWindStrength": 0,
+    "gravity": 0,
+    "rotationAmount": 0,
+    "bounciness": 0,
+    "lifetime": 250,
+    "opacity": 1,
+    "fadeType": "IN_AND_OUT",
+    "size": 2,
+    "distanceScaling": 0.1,
+    "renderType": "BLENDED",
+    "animateSprites": false,
+    "spriteLocations": [
+      "particlerain:horizontal_fog"
+    ],
+    "tintType": "FOG",
+    "rotationType": "VERTICAL"
+  },
+  "avgustov_mountain_cloud": {
+    "particleStyle": "CUSTOM",
+    "enabled": true,
+    "density": 0,
+    "weather": "ALWAYS",
+    "precipitation": [
+      "NONE",
+      "RAIN",
+      "SNOW"
+    ],
+    "biomeList": {
+      "entries": [],
+      "isWhitelist": false
+    },
+    "blockList": {
+      "entries": [],
+      "isWhitelist": false
+    },
+    "needsSkyAccess": false,
+    "spawnPos": "WORLD_SURFACE",
+    "windStrength": 0.15,
+    "stormWindStrength": 0.4,
+    "gravity": 0,
+    "rotationAmount": 0,
+    "bounciness": 0,
+    "lifetime": 300,
+    "opacity": 1,
+    "fadeType": "IN_AND_OUT",
+    "size": 3,
+    "distanceScaling": 0.1,
+    "renderType": "BLENDED",
+    "animateSprites": false,
+    "spriteLocations": [
+      "particlerain:fog_translucent"
+    ],
+    "tintType": "FOG",
+    "rotationType": "HORIZONTAL"
+  },
+  "avgustov_mountain_cloud_vertical": {
+    "particleStyle": "CUSTOM",
+    "enabled": true,
+    "density": 0,
+    "weather": "ALWAYS",
+    "precipitation": [
+      "NONE",
+      "RAIN",
+      "SNOW"
+    ],
+    "biomeList": {
+      "entries": [],
+      "isWhitelist": false
+    },
+    "blockList": {
+      "entries": [],
+      "isWhitelist": false
+    },
+    "needsSkyAccess": false,
+    "spawnPos": "WORLD_SURFACE",
+    "windStrength": 0.15,
+    "stormWindStrength": 0.4,
+    "gravity": 0,
+    "rotationAmount": 0,
+    "bounciness": 0,
+    "lifetime": 300,
+    "opacity": 0.8,
+    "fadeType": "IN_AND_OUT",
+    "size": 3,
+    "distanceScaling": 0.1,
+    "renderType": "BLENDED",
+    "animateSprites": false,
+    "spriteLocations": [
+      "particlerain:horizontal_fog"
+    ],
+    "tintType": "FOG",
+    "rotationType": "VERTICAL"
+  },
+  "avgustov_snow_drift": {
+    "particleStyle": "CUSTOM",
+    "enabled": true,
+    "density": 0,
+    "weather": "ALWAYS",
+    "precipitation": [
+      "SNOW"
+    ],
+    "biomeList": {
+      "entries": [],
+      "isWhitelist": false
+    },
+    "blockList": {
+      "entries": [
+        "minecraft:snow",
+        "minecraft:snow_block",
+        "minecraft:powder_snow"
+      ],
+      "isWhitelist": true
+    },
+    "needsSkyAccess": true,
+    "spawnPos": "BLOCK_TOP",
+    "windStrength": 0.9,
+    "stormWindStrength": 1.2,
+    "gravity": 0.3,
+    "rotationAmount": 1,
+    "bounciness": 0.15,
+    "lifetime": 60,
+    "opacity": 1,
+    "fadeType": "OUT",
+    "size": 0.2,
+    "distanceScaling": 1,
+    "renderType": "OPAQUE",
+    "animateSprites": false,
+    "spriteLocations": [
+      "minecraft:generic_0",
+      "minecraft:generic_1",
+      "minecraft:generic_2"
+    ],
+    "tintType": "MAP",
+    "rotationType": "COPY_CAMERA"
+  },
+  "avgustov_snow_drift_haze": {
+    "particleStyle": "CUSTOM",
+    "enabled": true,
+    "density": 0,
+    "weather": "ALWAYS",
+    "precipitation": [
+      "SNOW"
+    ],
+    "biomeList": {
+      "entries": [],
+      "isWhitelist": false
+    },
+    "blockList": {
+      "entries": [
+        "minecraft:snow",
+        "minecraft:snow_block",
+        "minecraft:powder_snow"
+      ],
+      "isWhitelist": true
+    },
+    "needsSkyAccess": true,
+    "spawnPos": "WORLD_SURFACE",
+    "windStrength": 0.6,
+    "stormWindStrength": 1,
+    "gravity": 0.05,
+    "rotationAmount": 0.1,
+    "bounciness": 0.15,
+    "lifetime": 100,
+    "opacity": 0.35,
+    "fadeType": "IN_AND_OUT",
+    "size": 0.4,
+    "distanceScaling": 1,
+    "renderType": "BLENDED",
+    "animateSprites": false,
+    "spriteLocations": [
+      "particlerain:fog_dithered"
+    ],
+    "tintType": "MAP",
+    "rotationType": "COPY_CAMERA"
+  }
+}

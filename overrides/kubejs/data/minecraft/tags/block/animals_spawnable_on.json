@@ -1,0 +1,11 @@
+{
+ "replace": false,
+ "values": [
+  "#minecraft:sand",
+  "#minecraft:terracotta",
+  "minecraft:snow_block",
+  "minecraft:coarse_dirt",
+  "minecraft:podzol",
+  "minecraft:moss_block"
+ ]
+}

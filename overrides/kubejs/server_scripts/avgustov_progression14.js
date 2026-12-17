@@ -10,7 +10,10 @@
 ServerEvents.recipes(event => {
   event.remove({ id: 'create_aquatic_ambitions:channeling/heart_of_the_sea' })
   ;['createmetalwork:crushing/crushed_netherite_scrap_from_ancient_debris', 'createmetalwork:crushing/crushed_netherite_scrap_from_scrap',
-    'createmetalwork:compacting/ore_doubling/crushed_netherite_scrap_heated', 'createmetalwork:compacting/ore_doubling/crushed_netherite_scrap_with_lava'
+    'createmetalwork:compacting/ore_doubling/crushed_netherite_scrap_heated', 'createmetalwork:compacting/ore_doubling/crushed_netherite_scrap_with_lava',
+    // 1.7.0: Metalwork 3.2 renamed crushed netherite scrap to crushed ancient scrap
+    'createmetalwork:crushing/crushed_ancient_scrap_from_ancient_debris', 'createmetalwork:crushing/crushed_ancient_scrap_from_netherite_scrap',
+    'createmetalwork:compacting/ore_doubling/crushed_ancient_scrap_heated', 'createmetalwork:compacting/ore_doubling/crushed_ancient_scrap_with_lava'
   ].forEach(r => event.remove({ id: r }))
   event.remove({ id: 'create_ultimate_factory:compacting_coalblock' })
   // (.withChance() is gone in KubeJS for 1.21 and threw, stopping this event: written as Create 6 JSON instead)

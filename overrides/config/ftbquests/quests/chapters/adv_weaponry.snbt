@@ -725,7 +725,7 @@
 			icon: {
 				id: "fantasy_weapons:weapon_old_blade"
 			}
-			id: "FF881F5A0F3479A2"
+			id: "7F881F5A0F3479A2"
 			optional: true
 			rewards: [
 				{
@@ -737,7 +737,7 @@
 			shape: "diamond"
 			tasks: [
 				{
-					id: "F3C792867F7A6C84"
+					id: "73C792867F7A6C84"
 					item: {
 						count: 1
 						id: "fantasy_weapons:weapon_old_blade"
@@ -760,7 +760,7 @@
 			icon: {
 				id: "fantasy_weapons:weapon_knight_halberd"
 			}
-			id: "C7070032327312BA"
+			id: "47070032327312BA"
 			optional: true
 			rewards: [
 				{
@@ -783,7 +783,7 @@
 				{
 					advancement: "avgustov:arsenal/fantasy_steel"
 					criterion: ""
-					id: "AF013B71FA151126"
+					id: "2F013B71FA151126"
 					type: "advancement"
 				}
 			]
@@ -1867,7 +1867,8 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["442C055B325E7F80"]
+			dependencies: ["442C055B325E7F80", "717E9AA13689F64E"]
+			hide_dependency_lines: true
 			icon: {
 				id: "magistuarmory:diamond_concavehalberd"
 			}
@@ -2386,7 +2387,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["6E7F7AFB349B01D9"]
+			dependencies: ["6E7F7AFB349B01D9", "717E9AA13689F64E"]
 			hide_dependency_lines: true
 			icon: {
 				id: "basicweapons:diamond_dagger"
@@ -3214,7 +3215,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "BC37B3A1B95D2AD7"
+					id: "3C37B3A1B95D2AD7"
 					type: "xp"
 					xp: 20
 				}
@@ -3222,7 +3223,7 @@
 			shape: "diamond"
 			tasks: [
 				{
-					id: "B2DAF793D5288788"
+					id: "32DAF793D5288788"
 					item: {
 						count: 1
 						id: "dummmmmmy:target_dummy"

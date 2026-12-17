@@ -1,0 +1,22 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:coniferous_forest",
+  "biomesoplenty:fir_clearing",
+  "biomesoplenty:forested_field",
+  "minecraft:old_growth_pine_taiga",
+  "minecraft:old_growth_spruce_taiga",
+  "minecraft:taiga",
+  "terralith:forested_highlands",
+  "terralith:shield",
+  "terralith:shield_clearing"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:firefly",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

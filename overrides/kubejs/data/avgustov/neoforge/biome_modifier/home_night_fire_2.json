@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:wasteland",
+  "biomesoplenty:wasteland_steppe",
+  "terralith:caldera",
+  "terralith:yellowstone"
+ ],
+ "spawners": [
+  {
+   "type": "rottencreatures:burned",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

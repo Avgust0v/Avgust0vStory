@@ -10,15 +10,15 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
           "weight": 5,
+          "name": "minecraft:map",
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
+              "function": "minecraft:exploration_map",
+              "destination": "dungeons_arise:foundry",
+              "decoration": "target_x",
+              "zoom": 2,
+              "skip_existing_chunks": false
             }
           ]
         }

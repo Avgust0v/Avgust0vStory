@@ -1,3 +1,6 @@
+// ignored: true
+// 1.7.0 (16.12.2026): заменён модом avgustov_threat (mark/Birds.java). Файл есть на живом сервере 1.6.1, поэтому остаётся в сборке выключенным: так он заменит старый.
+// Вернуть скрипту работу: убрать первую строку, мод тогда сам отойдёт (core/Sys.java).
 // AvgustovStory 1.3.0 (25.11.2026, user: «спавнится слишком много птиц» — a problem since earlier versions).
 // Fowl Play birds come from their own mob categories and from world generation, and pile up along explored rivers.
 // Besides the lower caps and flock sizes in config/fowlplay.json5: a natural / chunk-generation spawn of a Fowl Play

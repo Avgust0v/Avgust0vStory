@@ -379,6 +379,22 @@
     },
     {
      "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mvs:large_floating_island/bedroom"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mvs:large_floating_island/kitchen"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mvs:large_floating_island/study"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
+     "loot_table_id": "mvs:large_floating_island/geode_cache"
+    },
+    {
+     "condition": "neoforge:loot_table_id",
      "loot_table_id": "mvs:red_tower/common"
     },
     {

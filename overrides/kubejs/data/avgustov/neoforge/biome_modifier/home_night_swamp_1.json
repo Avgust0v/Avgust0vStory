@@ -1,0 +1,20 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:bayou",
+  "biomesoplenty:bog",
+  "biomesoplenty:floodplain",
+  "biomesoplenty:marsh",
+  "biomesoplenty:moor",
+  "biomesoplenty:muskeg",
+  "biomesoplenty:wetland"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:bogged",
+   "weight": 40,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

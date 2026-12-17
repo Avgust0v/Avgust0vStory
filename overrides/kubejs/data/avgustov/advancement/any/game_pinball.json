@@ -1,0 +1,20 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "pinball:creeper_pinball",
+       "pinball:deep_dark_pinball",
+       "pinball:end_pinball",
+       "pinball:nether_pinball",
+       "pinball:ocean_pinball"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

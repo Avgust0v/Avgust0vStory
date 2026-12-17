@@ -1,0 +1,26 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "minecraft:dripstone_caves"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:cave_spider",
+   "weight": 60,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "earthmobsmod:bouldering_zombie",
+   "weight": 80,
+   "minCount": 3,
+   "maxCount": 4
+  },
+  {
+   "type": "earthmobsmod:bone_spider",
+   "weight": 30,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

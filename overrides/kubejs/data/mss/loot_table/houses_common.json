@@ -1,0 +1,293 @@
+{
+ "type": "minecraft:chest",
+ "pools": [
+  {
+   "rolls": {
+    "type": "minecraft:uniform",
+    "min": 2,
+    "max": 4
+   },
+   "bonus_rolls": 0,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:gold_nugget",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 2
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 10,
+     "name": "minecraft:potato",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 5
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 5
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 10,
+     "name": "minecraft:bread",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 3
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 10,
+     "name": "minecraft:apple",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 4
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 4
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:book"
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:stick"
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 2,
+     "name": "minecraft:emerald",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 3
+      },
+      "add": false
+     }
+    },
+    {
+     "type": "minecraft:item",
+     "weight": 5,
+     "name": "minecraft:oak_sapling",
+     "functions": [
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+       },
+       "add": false
+      }
+     ],
+     "modifier": {
+      "type": "minecraft:set_count",
+      "count": {
+       "type": "minecraft:uniform",
+       "min": 1,
+       "max": 2
+      },
+      "add": false
+     }
+    }
+   ]
+  },
+  {
+   "rolls": 1,
+   "entries": [
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:map",
+     "weight": 3,
+     "functions": [
+      {
+       "function": "minecraft:exploration_map",
+       "destination": "mss:on_red_sand_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 2,
+       "skip_existing_chunks": false
+      },
+      {
+       "function": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.red_sand_map",
+        "fallback": "Red Sand Map"
+       },
+       "target": "item_name"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_item",
+       "item": "minecraft:buried_treasure_map"
+      },
+      {
+       "type": "minecraft:exploration_map",
+       "destination": "#mss:on_red_sand_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 2,
+       "skip_existing_chunks": false
+      },
+      {
+       "type": "minecraft:filtered",
+       "item_filter": {
+        "predicates": {
+         "minecraft:map_id": {}
+        }
+       },
+       "on_fail": {
+        "type": "minecraft:discard"
+       }
+      },
+      {
+       "type": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.red_sand_map",
+        "fallback": "Red Sand Map"
+       },
+       "target": "item_name"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:item",
+     "name": "minecraft:map",
+     "weight": 2,
+     "functions": [
+      {
+       "function": "minecraft:exploration_map",
+       "destination": "mss:on_desert_pyramid_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 3,
+       "skip_existing_chunks": false
+      },
+      {
+       "function": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.desert_pyramid_map",
+        "fallback": "Desert Pyramid Map"
+       },
+       "target": "item_name"
+      }
+     ],
+     "modifier": [
+      {
+       "type": "minecraft:set_item",
+       "item": "minecraft:desert_pyramid_map"
+      },
+      {
+       "type": "minecraft:exploration_map",
+       "destination": "#mss:on_desert_pyramid_maps",
+       "decoration": "red_x",
+       "zoom": 3,
+       "search_radius": 3,
+       "skip_existing_chunks": false
+      },
+      {
+       "type": "minecraft:filtered",
+       "item_filter": {
+        "predicates": {
+         "minecraft:map_id": {}
+        }
+       },
+       "on_fail": {
+        "type": "minecraft:discard"
+       }
+      },
+      {
+       "type": "minecraft:set_name",
+       "name": {
+        "translate": "filled_map.mss.desert_pyramid_map",
+        "fallback": "Desert Pyramid Map"
+       },
+       "target": "item_name"
+      }
+     ]
+    },
+    {
+     "type": "minecraft:empty",
+     "weight": 19
+    }
+   ]
+  }
+ ]
+}

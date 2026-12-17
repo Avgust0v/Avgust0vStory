@@ -487,7 +487,7 @@
 			tasks: [
 				{
 					id: "6113690090F86383"
-					structure: "minecraft:fortress"
+					structure: "#avgustov:nether_fortresses"
 					type: "structure"
 				}
 				{
@@ -587,7 +587,7 @@
 			tasks: [
 				{
 					id: "6872462EF3468F8B"
-					structure: "minecraft:stronghold"
+					structure: "#avgustov:strongholds"
 					type: "structure"
 				}
 			]
@@ -740,7 +740,7 @@
 			tasks: [
 				{
 					id: "5BE3C0BE7EA576DC"
-					structure: "minecraft:monument"
+					structure: "#avgustov:monuments"
 					type: "structure"
 				}
 			]
@@ -1159,7 +1159,7 @@
 			shape: "diamond"
 			tasks: [
 				{
-					id: "D13E2BC4CCC3B7E3"
+					id: "513E2BC4CCC3B7E3"
 					item: {
 						count: 1
 						id: "bountifulbaubles:obsidian_skull"
@@ -1177,7 +1177,7 @@
 					type: "item"
 				}
 				{
-					id: "9BA30B9DCFC40AFD"
+					id: "1BA30B9DCFC40AFD"
 					item: {
 						count: 1
 						id: "bountifulbaubles:pride_pendant"
@@ -1197,7 +1197,7 @@
 				{
 					advancement: "avgustov:any/q151_baubles"
 					criterion: ""
-					id: "B82FB5C58DD2C4C6"
+					id: "382FB5C58DD2C4C6"
 					type: "advancement"
 				}
 			]
@@ -1213,7 +1213,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "EE23EFC55B2C39BB"
+					id: "6E23EFC55B2C39BB"
 					type: "xp"
 					xp: 40
 				}
@@ -1229,8 +1229,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 1.25d
+			x: -2.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["7E1F90B300B465D7"]
@@ -1241,7 +1241,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "E4A3DDAFF8BF91C8"
+					id: "64A3DDAFF8BF91C8"
 					type: "xp"
 					xp: 40
 				}
@@ -1249,7 +1249,7 @@
 			shape: "diamond"
 			tasks: [
 				{
-					id: "8604B784681333F0"
+					id: "0604B784681333F0"
 					item: {
 						count: 1
 						id: "potion_blending:potion_blending_stand"
@@ -1269,7 +1269,7 @@
 			optional: true
 			rewards: [
 				{
-					id: "AAE756C53DB34F01"
+					id: "2AE756C53DB34F01"
 					type: "xp"
 					xp: 40
 				}
@@ -1286,7 +1286,7 @@
 					type: "item"
 				}
 				{
-					id: "C309AF2CD7CD31CD"
+					id: "4309AF2CD7CD31CD"
 					item: {
 						count: 1
 						id: "biomesoplenty:redwood_log"
@@ -1313,7 +1313,7 @@
 					type: "item"
 				}
 				{
-					id: "B5A231988CAFFFF7"
+					id: "35A231988CAFFFF7"
 					item: {
 						count: 1
 						id: "biomesoplenty:palm_log"
@@ -1322,7 +1322,7 @@
 					type: "item"
 				}
 				{
-					id: "A971AD6407C37CC9"
+					id: "2971AD6407C37CC9"
 					item: {
 						count: 1
 						id: "biomesoplenty:willow_log"
@@ -1331,7 +1331,7 @@
 					type: "item"
 				}
 				{
-					id: "CBB8CDDCF7307376"
+					id: "4BB8CDDCF7307376"
 					item: {
 						count: 1
 						id: "biomesoplenty:pine_log"
@@ -1349,7 +1349,7 @@
 					type: "item"
 				}
 				{
-					id: "B39C677018C020C7"
+					id: "339C677018C020C7"
 					item: {
 						count: 1
 						id: "biomesoplenty:magic_log"
@@ -1385,7 +1385,7 @@
 					type: "item"
 				}
 				{
-					id: "D9D360043FFCF490"
+					id: "59D360043FFCF490"
 					item: {
 						count: 1
 						id: "biomesoplenty:empyreal_log"
@@ -1400,7 +1400,7 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
+			x: -2.0d
 			y: -1.25d
 		}
 	]

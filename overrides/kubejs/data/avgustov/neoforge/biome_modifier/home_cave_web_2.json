@@ -1,0 +1,14 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:cave/infested_caves"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:zombie",
+   "weight": 60,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

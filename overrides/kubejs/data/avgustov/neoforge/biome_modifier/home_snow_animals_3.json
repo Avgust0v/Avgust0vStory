@@ -1,0 +1,16 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "minecraft:snowy_beach",
+  "spawn:cold_island",
+  "terralith:frozen_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "spawn:seal",
+   "weight": 8,
+   "minCount": 3,
+   "maxCount": 6
+  }
+ ]
+}

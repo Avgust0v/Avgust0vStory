@@ -1,0 +1,20 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:cave/granite_caves"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:bouldering_zombie",
+   "weight": 120,
+   "minCount": 3,
+   "maxCount": 4
+  },
+  {
+   "type": "earthmobsmod:lobber_zombie",
+   "weight": 80,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

@@ -14,6 +14,10 @@
 // stayed out there and the server hung generating terrain. Now the teleport goes first and every extra step is wrapped,
 // so nothing optional can stop it again; motion is reset through KubeJS's own setMotionX/Y/Z. The far check runs every
 // tick (two comparisons), so the player leaves before the chunks around them are asked for.
+// 1.7.0: our mod AvgustovStory Tweaks does this itself (fix "sable_teleport", config/avgustov_tweaks.properties). This script is
+// the spare: it only works when the mod is missing or that fix is off or skipped, so the two never act together.
+var AVSG_MOD = (function () { try { return Java.loadClass('avgustov.tweaks.Tweaks').active('sable_teleport') === true; } catch (err) { return false; } })();
+console.info('[avgustov] Sable teleport guard: ' + (AVSG_MOD ? 'done by AvgustovStory Tweaks, the script is off' : 'done by the script'));
 var AVSG_LIMIT = 1000000;
 
 function avsgFar(p) { return Math.abs(p.x) > AVSG_LIMIT || Math.abs(p.z) > AVSG_LIMIT; }
@@ -58,14 +62,13 @@ function avsgRescue(p, why) {
     (dim === null ? 'overworld 0 ~ 0' : dim + ' ' + Math.round(x) + ' ' + Math.round(y) + ' ' + Math.round(z)));
   avsgTry('chat line', function () {
     s.runCommandSilent('tellraw ' + n + ' ' + JSON.stringify([
-      { text: 'Летописец поймал тебя за шиворот у самого края мира ', color: 'gold' },
-      { text: '(корабли иногда «забывают», где у них верх, а где Земля)', color: 'gray', italic: true },
-      { text: '. Ты снова дома.', color: 'gold' }]));
+      { text: 'Вас занесло на край мира. Летописец поймал вас за шиворот и вернул обратно. ', color: 'gold' },
+      { text: 'Корабли иногда забывают, где у них верх, а где Земля.', color: 'gray', italic: true }]));
   });
   avsgTry('advancement', function () { s.runCommandSilent('advancement grant ' + n + ' only avgustov:fun/one_way_ticket'); });
 }
 
-PlayerEvents.tick(function (e) {
+if (!AVSG_MOD) PlayerEvents.tick(function (e) {
   var p = e.player;
   if (p.isSpectator()) return;
   if (avsgFar(p)) { avsgRescue(p, 'tick'); return; }
@@ -79,5 +82,5 @@ PlayerEvents.tick(function (e) {
   }
 });
 
-PlayerEvents.loggedIn(function (e) { if (avsgFar(e.player)) avsgRescue(e.player, 'login'); });
-PlayerEvents.respawned(function (e) { if (avsgFar(e.player)) avsgRescue(e.player, 'respawn'); });
+if (!AVSG_MOD) PlayerEvents.loggedIn(function (e) { if (avsgFar(e.player)) avsgRescue(e.player, 'login'); });
+if (!AVSG_MOD) PlayerEvents.respawned(function (e) { if (avsgFar(e.player)) avsgRescue(e.player, 'respawn'); });

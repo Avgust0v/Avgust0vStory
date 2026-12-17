@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "climaterivers:warm_river",
+  "minecraft:mangrove_swamp",
+  "terralith:desert_oasis",
+  "terralith:red_oasis",
+  "terralith:warm_river"
+ ],
+ "spawners": [
+  {
+   "type": "livingthings:flamingo",
+   "weight": 16,
+   "minCount": 3,
+   "maxCount": 6
+  }
+ ]
+}

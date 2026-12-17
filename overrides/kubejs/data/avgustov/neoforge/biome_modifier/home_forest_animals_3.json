@@ -1,0 +1,24 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:fir_clearing",
+  "biomesoplenty:highland",
+  "biomesoplenty:ominous_woods",
+  "biomesoplenty:tundra",
+  "minecraft:old_growth_pine_taiga",
+  "minecraft:old_growth_spruce_taiga",
+  "minecraft:snowy_taiga",
+  "minecraft:taiga",
+  "minecraft:windswept_forest",
+  "terralith:shield_clearing",
+  "terralith:siberian_taiga"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:deer",
+   "weight": 8,
+   "minCount": 3,
+   "maxCount": 5
+  }
+ ]
+}

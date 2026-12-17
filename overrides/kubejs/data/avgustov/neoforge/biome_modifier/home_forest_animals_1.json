@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:ominous_woods",
+  "biomesoplenty:tundra",
+  "minecraft:windswept_forest",
+  "terralith:shield_clearing"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:fox",
+   "weight": 8,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

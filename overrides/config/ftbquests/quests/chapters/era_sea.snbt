@@ -8,7 +8,7 @@
 	}
 	id: "544754A593300153"
 	images: [ ]
-	order_index: 2
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -625,7 +625,7 @@
 					type: "item"
 				}
 				{
-					command: "/give {p} minecraft:writable_book[minecraft:custom_name='{\"text\":\"Страница летописи — Море: от лодки до подлодки\",\"color\":\"gold\",\"italic\":false}',minecraft:lore=['{\"text\":\"Запишите, что построила ваша гильдия в эту эпоху.\",\"color\":\"gray\",\"italic\":true}']] 1"
+					command: "/give {p} minecraft:writable_book[minecraft:custom_name='{\"text\":\"Страница летописи — Море: от лодки до подлодки\",\"color\":\"gold\",\"italic\":false}',minecraft:lore=['{\"text\":\"Запишите, что построил ваш клан в эту эпоху.\",\"color\":\"gray\",\"italic\":true}']] 1"
 					id: "48701FF2064452B5"
 					permission_level: 2
 					silent: true
@@ -651,6 +651,82 @@
 			]
 			x: 16.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["4150C56EE4F70F6C", "4D50F0D41BCFBB81"]
+			icon: {
+				id: "create:copper_backtank"
+			}
+			id: "5ABB19465B46C3BE"
+			optional: true
+			rewards: [
+				{
+					id: "422D54DCEA913934"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "61E6076D492A761A"
+					item: {
+						count: 1
+						id: "create:copper_backtank"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "create:diving_suit"
+					criterion: ""
+					id: "5EE38D1427DC82B5"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["5ABB19465B46C3BE", "5DAF564C963FD05E"]
+			id: "19AEE9552BB3EE24"
+			optional: true
+			rewards: [
+				{
+					id: "0B495B7ECBA9A4B1"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "07A1FB427B487A5C"
+					item: {
+						count: 1
+						id: "create:netherite_diving_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "5D055F6EE09447F2"
+					item: {
+						count: 1
+						id: "create:netherite_diving_boots"
+					}
+					type: "item"
+				}
+				{
+					id: "18F22185125E809C"
+					item: {
+						count: 1
+						id: "create:netherite_backtank"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.0d
 		}
 	]
 	tags: ["grp_transport"]

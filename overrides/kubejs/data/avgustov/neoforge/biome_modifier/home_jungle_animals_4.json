@@ -1,0 +1,20 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:tropics"
+ ],
+ "spawners": [
+  {
+   "type": "livingthings:monkey",
+   "weight": 20,
+   "minCount": 3,
+   "maxCount": 5
+  },
+  {
+   "type": "livingthings:peacock",
+   "weight": 15,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

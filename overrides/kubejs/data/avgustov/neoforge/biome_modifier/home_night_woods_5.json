@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:dead_forest",
+  "biomesoplenty:old_growth_dead_forest",
+  "biomesoplenty:wasteland",
+  "biomesoplenty:wasteland_steppe"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:bone_spider",
+   "weight": 15,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

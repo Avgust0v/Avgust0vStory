@@ -1,3 +1,9 @@
 {
- "item.create_sa.netherite_exoskeleton_chestplate": "Незеритовый экзоскелет"
+ "item.create_sa.netherite_exoskeleton_chestplate": "Незеритовый экзоскелет",
+ "item.create_sa.curios_jetpack": "Лёгкий реактивный ранец",
+ "item.create_sa.incomplete_curios_jetpack": "Незавершённый лёгкий реактивный ранец",
+ "item_desc.curios_jetpack.desc": "Лёгкий §dпаровой §5ранец для §dслота спины Curios§5: нагрудник можно не снимать. Работает на §dводе §5и §dтопливе§5. Заправляется от §dбаков§5 или углём, деревом и ведром воды (ранец в левой руке, топливо бросить).",
+ "item_desc.curios_jetpack.slot": "§8Наденьте в слот спины Curios",
+ "message.create_sa.only_one_jetpack": "Можно носить только один реактивный ранец",
+ "tooltip.create_sa.enchantment_disabled": "[Отключено]"
 }

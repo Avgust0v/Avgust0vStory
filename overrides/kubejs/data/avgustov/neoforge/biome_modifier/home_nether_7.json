@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:crystalline_chasm",
+  "biomesoplenty:withered_abyss",
+  "incendium:quartz_flats",
+  "incendium:withered_forest"
+ ],
+ "spawners": [
+  {
+   "type": "netherdepthsupgrade:glowdine",
+   "weight": 8,
+   "minCount": 4,
+   "maxCount": 6
+  }
+ ]
+}

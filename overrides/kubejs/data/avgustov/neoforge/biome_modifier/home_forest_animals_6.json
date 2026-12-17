@@ -1,0 +1,37 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:aspen_glade",
+  "biomesoplenty:highland",
+  "biomesoplenty:jacaranda_glade",
+  "biomesoplenty:maple_woods",
+  "biomesoplenty:old_growth_woodland",
+  "biomesoplenty:overgrown_greens",
+  "biomesoplenty:prairie",
+  "biomesoplenty:seasonal_forest",
+  "biomesoplenty:woodland",
+  "minecraft:birch_forest",
+  "minecraft:old_growth_birch_forest",
+  "minecraft:windswept_forest",
+  "terralith:blooming_plateau",
+  "terralith:blooming_valley",
+  "terralith:brushland",
+  "terralith:cloud_forest",
+  "terralith:highlands",
+  "terralith:lavender_forest",
+  "terralith:lavender_valley",
+  "terralith:lush_valley",
+  "terralith:shrubland",
+  "terralith:steppe",
+  "terralith:temperate_highlands",
+  "terralith:valley_clearing"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:hedgehog",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

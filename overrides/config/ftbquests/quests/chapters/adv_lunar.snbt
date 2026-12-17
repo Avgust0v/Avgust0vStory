@@ -4,10 +4,86 @@
 	filename: "adv_lunar"
 	group: "0B22509E29683950"
 	icon: {
-		id: "minecraft:clock"
+		id: "minecraft:bell"
 	}
 	id: "4407398F80F7B747"
-	images: [ ]
+	images: [
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "3560C6D82DD476E3"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "73AFBBF7B5EC9604"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: -3.0d
+			y: 11.25d
+		}
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "307657F734FE0E33"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: -3.0d
+			y: 18.25d
+		}
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "35D9CF7EDA2ED1BD"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: -3.0d
+			y: 23.5d
+		}
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "00658D55211A58DD"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: -3.0d
+			y: 28.0d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -32,7 +108,7 @@
 				}
 			]
 			x: 0.0d
-			y: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["6A69EC405671CD11"]
@@ -74,7 +150,7 @@
 				}
 			]
 			x: 2.0d
-			y: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["6A69EC405671CD11"]
@@ -116,7 +192,7 @@
 				}
 			]
 			x: 2.0d
-			y: 1.25d
+			y: 4.25d
 		}
 		{
 			dependencies: ["6A69EC405671CD11"]
@@ -158,7 +234,7 @@
 				}
 			]
 			x: 0.0d
-			y: -2.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["6A69EC405671CD11"]
@@ -200,7 +276,7 @@
 				}
 			]
 			x: 0.0d
-			y: 2.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["6A69EC405671CD11"]
@@ -242,7 +318,7 @@
 				}
 			]
 			x: 2.0d
-			y: -1.25d
+			y: 1.75d
 		}
 		{
 			dependencies: ["593D77D1B5095AFA", "75BBA6A9DDCC783F", "15E80221A0486886", "248601BE4FF21097", "4F75796BE0847468"]
@@ -275,7 +351,1317 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "5139EF5654A7026F"
+			rewards: [
+				{
+					id: "02C41FA73E0C2331"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "40D065CAFF6D52D5"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["5139EF5654A7026F"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "51629657189B620A"
+			rewards: [
+				{
+					id: "4BE0B2DDD02077D8"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "2C88671D9EDA980F"
+					item: {
+						count: 1
+						id: "legendarysurvivaloverhaul:medkit"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "63B3300C20FA060D"
+					item: {
+						count: 1
+						id: "minecraft:shield"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:raid/repelled"
+					criterion: ""
+					id: "70E13B4133EDC0E2"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["51629657189B620A"]
+			icon: {
+				id: "minecraft:totem_of_undying"
+			}
+			id: "2879B56A794C375A"
+			rewards: [
+				{
+					id: "79A73DFC4F294B5D"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 3
+					id: "47B36ED2B3DCF2B7"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6D81FDC5936D78FB"
+					item: {
+						count: 1
+						id: "minecraft:totem_of_undying"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:raid/flawless"
+					criterion: ""
+					id: "2A996D4D47E1EF32"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["51629657189B620A"]
+			icon: {
+				id: "minecraft:red_banner"
+			}
+			id: "31CF325D599CED86"
+			rewards: [
+				{
+					id: "5DAF01EF6E6CA896"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "0632BB1C411E325F"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "37015123FC00EF3D"
+					item: {
+						count: 1
+						id: "minecraft:red_banner"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:raid/banner"
+					criterion: ""
+					id: "2D9216FE91E2799C"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["51629657189B620A"]
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "55DE6C1737EF32DD"
+			rewards: [
+				{
+					id: "469B7AA16E7A1A01"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 12
+					id: "54112A65C4BF3DCC"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2F16A0EACD9B4104"
+					item: {
+						count: 1
+						id: "minecraft:barrel"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:raid/recovered"
+					criterion: ""
+					id: "5400621C7968AE03"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["51629657189B620A"]
+			icon: {
+				id: "minecraft:goat_horn"
+			}
+			id: "553F05FA3D32FA5D"
+			rewards: [
+				{
+					id: "6A5A2282600DEBE4"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "20C26A60EBFA0F10"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1BD0A5E5ADF4934A"
+					item: {
+						count: 1
+						id: "minecraft:goat_horn"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:raid/leader_marauders"
+					criterion: ""
+					id: "6CBCEA497FC2B5B9"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 13.75d
+		}
+		{
+			dependencies: ["51629657189B620A"]
+			icon: {
+				id: "mowziesmobs:umvuthana_mask_fury"
+			}
+			id: "1EA30280BA9093E9"
+			rewards: [
+				{
+					id: "32939AFC124FFA77"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "6E4868B2C2E8D0C6"
+					item: {
+						count: 1
+						id: "minecraft:gold_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "50A3A31E193DD1AE"
+					item: {
+						count: 1
+						id: "mowziesmobs:umvuthana_mask_fury"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:raid/leader_tribe"
+					criterion: ""
+					id: "3FFC091AC85B39C3"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["51629657189B620A"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "79BB26292FE5E32D"
+			rewards: [
+				{
+					id: "152E5EB0404971A6"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 16
+					id: "57BCE21EED9734EA"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5B7E21AA40977964"
+					item: {
+						count: 1
+						id: "minecraft:enchanted_book"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:raid/leader_coven"
+					criterion: ""
+					id: "3A0BE2F40CEC070A"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["51629657189B620A"]
+			icon: {
+				id: "minecraft:hoglin_spawn_egg"
+			}
+			id: "2AFF4677116CA2A5"
+			rewards: [
+				{
+					id: "61004F10BCD44BDA"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "771389B40897EA29"
+					item: {
+						count: 1
+						id: "minecraft:netherite_scrap"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "50949F9A2021389D"
+					item: {
+						count: 1
+						id: "minecraft:hoglin_spawn_egg"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:raid/leader_bastion"
+					criterion: ""
+					id: "73CD7F766CDCA930"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["2879B56A794C375A"]
+			icon: {
+				id: "minecraft:golden_helmet"
+			}
+			id: "5C3AFCBB46E3FEF6"
+			rewards: [
+				{
+					id: "466889A03E3C03A8"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 4
+					id: "6B71702B8A103639"
+					item: {
+						count: 1
+						id: "minecraft:golden_apple"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5E62C4B42B97D866"
+					item: {
+						count: 1
+						id: "minecraft:golden_helmet"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:raid/rating3"
+					criterion: ""
+					id: "29908C28A97F9127"
+					type: "advancement"
+				}
+			]
+			x: 6.0d
+			y: 15.0d
+		}
+		{
+			dependencies: ["2879B56A794C375A", "31CF325D599CED86", "55DE6C1737EF32DD", "553F05FA3D32FA5D", "1EA30280BA9093E9", "79BB26292FE5E32D", "2AFF4677116CA2A5"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "27DFBD8A58402C3F"
+			rewards: [
+				{
+					id: "77B1401E10EBE050"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "2CA12604A3BD2B41"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					id: "194B2EA6CD709770"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 11.25d
+		}
+		{
+			dependencies: ["27DFBD8A58402C3F"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "7BC4B6717604E921"
+			rewards: [
+				{
+					id: "65D0ACB596C6E9DF"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 2
+					id: "7D24C6BC2B894F4C"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "443CEDA6F0F87BA7"
+					item: {
+						count: 1
+						id: "minecraft:nether_star"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:raid/threat5"
+					criterion: ""
+					id: "14FB9BF6DFF94512"
+					type: "advancement"
+				}
+			]
+			x: 8.0d
+			y: 11.25d
+		}
+		{
+			icon: {
+				id: "minecraft:crossbow"
+			}
+			id: "58A3E63CFF47060A"
+			rewards: [
+				{
+					id: "222CAF39CDC5D064"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4C2183A11DC8E99A"
+					item: {
+						count: 1
+						id: "legendarysurvivaloverhaul:medkit"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "1496F243721E2CBC"
+					item: {
+						count: 1
+						id: "minecraft:crossbow"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:parcel/cleared"
+					criterion: ""
+					id: "53431EA20ED0822F"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 18.25d
+		}
+		{
+			dependencies: ["58A3E63CFF47060A"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "5E2013249B188A49"
+			rewards: [
+				{
+					id: "0AA7A286843ACE19"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "0CBE63AD26D8D04A"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7AA092C4E937898B"
+					item: {
+						count: 1
+						id: "minecraft:iron_sword"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:parcel/captain"
+					criterion: ""
+					id: "706711590CB1A380"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 18.25d
+		}
+		{
+			dependencies: ["58A3E63CFF47060A"]
+			icon: {
+				id: "minecraft:phantom_membrane"
+			}
+			id: "53DD58F8E8857FE0"
+			rewards: [
+				{
+					id: "103DCFDCF9F8CE35"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 8
+					id: "56143804635C6C72"
+					item: {
+						count: 1
+						id: "minecraft:experience_bottle"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "17E1ECB020E157F2"
+					item: {
+						count: 1
+						id: "minecraft:phantom_membrane"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:parcel/sky"
+					criterion: ""
+					id: "5133ED114812DE2F"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["58A3E63CFF47060A"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "523A920231261623"
+			rewards: [
+				{
+					id: "76362D9FBCE68DA0"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "23E3EE6060DC3DFB"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "11FF54DFE94D26C9"
+					item: {
+						count: 1
+						id: "minecraft:chest"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:parcel/far"
+					criterion: ""
+					id: "0A59CC9175224137"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 17.0d
+		}
+		{
+			dependencies: ["5E2013249B188A49", "53DD58F8E8857FE0", "523A920231261623"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "18B4D4A512937B3D"
+			rewards: [
+				{
+					id: "0F5A97288AC9E50C"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "651DD4D2AC513F2E"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					id: "50D93A7BF94CBEBE"
+					item: {
+						count: 1
+						id: "minecraft:filled_map"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:parcel/type_supply"
+					criterion: ""
+					id: "23A369BB85FDB2C0"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:parcel/type_treasury"
+					criterion: ""
+					id: "3B1F63426FC24F68"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:parcel/type_engineer"
+					criterion: ""
+					id: "3B020476FB81B32E"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:parcel/type_arsenal"
+					criterion: ""
+					id: "646D057EF09A4657"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:parcel/type_arcane"
+					criterion: ""
+					id: "456B12192D46D0DC"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:parcel/type_nether"
+					criterion: ""
+					id: "11E865793A642E30"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 18.25d
+		}
+		{
+			icon: {
+				id: "minecraft:name_tag"
+			}
+			id: "01A3509BD58419A4"
+			rewards: [
+				{
+					id: "2C075808935A7EF9"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "10604FEE550FC3C3"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["01A3509BD58419A4"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "757412020AFFE6AF"
+			rewards: [
+				{
+					id: "377523D886BE9AE4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "56BE38BC12EC9132"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0CB93FACBDFC4DFB"
+					item: {
+						count: 1
+						id: "minecraft:iron_sword"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:elite/any"
+					criterion: ""
+					id: "0CFED44158142EDE"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["757412020AFFE6AF"]
+			icon: {
+				id: "minecraft:blaze_powder"
+			}
+			id: "0D631944A3BCE8FC"
+			rewards: [
+				{
+					id: "1B673AC22628F947"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 2
+					id: "397D6ED154499F33"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "avgustov:elite/flame"
+					criterion: ""
+					id: "099CE4FE6540C244"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:elite/frost"
+					criterion: ""
+					id: "6BFA9CFBAB5C1E9E"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:elite/thorns"
+					criterion: ""
+					id: "49B79BAE85A6F502"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:elite/plague"
+					criterion: ""
+					id: "17EAF2E47C399D18"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:elite/giant"
+					criterion: ""
+					id: "40E5F6E5AA2C2915"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 22.25d
+		}
+		{
+			dependencies: ["757412020AFFE6AF"]
+			icon: {
+				id: "minecraft:ender_pearl"
+			}
+			id: "50BD3068D8B0AAEB"
+			rewards: [
+				{
+					id: "1ABB33F7028DA266"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 3
+					id: "056AFF8E0D3B6046"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "avgustov:elite/powder"
+					criterion: ""
+					id: "732E0D226351372C"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:elite/blood"
+					criterion: ""
+					id: "0343FF88101AD293"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:elite/blink"
+					criterion: ""
+					id: "17CA874013743ACD"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:elite/swarm"
+					criterion: ""
+					id: "276D77C593D6F22A"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:elite/shell"
+					criterion: ""
+					id: "3478D920EF23148F"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 23.5d
+		}
+		{
+			dependencies: ["757412020AFFE6AF"]
+			icon: {
+				id: "minecraft:lightning_rod"
+			}
+			id: "041B2BD8E7020F5F"
+			rewards: [
+				{
+					id: "1E0599DE6C1068B0"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 3
+					id: "38EE930656BAB672"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "avgustov:elite/storm"
+					criterion: ""
+					id: "614450A95D6AB6EC"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:elite/alpha"
+					criterion: ""
+					id: "440D01EA2AE3BB45"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 24.75d
+		}
+		{
+			dependencies: ["0D631944A3BCE8FC", "50BD3068D8B0AAEB", "041B2BD8E7020F5F"]
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "2FA496DE44CCDE72"
+			rewards: [
+				{
+					id: "4DC481A58465F36F"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "119ABD361BEFAD93"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "avgustov:elite/hunter"
+					criterion: ""
+					id: "71910A10A6D24594"
+					type: "advancement"
+				}
+			]
+			x: 6.25d
+			y: 23.5d
+		}
+		{
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "653B0E2B7884A186"
+			rewards: [
+				{
+					id: "19DF9A0D8D4747D1"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "66EEDB9F94415BB0"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["653B0E2B7884A186"]
+			icon: {
+				id: "minecraft:bundle"
+			}
+			id: "775CA59FBACCD69C"
+			rewards: [
+				{
+					id: "3A776A6001890A19"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "06D9F809FD7D5FD5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5765C19B1BEC4706"
+					item: {
+						count: 1
+						id: "minecraft:fishing_rod"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					advancement: "avgustov:weekend/done"
+					criterion: ""
+					id: "34530ED49C3B2C95"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 28.0d
+		}
+		{
+			dependencies: ["775CA59FBACCD69C"]
+			icon: {
+				id: "minecraft:gold_block"
+			}
+			id: "3175602416BE6839"
+			rewards: [
+				{
+					id: "654201CC39D07737"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "6DA09FDB3A6B24BF"
+					item: {
+						count: 1
+						id: "kubejs:guardian_token"
+					}
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "avgustov:weekend/three"
+					criterion: ""
+					id: "5B748ACCF50D8BBC"
+					type: "advancement"
+				}
+			]
+			x: 4.25d
+			y: 28.0d
+		}
+		{
+			dependencies: ["51629657189B620A"]
+			icon: {
+				id: "kubejs:guardian_token"
+			}
+			id: "7D63DDC33F64E181"
+			rewards: [
+				{
+					id: "0BBD1FC6DD0631FA"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 3
+					id: "2B8FAD36162D2E9C"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "avgustov:raid/avenger"
+					criterion: ""
+					id: "6454DCA781AE8BBD"
+					type: "advancement"
+				}
+			]
+			x: 0.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["5139EF5654A7026F"]
+			icon: {
+				id: "avgustov_threat:clan_banner"
+			}
+			id: "1644050D2B7DE0AA"
+			rewards: [
+				{
+					id: "422B8068AA0C1E9A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1E039353DF179D3D"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "038EE3CB8A010EA7"
+					item: {
+						count: 1
+						id: "avgustov_threat:clan_banner"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["1644050D2B7DE0AA"]
+			icon: {
+				id: "avgustov_threat:alarm_bell"
+			}
+			id: "7D97691DEDFC32C1"
+			rewards: [
+				{
+					id: "2E6A87FDA21C4435"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 32
+					id: "7F43A57D7DD6EB2B"
+					item: {
+						count: 1
+						id: "minecraft:arrow"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0571DC7DF8FDEA1D"
+					item: {
+						count: 1
+						id: "avgustov_threat:alarm_bell"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 14.75d
+		}
+		{
+			dependencies: ["757412020AFFE6AF"]
+			icon: {
+				id: "minecraft:chain"
+			}
+			id: "52A6206B8DF3C1EE"
+			rewards: [
+				{
+					id: "75C4CAF9315DF9AC"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 2
+					id: "55F4E2BD2B5CC5B5"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					advancement: "avgustov:elite/chain"
+					criterion: ""
+					id: "11261AEA155B1995"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: 26.0d
+		}
+		{
+			dependencies: ["7D97691DEDFC32C1"]
+			icon: {
+				id: "avgustov_threat:war_table"
+			}
+			id: "538FF8B0B8C23B39"
+			optional: true
+			rewards: [
+				{
+					id: "5F882C13012B6F05"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 2
+					id: "2FF9E43E8197EEAA"
+					item: {
+						count: 1
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "02850CD017E787A9"
+					item: {
+						count: 1
+						id: "avgustov_threat:war_table"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["51629657189B620A"]
+			hide_dependency_lines: true
+			icon: {
+				id: "avgustov_threat:trophy_marauders"
+			}
+			id: "4AE4F4D0B4DD289F"
+			optional: true
+			rewards: [
+				{
+					id: "472664D8105B8C7D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "5E68EA4BCED66629"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "756F7A490E995298"
+					item: {
+						count: 1
+						id: "avgustov_threat:trophy_marauders"
+					}
+					type: "item"
+					optional_task: true
+				}
+				{
+					id: "28A9F545F9685E95"
+					item: {
+						count: 1
+						id: "avgustov_threat:trophy_tribe"
+					}
+					type: "item"
+					optional_task: true
+				}
+				{
+					id: "6A2890120F6EED31"
+					item: {
+						count: 1
+						id: "avgustov_threat:trophy_coven"
+					}
+					type: "item"
+					optional_task: true
+				}
+				{
+					id: "39BA5F5BB2919736"
+					item: {
+						count: 1
+						id: "avgustov_threat:trophy_bastion"
+					}
+					type: "item"
+					optional_task: true
+				}
+				{
+					advancement: "avgustov:any/raid_head"
+					criterion: ""
+					id: "4D7901870FEA7A62"
+					type: "advancement"
+				}
+			]
+			x: 2.0d
+			y: 15.0d
 		}
 	]
 	tags: ["grp_adv"]

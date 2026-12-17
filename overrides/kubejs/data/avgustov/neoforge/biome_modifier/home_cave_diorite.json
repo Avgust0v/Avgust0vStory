@@ -1,0 +1,20 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:cave/diorite_caves"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:bone_spider",
+   "weight": 100,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "minecraft:skeleton",
+   "weight": 50,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

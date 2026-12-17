@@ -8,281 +8,14 @@
 	}
 	id: "151B1C8AD1616459"
 	images: [ ]
-	order_index: 0
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
-			icon: {
-				id: "legendarysurvivaloverhaul:purified_water_bottle"
-			}
-			id: "1D6532AEE86B0746"
-			rewards: [
-				{
-					id: "10F281B0517730D0"
-					type: "xp"
-					xp: 25
-				}
-			]
+			dependencies: ["35A5856EC8806193"]
+			id: "3823B45A254AEA58"
 			shape: "hexagon"
 			size: 2.0d
-			tasks: [
-				{
-					id: "6CD5862853E2121F"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:purified_water_bottle"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["1D6532AEE86B0746"]
-			id: "738192A57BF3792F"
-			rewards: [
-				{
-					id: "661AF893DEF1F12F"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "06A59CA331FF5F8E"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:canteen"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 2.5d
-		}
-		{
-			dependencies: ["738192A57BF3792F", "49C8E1C2CB9DF78F"]
-			id: "1D44838FBC181F8B"
-			optional: true
-			rewards: [
-				{
-					id: "30772F11477C196B"
-					type: "xp"
-					xp: 120
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "2568077938FFA5AA"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:water_purifier"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: 3.75d
-		}
-		{
-			dependencies: ["1D6532AEE86B0746"]
-			id: "20D884662DD3CD9D"
-			rewards: [
-				{
-					id: "4349D7C75F30148C"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "35719A5BC581ABFE"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:thermometer"
-					}
-					type: "item"
-				}
-			]
-			x: 2.0d
-			y: -1.25d
-		}
-		{
-			dependencies: ["20D884662DD3CD9D"]
-			id: "42AC7B82D3FA8BD8"
-			rewards: [
-				{
-					id: "4D257BCC01C20B0B"
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "07C1B3A15FC58F76"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:sewing_table"
-					}
-					type: "item"
-				}
-			]
-			x: 4.0d
-			y: -3.75d
-		}
-		{
-			dependencies: ["42AC7B82D3FA8BD8"]
-			id: "3B17E29D075C8592"
-			optional: true
-			rewards: [
-				{
-					id: "6A4A691E13F11A6F"
-					type: "xp"
-					xp: 40
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "1096DC654582A8F7"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:heating_coat_1"
-					}
-					type: "item"
-				}
-			]
-			x: 6.0d
-			y: -5.0d
-		}
-		{
-			dependencies: ["42AC7B82D3FA8BD8"]
-			id: "7295133678F66227"
-			optional: true
-			rewards: [
-				{
-					id: "79170073DC34DD69"
-					type: "xp"
-					xp: 40
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "2D1E9AD3ACEE1A40"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:cooling_coat_1"
-					}
-					type: "item"
-				}
-			]
-			x: 6.0d
-			y: -3.75d
-		}
-		{
-			dependencies: ["20D884662DD3CD9D"]
-			id: "67F084DF55A23737"
-			optional: true
-			rewards: [
-				{
-					id: "54B596E4BE2DB908"
-					type: "xp"
-					xp: 50
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "45BB887F77B5AD6D"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:heater"
-					}
-					type: "item"
-				}
-			]
-			x: 4.0d
-			y: -1.25d
-		}
-		{
-			dependencies: ["20D884662DD3CD9D"]
-			id: "60DF1F21EF685F68"
-			optional: true
-			rewards: [
-				{
-					id: "41ACF85F31AF1803"
-					type: "xp"
-					xp: 50
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "7E338CC98799F00E"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:cooler"
-					}
-					type: "item"
-				}
-			]
-			x: 4.0d
-			y: -2.5d
-		}
-		{
-			dependencies: ["1D6532AEE86B0746"]
-			id: "707A59E3AFA43B90"
-			rewards: [
-				{
-					id: "0719F67E1D756F83"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "01EE7EDB5428E9C7"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:bandage"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: -2.5d
-		}
-		{
-			dependencies: ["707A59E3AFA43B90"]
-			id: "119DFDC1CB78E80E"
-			optional: true
-			rewards: [
-				{
-					id: "4B0FA166A75F1CA8"
-					type: "xp"
-					xp: 60
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "036B5E3663614D53"
-					item: {
-						count: 1
-						id: "legendarysurvivaloverhaul:medkit"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
-			y: -3.75d
-		}
-		{
-			dependencies: ["1D6532AEE86B0746"]
-			id: "3823B45A254AEA58"
 			tasks: [
 				{
 					id: "629063E23D1AEAFB"
@@ -301,8 +34,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 1.25d
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3823B45A254AEA58"]
@@ -333,7 +66,7 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: 1.25d
 		}
 		{
 			dependencies: ["5ACE0163F6203D78"]
@@ -366,7 +99,7 @@
 				}
 			]
 			x: 6.0d
-			y: -1.25d
+			y: 2.5d
 		}
 		{
 			dependencies: ["04CC9CD124C29EB8"]
@@ -391,10 +124,10 @@
 				}
 			]
 			x: 8.0d
-			y: -1.25d
+			y: 2.5d
 		}
 		{
-			dependencies: ["3823B45A254AEA58"]
+			dependencies: ["3823B45A254AEA58", "35A5856EC8806193"]
 			id: "5A97D002957E6FFF"
 			optional: true
 			rewards: [
@@ -425,8 +158,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 5.0d
+			x: -2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["5ACE0163F6203D78", "01265E4D3384E645"]
@@ -457,8 +190,8 @@
 					type: "checkmark"
 				}
 			]
-			x: 6.0d
-			y: 1.25d
+			x: 4.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["2743BFBEE92E78B2"]
@@ -482,11 +215,11 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 4.0d
+			y: -2.5d
 		}
 		{
-			dependencies: ["1D6532AEE86B0746"]
+			dependencies: ["3823B45A254AEA58"]
 			id: "7B65D4E85B4213DC"
 			rewards: [
 				{
@@ -539,7 +272,7 @@
 				}
 			]
 			x: 4.0d
-			y: 7.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["7B65D4E85B4213DC"]
@@ -564,8 +297,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 5.0d
+			x: 4.0d
+			y: 6.25d
 		}
 		{
 			dependencies: ["7B65D4E85B4213DC"]
@@ -599,8 +332,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 6.25d
+			x: 4.0d
+			y: 2.5d
 		}
 		{
 			dependencies: ["7B65D4E85B4213DC"]
@@ -622,8 +355,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.5d
+			x: 4.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["20EB8AD3B1B3707C", "04CC9CD124C29EB8"]
@@ -645,8 +378,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 6.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["5CD5C6B32E16CEFE", "0212EF427C731405"]
@@ -674,7 +407,7 @@
 			y: 6.25d
 		}
 		{
-			dependencies: ["1D6532AEE86B0746"]
+			dependencies: ["3823B45A254AEA58"]
 			id: "0A5FF3EEE9393BB3"
 			rewards: [
 				{
@@ -695,7 +428,7 @@
 				}
 			]
 			x: 2.0d
-			y: 0.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["0A5FF3EEE9393BB3", "12A6FC78202DB4C7"]
@@ -726,8 +459,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 1.25d
+			x: 6.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["3C91B79D602AEF36"]
@@ -759,8 +492,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 5.0d
+			x: 8.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["2C853FA06D9AD647"]
@@ -784,13 +517,12 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 3.75d
+			x: 10.0d
+			y: -5.0d
 		}
 		{
-			dependencies: ["1D6532AEE86B0746", "4384678F160BB3BD"]
+			dependencies: ["4384678F160BB3BD", "3823B45A254AEA58"]
 			id: "462956A8435D5420"
-			optional: true
 			rewards: [
 				{
 					id: "74BC9C1026018753"
@@ -798,7 +530,6 @@
 					xp: 60
 				}
 			]
-			shape: "diamond"
 			tasks: [
 				{
 					count: 16L
@@ -834,12 +565,11 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: -3.75d
+			x: 0.0d
+			y: 3.75d
 		}
 		{
-			dependencies: ["1D6532AEE86B0746", "15B86A6E44F88225"]
-			hide_dependency_lines: true
+			dependencies: ["15B86A6E44F88225", "3823B45A254AEA58"]
 			id: "25CB3685B95D775D"
 			optional: true
 			rewards: [
@@ -871,7 +601,7 @@
 				}
 			]
 			x: 0.0d
-			y: -7.5d
+			y: -2.5d
 		}
 		{
 			dependencies: ["25CB3685B95D775D", "22DEBD5AC32E1906"]
@@ -895,8 +625,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -7.5d
+			x: 0.0d
+			y: -3.75d
 		}
 		{
 			dependencies: ["2743BFBEE92E78B2", "6E0A417E075574BC"]
@@ -927,8 +657,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 2.5d
+			x: 6.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["6960F9B7D764872A"]
@@ -960,8 +690,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 2.5d
+			x: 8.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["63CE185815E31B92", "2C853FA06D9AD647", "2A794F41BE8008BD"]
@@ -1004,7 +734,7 @@
 				}
 			]
 			x: 10.0d
-			y: 5.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["5CD5C6B32E16CEFE", "2C853FA06D9AD647", "43D611D20E2A63F0", "2741FB41F86956F1"]
@@ -1087,7 +817,7 @@
 				}
 			]
 			x: 6.0d
-			y: -2.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["16E35FB952F43AAC"]
@@ -1120,7 +850,7 @@
 				}
 			]
 			x: 8.0d
-			y: 7.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["5CD5C6B32E16CEFE"]
@@ -1154,12 +884,12 @@
 				}
 			]
 			x: 6.0d
-			y: 7.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["2324D73EB868E07D"]
 			icon: {
-				id: "minecraft:green_wool"
+				id: "pooltable:pool_table"
 			}
 			id: "5FFD08E7197D783B"
 			optional: true
@@ -1174,11 +904,15 @@
 			tasks: [
 				{
 					id: "1BB75C988F9DCAEB"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "pooltable:cue"
+					}
+					type: "item"
 				}
 			]
 			x: 10.0d
-			y: 7.5d
+			y: 5.0d
 		}
 		{
 			dependencies: ["462956A8435D5420", "6E0A417E075574BC"]
@@ -1212,8 +946,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -7.5d
+			x: 2.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["462956A8435D5420", "6E0A417E075574BC"]
@@ -1246,11 +980,11 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -6.25d
+			x: 0.0d
+			y: 6.25d
 		}
 		{
-			dependencies: ["462956A8435D5420"]
+			dependencies: ["462956A8435D5420", "1FA6327560BA8AB0"]
 			id: "47E9A2864FBB20A9"
 			optional: true
 			rewards: [
@@ -1290,8 +1024,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -5.0d
+			x: -2.0d
+			y: 3.75d
 		}
 		{
 			dependencies: ["462956A8435D5420", "3A38D7ABE34F76A9"]
@@ -1325,8 +1059,8 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: -5.0d
+			x: 2.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["04CC9CD124C29EB8"]
@@ -1349,7 +1083,7 @@
 				}
 			]
 			x: 8.0d
-			y: -2.5d
+			y: 1.25d
 		}
 		{
 			dependencies: ["2743BFBEE92E78B2"]
@@ -1386,7 +1120,7 @@
 					type: "item"
 				}
 				{
-					id: "D120E3EDF22FEE83"
+					id: "5120E3EDF22FEE83"
 					item: {
 						count: 1
 						id: "createfood:bacon_pizza_slice"
@@ -1395,7 +1129,7 @@
 					type: "item"
 				}
 				{
-					id: "B523520E14E0BB5A"
+					id: "3523520E14E0BB5A"
 					item: {
 						count: 1
 						id: "createfood:chicken_nuggets"
@@ -1410,8 +1144,106 @@
 					type: "advancement"
 				}
 			]
-			x: 8.0d
+			x: 6.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["15B86A6E44F88225", "3823B45A254AEA58"]
+			id: "4B2AE3C4FD574B4C"
+			optional: true
+			rewards: [
+				{
+					id: "43DD19DCF9B3F045"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 16L
+					id: "73ABF448B904BF7B"
+					item: {
+						count: 1
+						id: "create:wheat_flour"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "221F45FBBB6C2A6E"
+					item: {
+						count: 1
+						id: "create:dough"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -1.25d
+		}
+		{
+			dependencies: ["2C8F1AF81F0DCA24", "3A9BEC7A42E89747", "5ACE0163F6203D78"]
+			id: "61DF4C272AEE3043"
+			optional: true
+			rewards: [
+				{
+					id: "344DBFB337CD28A8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "759D01EA15C2EED4"
+					item: {
+						count: 1
+						id: "create:builders_tea"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
 			y: 1.25d
+		}
+		{
+			dependencies: ["2324D73EB868E07D"]
+			icon: {
+				id: "pinball:creeper_pinball"
+			}
+			id: "602E6413F3BAF7D1"
+			optional: true
+			rewards: [
+				{
+					id: "6D8D69711F227E4A"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					advancement: "avgustov:any/game_pinball"
+					criterion: ""
+					id: "06170D5AD832589E"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:any/game_foosball"
+					criterion: ""
+					id: "686DE594A5D762A1"
+					type: "advancement"
+				}
+				{
+					advancement: "avgustov:any/game_airhockey"
+					criterion: ""
+					id: "3033458D2560F703"
+					type: "advancement"
+				}
+			]
+			x: 10.0d
+			y: 6.25d
 		}
 	]
 	tags: ["grp_life"]

@@ -1,3 +1,27 @@
 {
- "mvs.releases": "Релизы на GitHub"
+ "mvs.releases": "Релизы на GitHub",
+ "filled_map.mvs.cathedral_map": "Карта: собор",
+ "filled_map.mvs.crystal_map": "Карта: кристалл",
+ "filled_map.mvs.jungle_tower_map": "Карта: башня в джунглях",
+ "filled_map.mvs.red_tower_map": "Карта: красная башня",
+ "filled_map.mvs.floating_islands_map": "Карта: парящие острова",
+ "filled_map.mvs.cartographer_s_tower_map": "Карта: башня картографа",
+ "filled_map.mvs.pillager_map": "Карта: разбойники",
+ "filled_map.mvs.large_floating_island_map": "Карта: большой парящий остров",
+ "filled_map.mvs.treasure_hunter_s_map": "Карта кладоискателя",
+ "filled_map.mvs.fisherman_s_chart": "Карта рыбака",
+ "advancements.mvs.root.title": "Moog's Voyager Structures",
+ "advancements.mvs.root.description": "Найдите одну из построек для путешественников",
+ "advancements.mvs.cartographer_tower.title": "Белых пятен нет",
+ "advancements.mvs.cartographer_tower.description": "Поднимитесь на башню картографа",
+ "advancements.mvs.cathedral.title": "Святые стены",
+ "advancements.mvs.cathedral.description": "Найдите собор: он стоит очень далеко от точки появления",
+ "advancements.mvs.floating_islands.title": "Голова в облаках",
+ "advancements.mvs.floating_islands.description": "Найдите парящие острова или большой парящий остров",
+ "advancements.mvs.landmarks.title": "Бывалый путник",
+ "advancements.mvs.landmarks.description": "Найдите собор, кристалл, башню в джунглях, красную башню, океанскую башню, большой гриб и адского дьявола",
+ "advancements.mvs.ocean_tower.title": "Море по колено",
+ "advancements.mvs.ocean_tower.description": "Доберитесь до океанской башни мимо её стражей",
+ "advancements.mvs.duck.title": "Что за утка?",
+ "advancements.mvs.duck.description": "Найдите утку"
 }

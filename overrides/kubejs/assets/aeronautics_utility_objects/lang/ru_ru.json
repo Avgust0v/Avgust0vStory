@@ -14,5 +14,15 @@
  "tooltip.aeronautics_utility_objects.gui.giant_hydraulic_flow.1": "Ограничивает объём масла, проходящего через распределительный клапан, и напрямую ограничивает скорость цилиндра.",
  "tooltip.aeronautics_utility_objects.gui.giant_hydraulic_flow.2": "При 40 л/мин сохраняется номинальная скорость; меньший расход замедляет запуск, реверс и ход.",
  "tooltip.aeronautics_utility_objects.gui.giant_hydraulic_pressure.1": "Ограничивает максимальное давление подачи и усилие цилиндра.",
- "tooltip.aeronautics_utility_objects.gui.giant_hydraulic_pressure.2": "Чрезмерная нагрузка естественным образом замедляет или останавливает цилиндр."
+ "tooltip.aeronautics_utility_objects.gui.giant_hydraulic_pressure.2": "Чрезмерная нагрузка естественным образом замедляет или останавливает цилиндр.",
+ "block.aeronautics_utility_objects.universal_joint": "Головка карданного шарнира (старая)",
+ "block.aeronautics_utility_objects.brass_universal_joint": "Головка карданного шарнира",
+ "block.aeronautics_utility_objects.hydraulic_connection_head": "Пневматическая головка",
+ "block.aeronautics_utility_objects.hydraulic_regulator": "Пневматический регулятор",
+ "block.aeronautics_utility_objects.damping_stress_bearing": "Подшипник преобразования нагрузки",
+ "block.aeronautics_utility_objects.hydraulic_hinge_head": "Андезитовая шарнирная головка",
+ "item.aeronautics_utility_objects.universal_joint_rod": "Латунный карданный стержень",
+ "item.aeronautics_utility_objects.universal_joint_rod2": "Андезитовый карданный стержень",
+ "item.aeronautics_utility_objects.hydraulic_rod": "Пневматическая тяга",
+ "item.aeronautics_utility_objects.creative_hydraulic_rod": "Творческая пневматическая тяга"
 }

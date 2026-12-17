@@ -6,14 +6,21 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "minecraft:map",
           "weight": 1,
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
+              "decoration": "red_x",
+              "function": "minecraft:exploration_map",
+              "destination": "spawn:dodo_island",
+              "search_radius": 1,
+              "skip_existing_chunks": true,
+              "zoom": 2
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.spawn.dodo_island"
               }
             }
           ]

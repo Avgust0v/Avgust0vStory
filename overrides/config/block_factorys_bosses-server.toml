@@ -1,10 +1,10 @@
 ["Boss Health"]
 	#Max Health : 1024
-	"Sandworm Health" = 240.0
-	"Yeti Health" = 240.0
-	"Dragon Health" = 450.0
-	"Knight Health" = 450.0
-	"Kraken Health" = 650.0
+	"Sandworm Health" = 312.0
+	"Yeti Health" = 312.0
+	"Dragon Health" = 819.0
+	"Knight Health" = 819.0
+	"Kraken Health" = 1183.0
 
 ["Boss Armor"]
 	#Max Armor : 30

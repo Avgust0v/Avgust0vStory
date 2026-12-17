@@ -1,0 +1,26 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:jade_cliffs",
+  "minecraft:stony_peaks",
+  "minecraft:windswept_gravelly_hills",
+  "minecraft:windswept_hills",
+  "terralith:alpine_highlands",
+  "terralith:emerald_peaks",
+  "terralith:frozen_cliffs",
+  "terralith:glacial_chasm",
+  "terralith:haze_mountain",
+  "terralith:rocky_mountains",
+  "terralith:scarlet_mountains",
+  "terralith:windswept_spires",
+  "terralith:yosemite_cliffs"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:goat",
+   "weight": 5,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

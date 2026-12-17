@@ -1,3 +1,4 @@
+// ignored: true
 // AvgustovStory 1.4.0 (02.12.2026, user: "Скрипт: в Лабиринте"): the Invoker waits at the top of every Labyrinth tower.
 // Illager Invasion v21.1.6 puts its Invoker only in Woodland Mansion stair rooms (data marker "invoker" in
 // woodland_mansion/1x2_c_stairs / 1x2_d_stairs), and the pack's Sparse Structures makes mansions four times rarer: on the

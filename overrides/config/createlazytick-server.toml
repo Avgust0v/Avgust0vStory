@@ -78,6 +78,16 @@
 	# Default: 5
 	# Range: 2 ~ 20
 	belt_stalled_passenger_interval = 5
+	#Minimum dynamic funnel extraction interval in ticks, capped by the funnel's dynamic maximum.
+	#0 (default) follows Create's defaultExtractionTimer. Positive values set a custom minimum.
+	#Higher values can slow item transfer. Fixed mode is unaffected.
+	# Default: 0
+	# Range: > 0
+	funnel_delay_min = 0
+	#Ticks between failed pulls from known stationary inventories. 1 retries every tick.
+	# Default: 8
+	# Range: > 1
+	chute_failed_pull_retry_ticks = 8
 
 #Processing Blocks Settings
 [processing]
@@ -145,6 +155,10 @@
 	# Default: 500
 	# Range: > 1
 	spout_cache_max = 500
+	#Minimum ticks between blocked output retries in dynamic mode, subject to the dynamic delay cap. 1 adds no extra delay.
+	# Default: 1
+	# Range: > 1
+	saw_blocked_output_retry_min = 1
 
 #Crafter Settings
 [crafter]

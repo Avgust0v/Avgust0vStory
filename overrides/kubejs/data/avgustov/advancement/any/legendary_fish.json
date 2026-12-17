@@ -1,0 +1,14 @@
+{
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "#stardew_fishing:legendary_fish"
+     }
+    ]
+   }
+  }
+ }
+}

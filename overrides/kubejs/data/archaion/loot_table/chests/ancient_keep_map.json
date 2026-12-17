@@ -6,16 +6,23 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
-              }
+              "destination": "archaion:on_ancient_keep_maps",
+              "function": "minecraft:exploration_map",
+              "search_radius": 100,
+              "skip_existing_chunks": false,
+              "zoom": 4
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "misc.archaion.filled_map.ancient_keep"
+              },
+              "target": "item_name"
             }
-          ]
+          ],
+          "name": "minecraft:map"
         }
       ],
       "rolls": 1

@@ -1,0 +1,33 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:coniferous_forest",
+  "biomesoplenty:dead_forest",
+  "biomesoplenty:fir_clearing",
+  "biomesoplenty:forested_field",
+  "biomesoplenty:old_growth_dead_forest",
+  "biomesoplenty:redwood_forest",
+  "biomesoplenty:snowy_coniferous_forest",
+  "biomesoplenty:snowy_maple_woods",
+  "biomesoplenty:tundra",
+  "minecraft:old_growth_pine_taiga",
+  "minecraft:old_growth_spruce_taiga",
+  "minecraft:taiga",
+  "terralith:birch_taiga",
+  "terralith:forested_highlands",
+  "terralith:shield",
+  "terralith:shield_clearing",
+  "terralith:siberian_grove",
+  "terralith:siberian_taiga",
+  "terralith:snowy_maple_forest",
+  "terralith:yosemite_lowlands"
+ ],
+ "spawners": [
+  {
+   "type": "enderzoology:dire_wolf",
+   "weight": 10,
+   "minCount": 3,
+   "maxCount": 5
+  }
+ ]
+}

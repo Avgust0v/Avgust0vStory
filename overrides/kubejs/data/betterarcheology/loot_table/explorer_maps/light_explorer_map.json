@@ -6,13 +6,19 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:emerald",
+          "name": "minecraft:map",
           "functions": [
             {
-              "function": "minecraft:set_count",
-              "count": {
-                "min": 2,
-                "max": 4
+              "function": "minecraft:exploration_map",
+              "destination": "betterarcheology:on_light_explorer_map",
+              "decoration": "mansion",
+              "zoom": 4,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "filled_map.light"
               }
             }
           ]

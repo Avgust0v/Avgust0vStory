@@ -1,0 +1,14 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:cave/mantle_caves"
+ ],
+ "spawners": [
+  {
+   "type": "endermanoverhaul:cave_enderman",
+   "weight": 6,
+   "minCount": 1,
+   "maxCount": 1
+  }
+ ]
+}

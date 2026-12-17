@@ -1,0 +1,45 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:dryland",
+  "terralith:hot_shrubland"
+ ],
+ "spawners": [
+  {
+   "type": "naturalist:lion",
+   "weight": 4,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "naturalist:zebra",
+   "weight": 3,
+   "minCount": 2,
+   "maxCount": 5
+  },
+  {
+   "type": "naturalist:giraffe",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "naturalist:elephant",
+   "weight": 3,
+   "minCount": 1,
+   "maxCount": 3
+  },
+  {
+   "type": "naturalist:ostrich",
+   "weight": 12,
+   "minCount": 1,
+   "maxCount": 2
+  },
+  {
+   "type": "naturalist:rhino",
+   "weight": 1,
+   "minCount": 1,
+   "maxCount": 2
+  }
+ ]
+}

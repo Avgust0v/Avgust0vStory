@@ -1,0 +1,22 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:dryland",
+  "biomesoplenty:lush_desert",
+  "terralith:ancient_sands",
+  "terralith:desert_canyon",
+  "terralith:desert_oasis",
+  "terralith:desert_spires",
+  "terralith:hot_shrubland",
+  "terralith:lush_desert",
+  "terralith:sandstone_valley"
+ ],
+ "spawners": [
+  {
+   "type": "cataclysm:koboleton",
+   "weight": 12,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

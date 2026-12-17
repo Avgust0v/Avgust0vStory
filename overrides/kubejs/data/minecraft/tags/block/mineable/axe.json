@@ -24,6 +24,26 @@
     {
       "id": "torchmaster:megatorch",
       "required": false
+    },
+    {
+      "id": "createpropulsion:symmetric_wing",
+      "required": false
+    },
+    {
+      "id": "createpropulsion:symmetric_copycat_wing",
+      "required": false
+    },
+    {
+      "id": "createpropulsion:symmetric_copycat_wing_8",
+      "required": false
+    },
+    {
+      "id": "createpropulsion:symmetric_copycat_wing_12",
+      "required": false
+    },
+    {
+      "id": "createpropulsion:redstone_converter",
+      "required": false
     }
   ]
 }

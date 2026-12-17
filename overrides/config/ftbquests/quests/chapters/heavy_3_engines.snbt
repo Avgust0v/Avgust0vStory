@@ -1,0 +1,920 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "heavy_3_engines"
+	group: "305B9E00F351DF61"
+	icon: {
+		id: "tfmg:regular_engine"
+	}
+	id: "7147A40A3F66B219"
+	images: [
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "53078CDDFCD37E69"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: 0.0d
+			y: -3.2d
+		}
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "7475E4E7FBA00F40"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: 11.6d
+			y: -2.2d
+		}
+		{
+			alpha: 255
+			color: 16777215
+			height: 0.75d
+			id: "7B5CF7CAFF631DF0"
+			image: "avgustov:textures/questbook/decor/banner_plaque.png"
+			order: 0
+			rotation: 0.0d
+			text_inset: 14
+			text_on_image: true
+			text_shadow: true
+			width: 3.0d
+			x: 1.75d
+			y: 5.25d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3E5D19C0AB0F13B7"]
+			icon: {
+				id: "tfmg:spark_plug"
+			}
+			id: "4AFD199FCD1ADEA5"
+			rewards: [
+				{
+					id: "0B79AF50249F7703"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "258C56A65045873F"
+					item: {
+						count: 1
+						id: "tfmg:spark_plug"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7B2833A203DF18A9"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AFD199FCD1ADEA5", "7B3B79C13DB227E1", "22DEBD5AC32E1906"]
+			icon: {
+				id: "tfmg:simple_large_engine"
+			}
+			id: "00E212A329ACE98F"
+			rewards: [
+				{
+					id: "13968F9653B3AFDC"
+					type: "xp"
+					xp: 120
+				}
+				{
+					count: 4
+					id: "616DE7A199C26730"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3B3FCE616F89A589"
+					item: {
+						count: 1
+						id: "tfmg:simple_large_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -2.75d
+		}
+		{
+			dependencies: ["4AFD199FCD1ADEA5", "485F971FBE660B5F"]
+			id: "44C4E76611081329"
+			rewards: [
+				{
+					id: "04FD89497F05B054"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "65862643468CA00B"
+					item: {
+						count: 1
+						id: "tfmg:crankshaft"
+					}
+					type: "item"
+				}
+			]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AFD199FCD1ADEA5", "5C442A1AADB0D00A", "1E724DB529C96C9E"]
+			id: "6B9090B5E0CB4909"
+			rewards: [
+				{
+					id: "3B1866999C0CDB50"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "425B3211E7EE3C86"
+					item: {
+						count: 1
+						id: "tfmg:steel_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "413B834D5BDEADF1"
+					item: {
+						count: 1
+						id: "tfmg:steel_mechanism"
+					}
+					type: "item"
+				}
+				{
+					id: "3FC9F0BE84F9EE3B"
+					item: {
+						count: 1
+						id: "tfmg:steel_cogwheel"
+					}
+					type: "item"
+				}
+				{
+					id: "10EFB4F2D7F747A3"
+					item: {
+						count: 1
+						id: "tfmg:large_steel_cogwheel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.2d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4AFD199FCD1ADEA5"]
+			id: "38683E1F43346838"
+			optional: true
+			rewards: [
+				{
+					id: "12AFD33042F097F6"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 2L
+					id: "080B61BB81F80F8C"
+					item: {
+						count: 1
+						id: "tfmg:simple_engine_cylinder"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["44C4E76611081329"]
+			id: "565CBE5C27314304"
+			rewards: [
+				{
+					id: "44F94D29B7E7EBAD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "1B4F685C49D57A67"
+					item: {
+						count: 1
+						id: "tfmg:diesel_engine_cylinder"
+					}
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6B9090B5E0CB4909", "565CBE5C27314304", "7B3B79C13DB227E1"]
+			icon: {
+				id: "tfmg:regular_engine"
+			}
+			id: "043D961F6BA5DC8E"
+			rewards: [
+				{
+					id: "56D8C5B91F25D5D2"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "5D1D2466818A8A93"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7158FF187DE8FE27"
+					item: {
+						count: 1
+						id: "tfmg:regular_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["043D961F6BA5DC8E"]
+			icon: {
+				id: "create:empty_schematic"
+			}
+			id: "41EFD152DFC05743"
+			rewards: [
+				{
+					id: "59A5CC18413A681D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "4E95443EC2888938"
+					item: {
+						count: 1
+						id: "create:empty_schematic"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "69FA2EE0E1C8D310"
+					type: "checkmark"
+				}
+			]
+			x: 9.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["043D961F6BA5DC8E", "754A2BEB65158F3D"]
+			icon: {
+				id: "tfmg:generator"
+			}
+			id: "7EDC3817AC329DF8"
+			optional: true
+			rewards: [
+				{
+					id: "22F4ED36E88DCCDD"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "74481407356C5709"
+					item: {
+						count: 1
+						id: "tfmg:generator"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "676F708DE45F138C"
+					type: "checkmark"
+				}
+			]
+			x: 8.5d
+			y: 3.6d
+		}
+		{
+			dependencies: ["565CBE5C27314304"]
+			id: "1DA1B0BE54AC6138"
+			rewards: [
+				{
+					id: "6998693249C67F7B"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "4A78F74DA353283A"
+					item: {
+						count: 1
+						id: "tfmg:spark_plug"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "661AAECDA010E377"
+					item: {
+						count: 1
+						id: "tfmg:engine_cylinder"
+					}
+					type: "item"
+				}
+			]
+			x: 4.75d
+			y: -1.4d
+		}
+		{
+			dependencies: ["1DA1B0BE54AC6138", "744FE9E43D03313A"]
+			id: "1B20BF99434AD3F3"
+			optional: true
+			rewards: [
+				{
+					id: "00D9A8E309C0F233"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 2L
+					id: "435A8FA530A54E95"
+					item: {
+						count: 1
+						id: "tfmg:autogas_engine_cylinder"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -1.8d
+		}
+		{
+			dependencies: ["043D961F6BA5DC8E", "6AF8EFB02FE633F1"]
+			id: "2991541FA55E1284"
+			rewards: [
+				{
+					id: "7E165898CEDA92D8"
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "5A064C8C829A508A"
+					item: {
+						count: 1
+						id: "tfmg:oil_can"
+					}
+					type: "item"
+				}
+			]
+			x: 9.25d
+			y: 1.25d
+		}
+		{
+			dependencies: ["043D961F6BA5DC8E", "7D3924CA3CBB831F"]
+			id: "003BA117FD6896F1"
+			rewards: [
+				{
+					id: "105C794F492F67AB"
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "124405C2DA719F7C"
+					item: {
+						count: 1
+						id: "tfmg:cooling_fluid_bucket"
+					}
+					type: "item"
+				}
+				{
+					id: "6DA260550F410136"
+					item: {
+						count: 1
+						id: "tfmg:cooling_fluid_bottle"
+					}
+					type: "item"
+				}
+			]
+			x: 9.25d
+			y: -1.1d
+		}
+		{
+			dependencies: ["043D961F6BA5DC8E"]
+			id: "1A1BCF46F7E7F632"
+			optional: true
+			rewards: [
+				{
+					id: "4454251E9B3C8D4D"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "293978F3B6A3AAC6"
+					item: {
+						count: 1
+						id: "tfmg:turbo"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: -2.1d
+		}
+		{
+			dependencies: ["043D961F6BA5DC8E"]
+			id: "02A022861C93BC02"
+			optional: true
+			rewards: [
+				{
+					id: "6478FC13B24FF15F"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "338EDC43D25A6E0E"
+					item: {
+						count: 1
+						id: "tfmg:engine_gearbox"
+					}
+					type: "item"
+				}
+			]
+			x: 9.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6B9090B5E0CB4909", "485F971FBE660B5F", "744FE9E43D03313A"]
+			icon: {
+				id: "tfmg:turbine_engine"
+			}
+			id: "497B66254D2E5592"
+			rewards: [
+				{
+					id: "0B90342200FA1DB1"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "35D07AC0349AC97E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					id: "24F6D6FF4A8CF883"
+					item: {
+						count: 1
+						id: "tfmg:turbine_engine"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1CC20728109A25B2"
+					item: {
+						count: 1
+						id: "tfmg:turbine_blade"
+					}
+					type: "item"
+				}
+			]
+			x: 6.75d
+			y: 2.25d
+		}
+		{
+			dependencies: ["41EFD152DFC05743"]
+			id: "0BB099A5011323EA"
+			optional: true
+			rewards: [
+				{
+					id: "52C4A778FFD1BDA6"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "083087F97A026293"
+					item: {
+						count: 1
+						id: "tfmg:radial_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 11.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00E212A329ACE98F", "485F971FBE660B5F"]
+			id: "76C99C5E08D1EC6D"
+			rewards: [
+				{
+					id: "15F8F3BA52728A7E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "698B1EBE87243AD1"
+					item: {
+						count: 1
+						id: "tfmg:large_engine"
+					}
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -2.75d
+		}
+		{
+			dependencies: ["00E212A329ACE98F"]
+			id: "6AADEA1667F55E9F"
+			optional: true
+			rewards: [
+				{
+					id: "2CB31332E299F33F"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "596D162E0BF48B80"
+					item: {
+						count: 1
+						id: "tfmg:steel_flywheel"
+					}
+					type: "item"
+				}
+				{
+					id: "606F35D53117FA07"
+					item: {
+						count: 1
+						id: "tfmg:cast_iron_flywheel"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: -4.25d
+		}
+		{
+			dependencies: ["497B66254D2E5592", "76C99C5E08D1EC6D", "2991541FA55E1284"]
+			hide_dependency_lines: true
+			icon: {
+				id: "tfmg:large_engine"
+			}
+			id: "743119456065B02D"
+			rewards: [
+				{
+					id: "30EF2F5634BF5CD1"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "32A60F83E2A14789"
+					item: {
+						count: 1
+						id: "numismatics:crown"
+					}
+					team_reward: true
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					id: "0E8BB8789E23A557"
+					item: {
+						count: 1
+						id: "tfmg:large_engine"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "2BEBCCC90CDAD255"
+					type: "checkmark"
+				}
+			]
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AFD199FCD1ADEA5", "485F971FBE660B5F"]
+			id: "67D290E745DF814B"
+			optional: true
+			rewards: [
+				{
+					id: "1EBB311B56221102"
+					type: "xp"
+					xp: 30
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "44EDFEBFF12212E7"
+					item: {
+						count: 1
+						id: "tfmg:fire_extinguisher"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.25d
+		}
+		{
+			dependencies: ["6B9090B5E0CB4909"]
+			id: "5A86D0887E111DC8"
+			optional: true
+			rewards: [
+				{
+					id: "1C965AB8CDC7F46E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "6564AA50C6207D07"
+					item: {
+						count: 1
+						id: "tfmg:quad_potato_cannon"
+					}
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["5A86D0887E111DC8", "4664BA7269053B79", "4F8419F903508578"]
+			id: "5D73DCF68E35EF43"
+			optional: true
+			rewards: [
+				{
+					id: "68692E231896C2EC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "2D0DC461D5DE20BC"
+					item: {
+						count: 1
+						id: "tfmg:advanced_potato_cannon"
+					}
+					type: "item"
+				}
+			]
+			x: 4.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["485F971FBE660B5F", "7B3B79C13DB227E1"]
+			id: "4F8419F903508578"
+			optional: true
+			rewards: [
+				{
+					id: "3DC473AEB4DB66D6"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "34C0B54AF592D0F3"
+					item: {
+						count: 1
+						id: "tfmg:napalm_bucket"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5CBC8E28285E37D6"
+					item: {
+						count: 1
+						id: "tfmg:napalm_potato"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["1DA1B0BE54AC6138", "4664BA7269053B79", "7B3B79C13DB227E1"]
+			hide_dependency_lines: true
+			id: "0C418F8B9D1F62EB"
+			optional: true
+			rewards: [
+				{
+					id: "7FD9ED5D8B4B04C8"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "28872E2753A861D5"
+					item: {
+						count: 1
+						id: "tfmg:flamethrower"
+					}
+					type: "item"
+				}
+			]
+			x: 10.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["485F971FBE660B5F"]
+			id: "053C3A30EB53EF16"
+			optional: true
+			rewards: [
+				{
+					id: "2005B3E22A214B6C"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 2L
+					id: "3E29D6B68405918B"
+					item: {
+						count: 1
+						id: "tfmg:thermite_grenade"
+					}
+					type: "item"
+				}
+				{
+					id: "76D93598DD8DA40D"
+					item: {
+						count: 1
+						id: "tfmg:copper_grenade"
+					}
+					type: "item"
+				}
+			]
+			x: 8.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["6B9090B5E0CB4909"]
+			id: "204E8B3C64A0A45D"
+			optional: true
+			rewards: [
+				{
+					id: "0E293E1661ED4947"
+					type: "xp"
+					xp: 20
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 2L
+					id: "16F01EE136623AE3"
+					item: {
+						count: 1
+						id: "tfmg:pipe_bomb"
+					}
+					type: "item"
+				}
+			]
+			x: 6.25d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4664BA7269053B79", "1DA1B0BE54AC6138"]
+			hide_dependency_lines: true
+			id: "18F513530174DE92"
+			optional: true
+			rewards: [
+				{
+					id: "2BD501C810579F19"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "71D197F3D982941F"
+					item: {
+						count: 1
+						id: "tfmg:lithium_blade"
+					}
+					type: "item"
+				}
+				{
+					id: "3702C8AF1982F218"
+					item: {
+						count: 1
+						id: "tfmg:lithium_charge"
+					}
+					type: "item"
+				}
+			]
+			x: 12.25d
+			y: 5.25d
+		}
+	]
+	tags: ["grp_heavy"]
+}

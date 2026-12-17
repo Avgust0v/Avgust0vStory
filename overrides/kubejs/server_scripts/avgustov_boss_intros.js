@@ -1,3 +1,4 @@
+// ignored: true
 // AvgustovStory 1.1: boss introductions (IMPROVEMENT_PLAN B6).
 // The first time a player comes within 40 blocks of a boss, they see its name as a title card, hear a horn,
 // and read a line from Ratibor's chronicle (or a short warning) in chat. Once per player per boss type.
@@ -44,7 +45,7 @@ const AV_NO_TOKEN = { 'minecraft:wither': 1, 'minecraft:warden': 1, 'minecraft:e
 EntityEvents.death(function (e) {
   var ent = e.entity;
   var id = String(AV_EntityType.getKey(ent.getType()));
-  if (!AV_BOSSES[id] || AV_NO_TOKEN[id]) return;
+  if (!AV_BOSSES[id] || AV_NO_TOKEN[id] || ent.getTags().contains('avsq')) return; // not for bosses among raiders
   var s = e.server;
   var dim = String(ent.level.dimension);
   s.players.forEach(function (p) {
@@ -83,7 +84,7 @@ PlayerEvents.tick(function (e) {
     if (!pd.contains('av_boss_seen')) pd.put('av_boss_seen', new AV_CompoundTag());
     var seen = pd.getCompound('av_boss_seen');
     near.forEach(function (ent) {
-      if (!ent.isAlive()) return;
+      if (!ent.isAlive() || ent.getTags().contains('avsq')) return; // the raid introduces its own
       var id = String(ent.type);
       var b = AV_BOSSES[id];
       // 1.1-dev.11j: boss ladder from avgustov_bosses.js (AVBS, shared server-script scope)

@@ -1,0 +1,38 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:coniferous_forest",
+  "biomesoplenty:dead_forest",
+  "biomesoplenty:fir_clearing",
+  "biomesoplenty:forested_field",
+  "biomesoplenty:maple_woods",
+  "biomesoplenty:old_growth_dead_forest",
+  "biomesoplenty:old_growth_woodland",
+  "biomesoplenty:ominous_woods",
+  "biomesoplenty:rainforest",
+  "biomesoplenty:rocky_rainforest",
+  "biomesoplenty:tropics",
+  "minecraft:bamboo_jungle",
+  "minecraft:jungle",
+  "minecraft:old_growth_pine_taiga",
+  "minecraft:old_growth_spruce_taiga",
+  "minecraft:sparse_jungle",
+  "minecraft:taiga",
+  "minecraft:windswept_forest",
+  "terralith:amethyst_rainforest",
+  "terralith:forested_highlands",
+  "terralith:jungle_mountains",
+  "terralith:rocky_jungle",
+  "terralith:shield",
+  "terralith:shield_clearing",
+  "terralith:tropical_jungle"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:lobber_zombie",
+   "weight": 15,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "minecraft:grove",
+  "minecraft:snowy_taiga",
+  "terralith:alpine_grove",
+  "terralith:wintry_forest",
+  "terralith:wintry_lowlands"
+ ],
+ "spawners": [
+  {
+   "type": "enderzoology:dire_wolf",
+   "weight": 8,
+   "minCount": 3,
+   "maxCount": 5
+  }
+ ]
+}

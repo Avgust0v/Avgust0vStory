@@ -386,7 +386,7 @@ function avJournalPages(s, p) {
     '\nОчков: ' + pts + (next ? '\nДо сердца: ' + (next - pts) : '\nВсе сердца за блюда получены') +
     '\n\nБлюд: ' + tried + ' из ' + dishes + (avDebtText(st) ? '\n\n§5' + avDebtText(st) : '')));
   add(avLit('§lОчки§r\nНовое блюдо даёт:\n★ 1 — печь, костёр, 1–2 продукта\n★★ 2 — доска, 3–4 продукта\n★★★ 3 — котелок, машины Create, бочки, пиры\n\n' +
-    'Пир засчитывается всей гильдии в ' + AV_FEAST_RANGE + ' блоках.\n\nСердца: ' + AV_KD_MILESTONES.join(', ') + ' очков.'));
+    'Пир засчитывается всему клану в ' + AV_FEAST_RANGE + ' блоках.\n\nСердца: ' + AV_KD_MILESTONES.join(', ') + ' очков.'));
   var raw = String(st.getString('diet')), list = raw ? raw.split(',') : [], union = 0;
   list.forEach(function (g) { union |= parseInt(g) || 0; });
   var diet = '§lРацион§r\nПоследние ' + list.length + ' из ' + AV_DIET_LEN + ':\n';
@@ -433,7 +433,8 @@ function avJournalGive(s, p) {
 
 ServerEvents.commandRegistry(function (e) {
   var Commands = e.commands;
-  e.register(Commands.literal('hearts').executes(function (ctx) {
+  // each command has a Russian name beside the Latin one
+  ['hearts', 'сердца'].forEach(function (name) { e.register(Commands.literal(name).executes(function (ctx) {
     var p = ctx.source.player;
     if (!p) return 0;
     var s = ctx.source.server;
@@ -441,14 +442,14 @@ ServerEvents.commandRegistry(function (e) {
     var pts = st.getInt('pts'), h = avHearts(s, p), next = avNextMilestone(pts, avStages(s, p)), rank = avRankOf(avStages(s, p));
     var debt = avDebtText(avDebtInit(s, p));
     p.tell(Text.of('Сердец: ' + h + ' из ' + AV_HEARTS_MAX + ' · очков гурмана: ' + pts + (next ? ' · следующее сердце на ' + next : '') +
-      (rank ? ' · звание «' + rank.name + '»' : '') + (debt ? ' · ' + debt : '') + ' · подробно: /gourmet').gold());
+      (rank ? ' · звание «' + rank.name + '»' : '') + (debt ? ' · ' + debt : '') + ' · подробно: /гурман').gold());
     return 1;
-  }));
-  e.register(Commands.literal('gourmet').executes(function (ctx) {
+  })); });
+  ['gourmet', 'гурман'].forEach(function (name) { e.register(Commands.literal(name).executes(function (ctx) {
     var p = ctx.source.player;
     if (!p) return 0;
     var how = avJournalGive(ctx.source.server, p);
     p.tell(Text.of('Журнал гурмана ' + how + ' — он в инвентаре.').gold());
     return 1;
-  }));
+  })); });
 });

@@ -19,6 +19,10 @@
 // removeModifier overloads are ambiguous for KubeJS's Rhino.
 // Constants mirror config/legendarysurvivaloverhaul-common.toml.
 
+// 1.7.0: our mod AvgustovStory Tweaks does this itself (fix "lso_temperature", config/avgustov_tweaks.properties). This script is
+// the spare: it only works when the mod is missing or that fix is off or skipped, so the two never act together.
+var AV_TEMP_MOD = (function () { try { return Java.loadClass('avgustov.tweaks.Tweaks').active('lso_temperature') === true; } catch (err) { return false; } })();
+console.info('[avgustov] temperature fixes: ' + (AV_TEMP_MOD ? 'done by AvgustovStory Tweaks, the script is off' : 'done by the script'));
 var AV_TEMP_REACH = 3;          // half-size of the box around the player that must touch a ship
 var AV_TEMP_MAX = 20;           // cap for the whole correction
 var AV_TEMP_WET = 10;           // "Wetness Under Rain Increase" 7 + "Wetness Decrease" 3
@@ -171,7 +175,7 @@ function avTempWetUpdate(p) {
   return true;
 }
 
-ServerEvents.tick(function (e) {
+if (!AV_TEMP_MOD) ServerEvents.tick(function (e) {
   var s = e.server;
   var tick = s.tickCount;
   if (tick % 10 !== 3) return;

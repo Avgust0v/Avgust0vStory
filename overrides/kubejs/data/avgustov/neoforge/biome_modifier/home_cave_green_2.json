@@ -1,0 +1,26 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "terralith:cave/underground_jungle"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:zombie",
+   "weight": 70,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:skeleton",
+   "weight": 70,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "minecraft:cave_spider",
+   "weight": 60,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

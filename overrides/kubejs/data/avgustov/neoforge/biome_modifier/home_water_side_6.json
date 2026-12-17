@@ -1,0 +1,19 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:bog",
+  "biomesoplenty:marsh",
+  "biomesoplenty:moor",
+  "biomesoplenty:muskeg",
+  "biomesoplenty:wetland",
+  "terralith:ice_marsh"
+ ],
+ "spawners": [
+  {
+   "type": "crittersandcompanions:otter",
+   "weight": 1,
+   "minCount": 2,
+   "maxCount": 4
+  }
+ ]
+}

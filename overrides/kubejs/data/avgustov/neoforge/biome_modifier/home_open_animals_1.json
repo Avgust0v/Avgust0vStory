@@ -1,0 +1,23 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:cold_desert",
+  "biomesoplenty:dryland",
+  "biomesoplenty:rocky_shrubland",
+  "biomesoplenty:scrubland",
+  "biomesoplenty:shrubland",
+  "biomesoplenty:tundra",
+  "terralith:cold_shrubland",
+  "terralith:hot_shrubland",
+  "terralith:rocky_shrubland",
+  "terralith:steppe"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:rabbit",
+   "weight": 4,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

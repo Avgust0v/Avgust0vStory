@@ -8,7 +8,7 @@
 	}
 	id: "68EF7D52A167703E"
 	images: [ ]
-	order_index: 3
+	order_index: 2
 	quest_links: [ ]
 	quests: [
 		{
@@ -263,7 +263,7 @@
 					id: "22B8603DF99EAD72"
 					item: {
 						count: 1
-						id: "createpropulsion:wing"
+						id: "createpropulsion:copycat_wing"
 					}
 					type: "item"
 				}
@@ -313,7 +313,7 @@
 			y: -1.25d
 		}
 		{
-			dependencies: ["7AFB83E96F18CBFF"]
+			dependencies: ["7AFB83E96F18CBFF", "7EB137A15A34CA8A"]
 			id: "6DA4847976A3E673"
 			optional: true
 			rewards: [
@@ -399,7 +399,7 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["18BA14FB6E0B6508"]
+			dependencies: ["18BA14FB6E0B6508", "49C8E1C2CB9DF78F"]
 			id: "40890E25CD724252"
 			rewards: [
 				{
@@ -423,7 +423,7 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["074BFA88F1A824A2"]
+			dependencies: ["074BFA88F1A824A2", "49C8E1C2CB9DF78F"]
 			id: "7A094033F3F0C72C"
 			rewards: [
 				{
@@ -460,7 +460,7 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["7A094033F3F0C72C"]
+			dependencies: ["7A094033F3F0C72C", "09F002BF6428A02A"]
 			icon: {
 				id: "simulated:docking_connector"
 			}
@@ -534,7 +534,7 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["7ADE11575F89DF99"]
+			dependencies: ["7ADE11575F89DF99", "380479E50B4CB991"]
 			id: "7C493CEC1B4BA1D0"
 			rewards: [
 				{
@@ -566,7 +566,7 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["7ADE11575F89DF99"]
+			dependencies: ["7ADE11575F89DF99", "037B455A917C82D8"]
 			id: "2A5102659915C685"
 			optional: true
 			rewards: [
@@ -591,7 +591,7 @@
 			y: 3.75d
 		}
 		{
-			dependencies: ["7ADE11575F89DF99"]
+			dependencies: ["7ADE11575F89DF99", "09F002BF6428A02A"]
 			id: "4EF6A4D7C599283F"
 			optional: true
 			rewards: [
@@ -672,7 +672,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["6FD4BA8DC7693A80"]
+			dependencies: ["6FD4BA8DC7693A80", "534FF1B5D6814DCC"]
 			id: "5D5AA5F7B0B988AA"
 			optional: true
 			rewards: [
@@ -819,7 +819,7 @@
 			y: 6.25d
 		}
 		{
-			dependencies: ["513AF4CC98998836"]
+			dependencies: ["513AF4CC98998836", "49C8E1C2CB9DF78F"]
 			id: "2716D5A640A1855F"
 			rewards: [
 				{
@@ -844,7 +844,7 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["7ADE11575F89DF99"]
+			dependencies: ["7ADE11575F89DF99", "5C442A1AADB0D00A"]
 			id: "1E75DB116875FB8F"
 			optional: true
 			rewards: [
@@ -1085,7 +1085,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["6FD4BA8DC7693A80"]
+			dependencies: ["6FD4BA8DC7693A80", "09F002BF6428A02A"]
 			icon: {
 				id: "aeronautics:mounted_potato_cannon"
 			}
@@ -1321,7 +1321,7 @@
 					type: "item"
 				}
 				{
-					command: "/give {p} minecraft:writable_book[minecraft:custom_name='{\"text\":\"Страница летописи — Небо: от шара до джетпака\",\"color\":\"gold\",\"italic\":false}',minecraft:lore=['{\"text\":\"Запишите, что построила ваша гильдия в эту эпоху.\",\"color\":\"gray\",\"italic\":true}']] 1"
+					command: "/give {p} minecraft:writable_book[minecraft:custom_name='{\"text\":\"Страница летописи — Небо: от шара до джетпака\",\"color\":\"gold\",\"italic\":false}',minecraft:lore=['{\"text\":\"Запишите, что построил ваш клан в эту эпоху.\",\"color\":\"gray\",\"italic\":true}']] 1"
 					id: "41432B2A3BD473D2"
 					permission_level: 2
 					silent: true

@@ -1,0 +1,28 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:coniferous_forest",
+  "biomesoplenty:fir_clearing",
+  "minecraft:birch_forest",
+  "minecraft:cherry_grove",
+  "minecraft:forest",
+  "minecraft:old_growth_birch_forest",
+  "minecraft:old_growth_pine_taiga",
+  "minecraft:old_growth_spruce_taiga",
+  "minecraft:taiga",
+  "minecraft:windswept_forest",
+  "terralith:cloud_forest",
+  "terralith:sakura_valley",
+  "terralith:shield",
+  "terralith:shield_clearing",
+  "terralith:yosemite_lowlands"
+ ],
+ "spawners": [
+  {
+   "type": "ecologics:squirrel",
+   "weight": 8,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

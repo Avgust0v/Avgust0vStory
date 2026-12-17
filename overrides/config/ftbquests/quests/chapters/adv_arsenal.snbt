@@ -836,7 +836,7 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["61F51669057A5A69"]
+			dependencies: ["61F51669057A5A69", "4384678F160BB3BD", "15B86A6E44F88225"]
 			icon: {
 				id: "minecraft:gunpowder"
 			}
@@ -1930,7 +1930,7 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["10B7D2BF5BA572F7"]
+			dependencies: ["10B7D2BF5BA572F7", "4384678F160BB3BD"]
 			id: "20FC3401E61EA89B"
 			rewards: [
 				{
@@ -2028,31 +2028,6 @@
 				}
 			]
 			x: 4.0d
-			y: -2.5d
-		}
-		{
-			dependencies: ["10B7D2BF5BA572F7"]
-			id: "1594ED87597CB23C"
-			optional: true
-			rewards: [
-				{
-					id: "166FC29032A7A259"
-					type: "xp"
-					xp: 20
-				}
-			]
-			shape: "diamond"
-			tasks: [
-				{
-					id: "7ACCC9B8FAD986C4"
-					item: {
-						count: 1
-						id: "xpbook:xp_tome"
-					}
-					type: "item"
-				}
-			]
-			x: 0.0d
 			y: -2.5d
 		}
 		{
@@ -2676,6 +2651,37 @@
 			]
 			x: 16.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["49C8E1C2CB9DF78F", "10B7D2BF5BA572F7"]
+			id: "4AEBFB0A1E381054"
+			optional: true
+			rewards: [
+				{
+					id: "120E9B029E139A6E"
+					type: "xp"
+					xp: 40
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "1F8F83FC196C84C4"
+					item: {
+						count: 1
+						id: "create:potato_cannon"
+					}
+					type: "item"
+				}
+				{
+					advancement: "create:potato_cannon"
+					criterion: ""
+					id: "3219EEEF447F52A7"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: -1.75d
 		}
 	]
 	tags: ["grp_adv"]

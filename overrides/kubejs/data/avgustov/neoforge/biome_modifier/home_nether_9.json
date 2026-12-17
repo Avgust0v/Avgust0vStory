@@ -1,0 +1,16 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:visceral_heap",
+  "incendium:inverted_forest",
+  "incendium:weeping_valley"
+ ],
+ "spawners": [
+  {
+   "type": "netherdepthsupgrade:lava_pufferfish",
+   "weight": 10,
+   "minCount": 1,
+   "maxCount": 5
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:fungal_jungle"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:mooshroom",
+   "weight": 6,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "livingthings:shroomie",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 4
+  },
+  {
+   "type": "earthmobsmod:cluck_shroom",
+   "weight": 5,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

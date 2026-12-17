@@ -1,0 +1,25 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:scrubland",
+  "biomesoplenty:wasteland",
+  "biomesoplenty:wasteland_steppe",
+  "minecraft:badlands",
+  "minecraft:eroded_badlands",
+  "minecraft:wooded_badlands",
+  "terralith:bryce_canyon",
+  "terralith:hot_shrubland",
+  "terralith:painted_mountains",
+  "terralith:red_oasis",
+  "terralith:savanna_badlands",
+  "terralith:white_mesa"
+ ],
+ "spawners": [
+  {
+   "type": "earthmobsmod:lobber_husk",
+   "weight": 12,
+   "minCount": 2,
+   "maxCount": 3
+  }
+ ]
+}

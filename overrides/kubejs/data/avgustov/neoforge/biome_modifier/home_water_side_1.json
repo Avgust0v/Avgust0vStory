@@ -1,0 +1,16 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "biomesoplenty:bog",
+  "biomesoplenty:marsh",
+  "biomesoplenty:moor"
+ ],
+ "spawners": [
+  {
+   "type": "minecraft:frog",
+   "weight": 10,
+   "minCount": 2,
+   "maxCount": 5
+  }
+ ]
+}

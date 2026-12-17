@@ -1,0 +1,7 @@
+{
+ "type": "neoforge:remove_spawns",
+ "biomes": "biomesoplenty:auroral_garden",
+ "entity_types": [
+  "creeperoverhaul:snowy_creeper"
+ ]
+}

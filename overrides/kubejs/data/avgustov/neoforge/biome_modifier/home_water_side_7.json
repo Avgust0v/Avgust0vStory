@@ -1,0 +1,17 @@
+{
+ "type": "neoforge:add_spawns",
+ "biomes": [
+  "climaterivers:cold_river",
+  "climaterivers:lukewarm_river",
+  "climaterivers:warm_river",
+  "terralith:warm_river"
+ ],
+ "spawners": [
+  {
+   "type": "upgrade_aquatic:pike",
+   "weight": 20,
+   "minCount": 1,
+   "maxCount": 3
+  }
+ ]
+}

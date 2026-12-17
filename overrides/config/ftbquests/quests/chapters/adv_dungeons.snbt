@@ -161,37 +161,26 @@
 			progression_mode: "flexible"
 			rewards: [
 				{
-					id: "767CF25737A1B94C"
+					id: "2EBE2403F8294018"
 					type: "xp"
 					xp: 150
 				}
 				{
-					count: 2
-					id: "3AD240B6FFF5FC81"
+					count: 16
+					id: "3B8630A7D125BA1F"
 					item: {
 						count: 1
-						id: "minecraft:golden_apple"
+						id: "create:andesite_casing"
 					}
 					type: "item"
 				}
 				{
-					count: 8
-					id: "6D5719792E37D8BD"
+					count: 4
+					id: "263EF76068C28C18"
 					item: {
 						count: 1
-						id: "create:brass_casing"
+						id: "create:electron_tube"
 					}
-					team_reward: true
-					type: "item"
-				}
-				{
-					count: 2
-					id: "53CE2CC8A9B2A34C"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					team_reward: true
 					type: "item"
 				}
 			]

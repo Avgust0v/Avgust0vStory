@@ -1,3 +1,24 @@
 {
- "mns.releases": "Релизы на GitHub"
+ "mns.releases": "Релизы на GitHub",
+ "filled_map.mns.giant_skull_map": "Карта: гигантский череп",
+ "filled_map.mns.train_map": "Карта: поезд",
+ "filled_map.mns.copper_tower_map": "Карта: медная башня",
+ "filled_map.mns.small_arena_map": "Карта: малая арена",
+ "filled_map.mns.nether_tower_map": "Карта: башня Нижнего мира",
+ "filled_map.mns.large_arena_map": "Карта: большая арена",
+ "filled_map.mns.dragon_arena_map": "Карта: арена дракона",
+ "advancements.mns.root.title": "Moog's Nether Structures",
+ "advancements.mns.root.description": "Найдите одну из построек Нижнего мира",
+ "advancements.mns.arena.title": "Выход на арену",
+ "advancements.mns.arena.description": "Зайдите на малую, большую арену или арену дракона",
+ "advancements.mns.dragon_hoard.title": "Драконья заначка",
+ "advancements.mns.dragon_hoard.description": "Откройте лучший сундук на арене дракона",
+ "advancements.mns.hanging_spire.title": "Висим на волоске",
+ "advancements.mns.hanging_spire.description": "Найдите висячий шпиль под сводом пещеры",
+ "advancements.mns.giant_bones.title": "Костей не соберёшь",
+ "advancements.mns.giant_bones.description": "Найдите гигантский череп, гигантские рёбра или песчаный череп",
+ "advancements.mns.fungus_landmarks.title": "Дом или грибница?",
+ "advancements.mns.fungus_landmarks.description": "Посетите багровую усадьбу, багровую библиотеку, искажённую цитадель или искажённую башню",
+ "advancements.mns.nether_tour.title": "Адская экскурсия",
+ "advancements.mns.nether_tour.description": "Найдите арену, висячий шпиль, гигантский скелет, грибную постройку, башню Нижнего мира, медную башню и поезд"
 }

@@ -14,5 +14,7 @@
  "tooltip.create_aeronautics_throwable_rope_connector.mounted_rope_launcher.mounted_dismount": "Находясь в установке, нажмите %s, чтобы слезть",
  "tooltip.create_aeronautics_throwable_rope_connector.mounted_rope_launcher.mounted_fire": "Находясь в установке, нажмите %s, чтобы выстрелить",
  "tooltip.create_aeronautics_throwable_rope_connector.mounted_rope_launcher.mounted_release": "Находясь в установке, нажмите %s, чтобы отсоединить крепление и оставить якорь",
- "tooltip.create_aeronautics_throwable_rope_connector.mounted_rope_launcher.mounted_remove": "Находясь в установке, удерживайте %1$s и нажмите %2$s, чтобы отсоединить крепление и снять якорь"
+ "tooltip.create_aeronautics_throwable_rope_connector.mounted_rope_launcher.mounted_remove": "Находясь в установке, удерживайте %1$s и нажмите %2$s, чтобы отсоединить крепление и снять якорь",
+ "block.create_aeronautics_throwable_rope_connector.mounted_rope_launcher": "Стационарный канатомёт",
+ "item.create_aeronautics_throwable_rope_connector.throwable_rope_connector": "Метательный канат"
 }
