@@ -60,3 +60,15 @@ ServerEvents.recipes(event => {
   event.custom({ type: 'create:milling', ingredients: [{ item: 'minecraft:diorite' }], processing_time: 250,
     results: [{ id: 'minecraft:quartz', chance: 0.1 }] }).id('avgustov:milling/diorite_quartz')
 })
+
+// 1.7.2 (18.12, live server): the miner's table, the lumberjack's chopping block and the rancher's trough of the Living
+// Village had no recipe (the village placed them itself), so a player could not give these trades in a workshop of his
+// own. Same pattern as the village's own tables: two things on top, four planks below.
+ServerEvents.recipes(event => {
+  event.shaped('avgustov_village:miner_table', ['PT', 'WW', 'WW'], { P: '#minecraft:pickaxes', T: 'minecraft:torch', W: '#minecraft:planks' })
+    .id('avgustov:village/miner_table')
+  event.shaped('avgustov_village:chopping_block', ['AL', 'WW', 'WW'], { A: '#minecraft:axes', L: '#minecraft:logs', W: '#minecraft:planks' })
+    .id('avgustov:village/chopping_block')
+  event.shaped('avgustov_village:trough', ['HB', 'WW', 'WW'], { H: 'minecraft:hay_block', B: 'minecraft:bucket', W: '#minecraft:planks' })
+    .id('avgustov:village/trough')
+})

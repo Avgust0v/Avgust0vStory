@@ -114,7 +114,7 @@
 		" "
 		"§6Mods of the latest versions:§r nuclear reactors, storage terminals, glass casings, searchlights and headlights, coloured Create decor, two thousand Create: Food dishes."
 		" "
-		"§6Rules that changed:§r trains run only on fuel; hearts for food come at new thresholds (§e/gourmet§r); fantasy weapons are forged in three steps, from brass to netherite."
+		"§6Rules that changed:§r trains run only on fuel; hearts come from recent food, like in Valheim (§e/hearts§r); fantasy weapons are forged in three steps, from brass to netherite."
 	]
 	quest.2DE62F1ABB789DC9.title: "Predecessor Parcels"
 	quest.2DE62F1ABB789DC9.quest_desc: ["While someone is online, every 4 hours (online time only) a Predecessor hot-air balloon with cargo crashes 800-4000 blocks from one of you: the chat gives the coordinates, the cargo inside, the number of crates and who guards it; the map gets a \"Посылка Предтеч\" waypoint. The balloon appears when you get close: look for a deflated striped envelope and a signal smoke column. Marauders, tribe warriors, conjurers or bastion exiles guard the cargo under a captain, and the crates stay locked while the guard lives. The farther the balloon, the more crates in the basket: from one barrel up to three barrels and a Predecessor chest. Each player gets loot of their own. Every third balloon hangs in the sky (Y 190-240) with shooters in its basket: you need a ship or a balloon, but the cargo is richer. More in the World Events chapter."]
@@ -2875,17 +2875,17 @@
 	quest.07A441807671B4FA.quest_desc: [
 		"Every new dish gives gourmet points by how hard it is to make: ★ 1 point for a furnace, campfire or 1-2 ingredients; ★★ 2 for the cutting board or 3-4 ingredients; ★★★ 3 for the cooking pot, Create machines, kegs, the winery and feasts. A dish is food that restores at least two hunger shanks."
 		" "
-		"Everyone starts with 8 hearts. 10, 20, 45, 65, 100, 130, 175, 220, 275, 330, 405 and 470 points each add a heart, so the kitchen gives up to 20. Dishes with one name and different fillings (Create: Food) count as one. Stages bring kitchen ranks, from Kitchen Boy to Kitchen Legend, and coins. A Crystal Heart (9 fragments from mineshaft, buried treasure, jungle temple and bastion chests) gives one more heart on right click, up to 30 hearts in total."
+		"Hearts work like in Valheim. You always have 8, and each Crystal Heart adds one more for good, at most 4. The rest comes from the last three dishes you ate: ★ +2 hearts for 15 minutes, ★★ +3 for 20, ★★★ +4 for 30. In the second half of that time the hearts of a dish go one by one. The same dish refreshes its place; when all three are taken, a new dish takes the place of the weakest if that one is already fading or the new one is stronger. Three fine dishes give 20 hearts, 24 with the crystals. Time only runs while you are in the game."
 		" "
 		"Shared table: a serving taken from a feast counts for everyone in your guild within 16 blocks."
 		" "
-		"A death takes one heart, never below the starting 8. To win it back, collect as many points of different dishes as your last stage cost (dishes you know count too), or use a Crystal Heart."
+		"Gourmet points for new dishes no longer give hearts: each stage (10, 20, 45, 65, 100, 130, 175, 220, 275, 330, 405 and 470 points) makes food last 5% longer, all twelve 60% longer. Dishes with one name and different fillings (Create: Food) count as one. Stages still bring kitchen ranks, from Kitchen Boy to Kitchen Legend, and coins. A death wipes what you have eaten; the permanent hearts stay."
 		" "
 		"Diet: your last 10 meals and drinks count. There are five groups: meat, fish and eggs; vegetables and fruit; bread and grain; sweets; drinks. 3 groups give Haste for 10 minutes, 4 also Strength, all 5 also Resistance. 10 meals in a row from one group are \"monotonous\": Weakness. The same dish 8 times in a row is \"boring\": a short Hunger."
 		" "
-		"§e/hearts§r shows hearts and points. §e/gourmet§r gives the gourmet journal: your diet and the dishes you have not tried yet."
+		"§e/hearts§r shows hearts, the food in effect and points. §e/gourmet§r gives the gourmet journal: your diet and the dishes you have not tried yet."
 		" "
-		"Every land has its own cuisine: ocean structure chests hold fish dishes, cold ones hot soups, deserts and jungles fruit and sweets, the Nether and the End their own dishes, dungeons cheese, wine and Crystal Heart fragments. The first win over each boss gives fragments, over a big one a whole Crystal Heart."
+		"Every land has its own cuisine: ocean structure chests hold fish dishes, cold ones hot soups, deserts and jungles fruit and sweets, the Nether and the End their own dishes, dungeons cheese, wine and Crystal Heart fragments."
 	]
 	chapter.0FE0B49642FB6CD5.title: "&#90BE6DFarms and Lines&r"
 	chapter.0FE0B49642FB6CD5.chapter_subtitle: ["A good engineer does not chop trees — he builds what chops them."]
@@ -6474,11 +6474,11 @@
 	]
 	quest.0C37CB7F75B88657.title: "Crystal Heart"
 	quest.0C37CB7F75B88657.quest_desc: [
-		"One more heart, for good."
+		"One more heart, for good, but no more than four of them."
 		" "
 		"§6How it works:§r nine fragments make a Crystal Heart; right-click to use it. Fragments lie in chests of dungeons and distant structures; beyond 4000 blocks from the centre a whole heart turns up now and then."
 		" "
-		"§6Why:§r this health is not lost on death. The other hearts come from eating different dishes: command §e/gourmet§r."
+		"§6Why:§r this heart stays even when you are hungry or have died. A fifth Crystal Heart and more cannot be used. The other hearts come from food: command §e/hearts§r."
 	]
 	quest.4E6E0D2E8B0EEF0A.title: "Home and Workshop"
 	quest.4E6E0D2E8B0EEF0A.quest_desc: [
@@ -6858,9 +6858,13 @@
 	quest.240B575CF219C4BC.quest_desc: [
 		"With this board a village starts to live on its own: it repairs houses, builds new ones, hands out trades and hires guards. Put four parts together, 2 by 2, on the square by the bell or on an empty spot, and right-click."
 		" "
+		""
+		" "
 		"The first page shows how the village is doing and what it needs from you. The other pages are the icons on the left."
 		" "
-		"In a claim the villagers neither place nor break a single block. If they want to build there, a request appears on the board."
+		""
+		" "
+		"In your claim the village changes nothing without asking. A new building, the next stage or a repair — only through a request on the board."
 	]
 	quest.49513114BF308A21.title: "New Neighbours"
 	quest.49513114BF308A21.quest_desc: [
@@ -6893,5 +6897,43 @@
 		"The village never starts a castle by itself: the choice is yours. With 10 villagers and 4 buildings the page of orders opens the stockade, the manor and the watch keep. There is one castle for a village, so choose the place well."
 		" "
 		"The guards live in the castle. Without one the villagers hide at home during a raid; with one they go behind its walls."
+	]
+	quest.76B0279148053671.title: "Their Own in Your Claim"
+	quest.76B0279148053671.quest_desc: [
+		"The village's houses and workshops that ended up in your claim go on living: people sleep and work there, fields are sown, animals are bred in the pen."
+		" "
+		"Anything that changes blocks needs your permission: the next stage, a repair, a bigger pen. A request appears on the board, and a member of your team can answer it. A building has the button «Разрешить починку» (Allow repairs)."
+	]
+	quest.2FBC2F50FDD5AE33.title: "Clear the Way"
+	quest.2FBC2F50FDD5AE33.quest_desc: [
+		"Want a church where small houses stand? Pick the building and the place in «Постройки на заказ» (Built to order). If houses are in the way, the board lists everything first: what will be taken down, where the people will sleep and where the trade tables move."
+		" "
+		"After your «yes» the builders take it apart the next day, the material goes to the storehouse, and the building begins. Chests, signs, beds and the bell are never touched: the board simply won't offer such a place. Nothing is taken down in someone else's claim."
+	]
+	quest.52E2241461F11653.title: "A Proper Workshop"
+	quest.52E2241461F11653.quest_desc: [
+		"The workshops a village got from world generation are rebuilt by its own plans, so they hold everything the trade needs."
+		" "
+		"If there is not enough room, the board shows the request «Перестроить по-нашему» (Rebuild our way). Accept it in one of two ways: on the same spot, taking down the neighbours, or on a new spot, and the old building is taken apart only after a second «yes». Until you answer, the workshop works in the old building."
+	]
+	quest.140791ADE98E8B70.title: "A New Trade"
+	quest.140791ADE98E8B70.quest_desc: [
+		"The last farmer or builder died? The village finds a replacement by itself, within the same minute."
+		" "
+		"You can also change a trade by hand: on the board, page «Жители» (Villagers), everybody has the button «Сменить ремесло» (Change trade). If you have traded with that villager, the board asks first. «Вернуть к работе» (Back to work) gives the old trade back."
+	]
+	quest.4FE6E9E505024F2B.title: "A Well-Fed Village"
+	quest.4FE6E9E505024F2B.quest_desc: [
+		"The village feeds itself: farmers sow the fields, bring in the harvest and carry it to the nearest chest of the storehouse. Without a mill the grain becomes bread."
+		" "
+		"If people go hungry two days in a row, a new field is built before houses. The quickest help is food in the storehouse."
+	]
+	quest.79B8D8B6A7F550DB.title: "The Old Mine"
+	quest.79B8D8B6A7F550DB.quest_desc: ["The miner works the old mine: he makes the floors longer and goes deeper. The village never digs a new one by itself. If you want one, the board has the button «Новая шахта» (New mine), and it asks once more."]
+	quest.63C9363F280FCE90.title: "The Fair Merchant"
+	quest.63C9363F280FCE90.quest_desc: [
+		"On weekends, from Friday 18:00 to the end of Sunday Moscow time, a fair merchant comes to the village board. He stays while somebody is around."
+		" "
+		"He sells for coins what is hard to find: seeds and saplings, music discs, banner patterns, sherds, armour trim templates, turtle and sniffer eggs. The goods change every week. Coins come from marked enemies and the kitchen."
 	]
 }
