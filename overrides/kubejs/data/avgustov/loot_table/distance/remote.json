@@ -118,7 +118,7 @@
         {
           "type": "minecraft:item",
           "name": "legendarysurvivaloverhaul:heart_container",
-          "weight": 2
+          "weight": 1
         },
         {
           "type": "minecraft:item",

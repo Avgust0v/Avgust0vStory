@@ -2875,7 +2875,7 @@
 	quest.07A441807671B4FA.quest_desc: [
 		"Every new dish gives gourmet points by how hard it is to make: ★ 1 point for a furnace, campfire or 1-2 ingredients; ★★ 2 for the cutting board or 3-4 ingredients; ★★★ 3 for the cooking pot, Create machines, kegs, the winery and feasts. A dish is food that restores at least two hunger shanks."
 		" "
-		"Hearts work like in Valheim. You always have 8, and each Crystal Heart adds one more for good, at most 4. The rest comes from the last three dishes you ate: ★ +2 hearts for 15 minutes, ★★ +3 for 20, ★★★ +4 for 30. In the second half of that time the hearts of a dish go one by one. The same dish refreshes its place; when all three are taken, a new dish takes the place of the weakest if that one is already fading or the new one is stronger. Three fine dishes give 20 hearts, 24 with the crystals. Time only runs while you are in the game."
+		"Hearts work like in Valheim. You always have 8, and each Crystal Heart adds one more for good, at most 8. The rest comes from the last three dishes you ate: ★ +2 hearts for 15 minutes, ★★ +3 for 20, ★★★ +4 for 30. In the second half of that time the hearts of a dish go one by one. The same dish refreshes its place; when all three are taken, a new dish takes the place of the weakest if that one is already fading or the new one is stronger. Three fine dishes give 20 hearts, 24 with the crystals. Time only runs while you are in the game."
 		" "
 		"Shared table: a serving taken from a feast counts for everyone in your guild within 16 blocks."
 		" "
@@ -6936,4 +6936,36 @@
 		" "
 		"He sells for coins what is hard to find: seeds and saplings, music discs, banner patterns, sherds, armour trim templates, turtle and sniffer eggs. The goods change every week. Coins come from marked enemies and the kitchen."
 	]
+	quest.28CC63E753A9507B.title: "A New Family"
+	quest.28CC63E753A9507B.quest_desc: [
+		"Villagers don't appear out of nowhere: families grow with children, and you bring new people from other villages."
+		" "
+		"But when the village lacks people — no one to marry, too few families, a vital trade left empty, the village dying out — an alert with the button «Позвать семью» (Call a family) appears on the Overview. It needs a free house for two and spare food. Whoever calls pays in emeralds, more each time. The newcomers fill exactly the need they were called for."
+	]
+	quest.7EEBDE68E395E148.title: "A Home for a Family"
+	quest.7EEBDE68E395E148.quest_desc: [
+		"Houses come in four sizes: small, medium, a large two-storey one and a house for two families. From the second stage a house has at least two beds, a common room and a bedroom behind a wall."
+		" "
+		"Couples living apart are moved in together first, and children live with their parents. Couples without a home of their own have no children: the villager's page says why."
+	]
+	quest.68B8C7F6BA443C7F.title: "Master of the Trade"
+	quest.68B8C7F6BA443C7F.quest_desc: [
+		"A new villager and a grown-up child start as apprentices. By working they become journeymen, masters and senior masters, working faster and better. You can tell a master by their clothes."
+		" "
+		"A house is improved for the one who earned it, not for everyone at once. Villagers repair or throw away broken tools and take better ones as the village grows."
+	]
+	quest.7FF8C3C80B08E522.title: "A Tidy Storehouse"
+	quest.7FF8C3C80B08E522.quest_desc: [
+		"Every workshop has its own storeroom, and the main storehouse keeps things in chests by kind. Offcuts from demolition — slabs, fences, stairs — are turned back into the source material."
+		" "
+		"The chest by the board is for players' offerings. A porter carries everything from it to the storehouse overnight."
+	]
+	quest.36230453D6AD1EE0.title: "Clear Out the Old"
+	quest.36230453D6AD1EE0.quest_desc: [
+		"Any village building can be taken down, even an abandoned mine: pick it on the map or on the board. An old mine is closed with «Закрыть шахту» (Close the mine)."
+		" "
+		"Changed your mind? «Отменить снос» (Cancel demolition) asks once more. «Не строить здесь после сноса» (Don't build here afterwards) does not cancel: the building comes down and the village won't build on that spot again."
+	]
+	quest.6BD8E03EA54233A4.title: "The Face of the Village"
+	quest.6BD8E03EA54233A4.quest_desc: ["The square has its own places for the board, two chests and the bell, and later for the merchant's stall. If the square turned out ugly or was taken apart, the board has «Выложить заново» (Lay it out again): the villagers relay it to plan."]
 }

@@ -1122,6 +1122,209 @@
 			x: -3.75d
 			y: 5.5d
 		}
+		{
+			dependencies: ["49513114BF308A21"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:white_bed"
+			}
+			id: "28CC63E753A9507B"
+			optional: true
+			rewards: [
+				{
+					id: "0C702DE0E29F3267"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 8
+					id: "0D399C9F6555FD0B"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "6C9B23D93027B71F"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["49513114BF308A21"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:oak_door"
+			}
+			id: "7EEBDE68E395E148"
+			optional: true
+			rewards: [
+				{
+					id: "11726DFEF54B206C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 2
+					id: "41AF5E12F3DC1C04"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "2216807C49CAAB0A"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["49513114BF308A21"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:smithing_table"
+			}
+			id: "68B8C7F6BA443C7F"
+			optional: true
+			rewards: [
+				{
+					id: "7253B8761C9E2C63"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 2
+					id: "24099EF8B940E906"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "092E4C86D617C0F9"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["49513114BF308A21"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:barrel"
+			}
+			id: "7FF8C3C80B08E522"
+			optional: true
+			rewards: [
+				{
+					id: "1520822531673AF2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 2
+					id: "399BB649DE223CEE"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7BB951B7F0968DA7"
+					type: "checkmark"
+				}
+			]
+			x: -7.5d
+			y: 1.75d
+		}
+		{
+			dependencies: ["1410C6490451FAE9"]
+			icon: {
+				id: "minecraft:tnt"
+			}
+			id: "36230453D6AD1EE0"
+			optional: true
+			rewards: [
+				{
+					id: "5BC4AAF999B98684"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 2
+					id: "63F6B0323BBA2252"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "42B9956A65C40E01"
+					type: "checkmark"
+				}
+			]
+			x: -7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["49513114BF308A21"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:bell"
+			}
+			id: "6BD8E03EA54233A4"
+			optional: true
+			rewards: [
+				{
+					id: "76B8E420AA6FF08D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 2
+					id: "5C6C4703C9A58787"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "7B2EE12C49894124"
+					type: "checkmark"
+				}
+			]
+			x: -7.5d
+			y: 4.25d
+		}
 	]
 	tags: ["grp_settle"]
 }

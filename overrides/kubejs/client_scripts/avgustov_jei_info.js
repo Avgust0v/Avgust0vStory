@@ -83,7 +83,7 @@ RecipeViewerEvents.addInformation('item', function (e) {
     'Тратятся в «Лавке артели» и в торговле между кланами (торговый автомат Numismatics).'
   ]);
   info(['legendarysurvivaloverhaul:heart_container'], [
-    'ПКМ: +1 сердце навсегда, максимум 30.',
+    'ПКМ: +1 сердце навсегда, не больше 8.',
     'Сердца также дают новые блюда: чем сложнее блюдо, тем больше очков гурмана (/hearts — прогресс, /gourmet — журнал гурмана). Сердце, потерянное при смерти, возвращается новыми или уже знакомыми блюдами.'
   ]);
   // 1.7.2 (18.12.2026): the Living Village blocks had no page; players asked on the live server how to give a trade or

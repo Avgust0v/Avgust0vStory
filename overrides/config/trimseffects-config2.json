@@ -47,7 +47,7 @@
     "shaper": ["luck"],
     "silence": ["health_boost"],
     "raiser": ["saturation"],
-    "host": ["glowing"],
+    "host": ["night_vision"],
     "flow": ["jump_boost"],
     "bolt": ["dolphins_grace"]
   },

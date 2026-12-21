@@ -82,7 +82,7 @@
         {
           "type": "minecraft:item",
           "name": "legendarysurvivaloverhaul:heart_fragment",
-          "weight": 8
+          "weight": 4
         },
         {
           "type": "minecraft:item",

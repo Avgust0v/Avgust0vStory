@@ -386,7 +386,7 @@
         {
           "type": "minecraft:item",
           "name": "legendarysurvivaloverhaul:heart_fragment",
-          "weight": 20,
+          "weight": 8,
           "functions": [
             {
               "function": "minecraft:set_count",

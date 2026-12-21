@@ -4,6 +4,7 @@
 // for Numismatics coins, so the coins from marked mobs and the kitchen have somewhere to go. No diamonds, no Mending,
 // nothing of a later era: only seeds, saplings, discs, patterns, sherds, trims and eggs.
 // - The boards come from the village mod (VillageApi.boards, Living Village 2.0). Without it nobody comes.
+// - 1.9.0: he comes only when the village has built his fair stall on the square (stall, sx/sy/sz); no stall, no merchant.
 // - He comes only when the chunk of the board is loaded (somebody is near), never loads a chunk himself, places no block.
 // - wandering_trader with the tag av_fair, NoAI (stands at his stall), invulnerable, DespawnDelay 0 (never leaves by himself);
 //   6 offers that change every week.
@@ -85,8 +86,10 @@ function avfrPass(s) {
     var here = avfrHere(lvl, b);
     if (!c.open) { here.forEach(function (m) { m.discard(); }); return; }
     if (here.length || st.getBoolean(key)) return;
-    var p = t.contains('fx') ? new AVFR_Pos(t.getInt('fx'), t.getInt('fy'), t.getInt('fz')) : avfrSpot(lvl, b);
-    if (!p) return;
+    // 1.9.0 (user, 21.12.2026: «торговец новый должен иметь своё место, пока его жители не построят, он не приходит»):
+    // he comes only to the stall the village built on its square (VillageApi.boards: stall = 1, sx sy sz = where he stands).
+    if (!t.getBoolean('stall') || !t.contains('sx')) return;
+    var p = new AVFR_Pos(t.getInt('sx'), t.getInt('sy'), t.getInt('sz'));
     avfrSummon(s, p, c.week); st.putBoolean(key, true);
     var name = t.getString('name') || 'деревня';
     s.runCommandSilent('tellraw @a ' + JSON.stringify(['', { text: '⚖ ', color: 'gold' }, { text: AVFR_NAME, color: 'yellow' },
