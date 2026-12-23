@@ -111,7 +111,6 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["6A69EC405671CD11"]
 			icon: {
 				id: "minecraft:redstone"
 			}
@@ -153,7 +152,6 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["6A69EC405671CD11"]
 			icon: {
 				id: "minecraft:red_bed"
 			}
@@ -195,7 +193,6 @@
 			y: 4.25d
 		}
 		{
-			dependencies: ["6A69EC405671CD11"]
 			icon: {
 				id: "minecraft:wheat"
 			}
@@ -237,7 +234,6 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["6A69EC405671CD11"]
 			icon: {
 				id: "minecraft:experience_bottle"
 			}
@@ -279,7 +275,6 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["6A69EC405671CD11"]
 			icon: {
 				id: "minecraft:slime_ball"
 			}
@@ -377,7 +372,6 @@
 			y: 11.25d
 		}
 		{
-			dependencies: ["5139EF5654A7026F"]
 			icon: {
 				id: "minecraft:shield"
 			}
@@ -1093,7 +1087,6 @@
 			y: 23.5d
 		}
 		{
-			dependencies: ["01A3509BD58419A4"]
 			icon: {
 				id: "minecraft:iron_sword"
 			}
@@ -1344,7 +1337,6 @@
 			y: 28.0d
 		}
 		{
-			dependencies: ["653B0E2B7884A186"]
 			icon: {
 				id: "minecraft:bundle"
 			}
@@ -1453,7 +1445,6 @@
 			y: 9.5d
 		}
 		{
-			dependencies: ["5139EF5654A7026F"]
 			icon: {
 				id: "avgustov_threat:clan_banner"
 			}

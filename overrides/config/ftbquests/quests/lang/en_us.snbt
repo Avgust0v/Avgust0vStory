@@ -7018,6 +7018,8 @@
 		"From 15 December to 10 January a decorated tree stands by the square. Right-click a present under it: once a day there is something for every player."
 		" "
 		"On a feast evening the villagers dance round it, and children throw snowballs. They may hit you too."
+		" "
+		"On the night of 1 January come by half past eleven, Moscow time. Ten minutes before midnight the whole village gathers round the tree: a countdown, fireworks and a present for everybody. Missed it? The present waits under the tree until 10 January."
 	]
 	quest.323140126C25FB73.title: "The Road Keeper"
 	quest.323140126C25FB73.quest_desc: [
@@ -7027,5 +7029,29 @@
 		"• What you have built, and what you have broken yourself, he leaves alone."
 		" "
 		"The keeper does not build new streets or bridges: you mark those on the map."
+	]
+	quest.3E345669BE1B2539.title: "A Big Workshop"
+	quest.3E345669BE1B2539.quest_desc: [
+		"A workshop of level III is seen from afar: another roof, walls of stone, a large yard. The village itself leaves it for last, when nothing urgent is left."
+		" "
+		"To hurry it, find the workshop on the board under «Дома» (Houses) and press «Улучшить первым» (Improve first). Short of materials? Put them into the storehouse."
+		" "
+		"Two such workshops open the agreement on factories."
+	]
+	quest.671F0E45872857B7.title: "The Agreement on Factories"
+	quest.671F0E45872857B7.quest_desc: [
+		"The town is ready to build of steel and concrete, but villagers cannot make steel. That is your job."
+		" "
+		"On the board open «Стройка» → «Заказать» (Building → Order) and find «Промышленный квартал» (Industrial quarter) below the castles. Press «Заключить» (Sign): the owner of the village signs it."
+		" "
+		"From then on the board tells how much steel, cement and how many lamps the next factory takes. Carry them with you and press «Сдать» (Hand in). The village pays with goods from the store, whatever it has too much of."
+	]
+	quest.6AEA032921DD0B8E.title: "The First Factory"
+	quest.6AEA032921DD0B8E.quest_desc: [
+		"Building starts when all the steel and all the cement are in the store. The lamps can come later."
+		" "
+		"The factory takes the place of the workshop: a base of concrete, posts of steel, walls of brick. The craftsman goes on working in it."
+		" "
+		"Lamps of TFMG shine only from a grid. Bring the wire yourself: without power there is one lantern inside."
 	]
 }

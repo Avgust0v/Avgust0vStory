@@ -91,7 +91,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3E5D19C0AB0F13B7", "27B4C24E5610E416"]
+			dependencies: ["27B4C24E5610E416", "60975C4024C61525"]
 			id: "0517763710403F2C"
 			rewards: [
 				{
@@ -252,7 +252,8 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["3E5D19C0AB0F13B7"]
+			dependencies: ["3E5D19C0AB0F13B7", "60975C4024C61525"]
+			dependency_requirement: "one_completed"
 			id: "1E724DB529C96C9E"
 			rewards: [
 				{

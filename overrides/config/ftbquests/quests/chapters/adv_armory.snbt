@@ -111,7 +111,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["27A9A632D062727C"]
 			icon: {
 				id: "create_sa:copper_chestplate"
 			}
@@ -853,7 +852,6 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["27A9A632D062727C"]
 			icon: {
 				id: "immersive_armors:wooden_chestplate"
 			}
@@ -1473,7 +1471,6 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["27A9A632D062727C"]
 			icon: {
 				id: "magistuarmory:gambeson_chestplate"
 			}
@@ -2326,7 +2323,7 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["27A9A632D062727C", "0EB4F8AFE6A5B3D1"]
+			dependencies: ["0EB4F8AFE6A5B3D1"]
 			icon: {
 				id: "aquamirae:salvager_suit"
 			}
@@ -2503,7 +2500,6 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["27A9A632D062727C"]
 			icon: {
 				id: "minecraft:skeleton_skull"
 			}
@@ -2527,7 +2523,6 @@
 			y: -1.25d
 		}
 		{
-			dependencies: ["6870F8D32D22A6B4"]
 			icon: {
 				id: "mutantmonsters:mutant_skeleton_chestplate"
 			}
@@ -2580,7 +2575,7 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["6870F8D32D22A6B4", "2C8F1AF81F0DCA24"]
+			dependencies: ["2C8F1AF81F0DCA24"]
 			icon: {
 				id: "cataclysm:bone_reptile_chestplate"
 			}
@@ -2624,7 +2619,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["6870F8D32D22A6B4", "3EE25C32D1CB359C"]
+			dependencies: ["3EE25C32D1CB359C"]
 			hide_dependency_lines: true
 			icon: {
 				id: "legendary_monsters:mossy_chestplate"
@@ -2653,7 +2648,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["6870F8D32D22A6B4", "79AD95D4B5440CF7"]
+			dependencies: ["79AD95D4B5440CF7"]
 			hide_dependency_lines: true
 			icon: {
 				id: "block_factorys_bosses:dragon_bones_chestplate"
@@ -2707,7 +2702,7 @@
 			y: -3.75d
 		}
 		{
-			dependencies: ["6870F8D32D22A6B4", "0198B30433C0AD4D"]
+			dependencies: ["0198B30433C0AD4D"]
 			hide_dependency_lines: true
 			icon: {
 				id: "unusualend:warped_chestplate"
@@ -2752,7 +2747,6 @@
 			y: -1.25d
 		}
 		{
-			dependencies: ["6870F8D32D22A6B4"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mowziesmobs:sol_visage"
@@ -2781,7 +2775,6 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["6870F8D32D22A6B4"]
 			hide_dependency_lines: true
 			icon: {
 				id: "mowziesmobs:geomancer_robe"
@@ -2844,7 +2837,6 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["6870F8D32D22A6B4"]
 			icon: {
 				id: "mowziesmobs:wrought_helmet"
 			}
@@ -2872,7 +2864,6 @@
 			y: -1.25d
 		}
 		{
-			dependencies: ["6870F8D32D22A6B4"]
 			hide_dependency_lines: true
 			icon: {
 				id: "block_factorys_bosses:knight_chestplate"
@@ -2935,7 +2926,6 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["6870F8D32D22A6B4"]
 			icon: {
 				id: "livingthings:ancient_helmet"
 			}
@@ -2963,7 +2953,6 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["27A9A632D062727C"]
 			icon: {
 				id: "create:brass_ingot"
 			}

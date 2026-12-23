@@ -420,7 +420,8 @@
 			y: -3.75d
 		}
 		{
-			dependencies: ["2FB3669343F67A3E"]
+			dependencies: ["2FB3669343F67A3E", "2658DC25D6B3DA7D"]
+			dependency_requirement: "one_completed"
 			id: "0191994FE0A2F870"
 			progression_mode: "flexible"
 			rewards: [
@@ -755,7 +756,8 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "avgustov_village:plaque"
 			}
@@ -792,7 +794,8 @@
 			y: 4.25d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "avgustov_village:builder_table"
 			}
@@ -825,7 +828,8 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["1410C6490451FAE9"]
+			dependencies: ["1410C6490451FAE9", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "avgustov_village:elder_desk"
 			}
@@ -857,7 +861,8 @@
 			y: 4.25d
 		}
 		{
-			dependencies: ["1410C6490451FAE9"]
+			dependencies: ["1410C6490451FAE9", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "minecraft:chiseled_stone_bricks"
 			}
@@ -923,7 +928,8 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["1410C6490451FAE9"]
+			dependencies: ["1410C6490451FAE9", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "minecraft:iron_axe"
 			}
@@ -955,7 +961,8 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["1410C6490451FAE9"]
+			dependencies: ["1410C6490451FAE9", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "minecraft:smithing_table"
 			}
@@ -987,7 +994,8 @@
 			y: 4.25d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:lectern"
@@ -1021,7 +1029,8 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:wheat"
@@ -1055,7 +1064,8 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:iron_pickaxe"
@@ -1089,7 +1099,8 @@
 			y: 4.25d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "numismatics:cog"
@@ -1123,7 +1134,8 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:white_bed"
@@ -1157,7 +1169,8 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:oak_door"
@@ -1191,7 +1204,8 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:smithing_table"
@@ -1225,7 +1239,8 @@
 			y: 4.25d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:barrel"
@@ -1259,7 +1274,8 @@
 			y: 1.75d
 		}
 		{
-			dependencies: ["1410C6490451FAE9"]
+			dependencies: ["1410C6490451FAE9", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:tnt"
@@ -1293,7 +1309,8 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:bell"
@@ -1465,7 +1482,8 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["1410C6490451FAE9"]
+			dependencies: ["1410C6490451FAE9", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:cake"
@@ -1499,7 +1517,8 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["49513114BF308A21"]
+			dependencies: ["49513114BF308A21", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:spruce_sapling"
@@ -1533,7 +1552,8 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["178D5857EDF202BB"]
+			dependencies: ["178D5857EDF202BB", "240B575CF219C4BC"]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "avgustov_village:keeper_table"
 			}
@@ -1564,6 +1584,120 @@
 			]
 			x: -10.5d
 			y: 3.0d
+		}
+		{
+			dependencies: ["3C2591A0E683191B"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:smithing_table"
+			}
+			id: "3E345669BE1B2539"
+			optional: true
+			rewards: [
+				{
+					id: "1D0471A44A5CED05"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 3
+					id: "19E53A98A8A1700E"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "67D30F34FE681DFB"
+					type: "checkmark"
+				}
+			]
+			x: -10.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["3E345669BE1B2539"]
+			icon: {
+				id: "tfmg:steel_ingot"
+			}
+			id: "671F0E45872857B7"
+			optional: true
+			rewards: [
+				{
+					id: "5F370C31C9266214"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "2ECDFF87FFE7BB54"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					count: 32L
+					id: "62CA08396CF7610D"
+					item: {
+						count: 1
+						id: "tfmg:steel_ingot"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "387E2E92825D5FC1"
+					item: {
+						count: 1
+						id: "tfmg:cement"
+					}
+					type: "item"
+				}
+			]
+			x: -10.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["671F0E45872857B7"]
+			icon: {
+				id: "tfmg:steel_truss"
+			}
+			id: "6AEA032921DD0B8E"
+			optional: true
+			rewards: [
+				{
+					id: "55F32D6A9A68560C"
+					type: "xp"
+					xp: 250
+				}
+				{
+					count: 3
+					id: "60670D0A99EAFC5E"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "cog"
+			size: 1.5d
+			tasks: [
+				{
+					id: "5FFA18EEA7CC1DCD"
+					type: "checkmark"
+				}
+			]
+			x: -12.0d
+			y: 5.5d
 		}
 	]
 	tags: ["grp_settle"]

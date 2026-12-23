@@ -194,7 +194,7 @@
 			y: -1.25d
 		}
 		{
-			dependencies: ["2743BFBEE92E78B2"]
+			dependencies: ["5ACE0163F6203D78", "01265E4D3384E645"]
 			id: "491D07C0F0616BB7"
 			optional: true
 			rewards: [
@@ -629,7 +629,7 @@
 			y: -3.75d
 		}
 		{
-			dependencies: ["2743BFBEE92E78B2", "6E0A417E075574BC"]
+			dependencies: ["6E0A417E075574BC", "5ACE0163F6203D78", "01265E4D3384E645"]
 			id: "6960F9B7D764872A"
 			rewards: [
 				{
@@ -1086,7 +1086,7 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["2743BFBEE92E78B2"]
+			dependencies: ["5ACE0163F6203D78", "01265E4D3384E645"]
 			icon: {
 				id: "createfood:hamburger"
 			}

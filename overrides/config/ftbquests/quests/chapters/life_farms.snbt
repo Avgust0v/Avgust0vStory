@@ -44,7 +44,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["57DC511E55D14451", "6ECC7C838BBEE14E", "6E0A417E075574BC"]
+			dependencies: ["6ECC7C838BBEE14E", "6E0A417E075574BC"]
 			icon: {
 				id: "legendarysurvivaloverhaul:purified_water_bottle"
 			}
@@ -73,7 +73,7 @@
 			y: -3.75d
 		}
 		{
-			dependencies: ["57DC511E55D14451", "6ECC7C838BBEE14E"]
+			dependencies: ["6ECC7C838BBEE14E"]
 			icon: {
 				id: "create:mechanical_saw"
 			}
@@ -102,7 +102,7 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["57DC511E55D14451", "6ECC7C838BBEE14E"]
+			dependencies: ["6ECC7C838BBEE14E"]
 			icon: {
 				id: "create_mechanical_extruder:mechanical_extruder"
 			}
@@ -177,7 +177,7 @@
 			y: 3.75d
 		}
 		{
-			dependencies: ["57DC511E55D14451", "6ECC7C838BBEE14E"]
+			dependencies: ["6ECC7C838BBEE14E"]
 			icon: {
 				id: "create:mechanical_harvester"
 			}
@@ -214,7 +214,7 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["57DC511E55D14451", "6ECC7C838BBEE14E"]
+			dependencies: ["6ECC7C838BBEE14E"]
 			icon: {
 				id: "minecraft:dried_kelp_block"
 			}
@@ -243,7 +243,7 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["57DC511E55D14451", "6ECC7C838BBEE14E"]
+			dependencies: ["6ECC7C838BBEE14E"]
 			icon: {
 				id: "create_integrated_farming:chicken_roost"
 			}
@@ -317,7 +317,7 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["57DC511E55D14451", "0212EF427C731405"]
+			dependencies: ["0212EF427C731405"]
 			icon: {
 				id: "create:experience_nugget"
 			}
@@ -346,7 +346,7 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["57DC511E55D14451", "0212EF427C731405"]
+			dependencies: ["0212EF427C731405"]
 			icon: {
 				id: "minecraft:blaze_rod"
 			}
@@ -404,7 +404,7 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["57DC511E55D14451", "6596D173AF641EF6"]
+			dependencies: ["6596D173AF641EF6"]
 			icon: {
 				id: "create:hose_pulley"
 			}
@@ -468,7 +468,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["57DC511E55D14451"]
 			icon: {
 				id: "minecraft:iron_golem_spawn_egg"
 			}
@@ -492,7 +491,7 @@
 			y: -1.25d
 		}
 		{
-			dependencies: ["01265E4D3384E645", "57DC511E55D14451"]
+			dependencies: ["01265E4D3384E645"]
 			id: "5C2D893952034C06"
 			optional: true
 			rewards: [

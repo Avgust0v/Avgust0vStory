@@ -58,7 +58,8 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["3E5D19C0AB0F13B7"]
+			dependencies: ["3E5D19C0AB0F13B7", "60975C4024C61525"]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "tfmg:spark_plug"
 			}
@@ -91,7 +92,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4AFD199FCD1ADEA5", "7B3B79C13DB227E1", "22DEBD5AC32E1906"]
+			dependencies: ["7B3B79C13DB227E1", "22DEBD5AC32E1906", "60975C4024C61525"]
 			icon: {
 				id: "tfmg:simple_large_engine"
 			}
@@ -129,7 +130,7 @@
 			y: -2.75d
 		}
 		{
-			dependencies: ["4AFD199FCD1ADEA5", "485F971FBE660B5F"]
+			dependencies: ["485F971FBE660B5F", "60975C4024C61525"]
 			id: "44C4E76611081329"
 			rewards: [
 				{
@@ -152,7 +153,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4AFD199FCD1ADEA5", "5C442A1AADB0D00A", "1E724DB529C96C9E"]
+			dependencies: ["5C442A1AADB0D00A", "1E724DB529C96C9E", "60975C4024C61525"]
 			id: "6B9090B5E0CB4909"
 			rewards: [
 				{
@@ -200,7 +201,8 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["4AFD199FCD1ADEA5"]
+			dependencies: ["4AFD199FCD1ADEA5", "60975C4024C61525"]
+			dependency_requirement: "one_completed"
 			id: "38683E1F43346838"
 			optional: true
 			rewards: [
@@ -687,7 +689,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4AFD199FCD1ADEA5", "485F971FBE660B5F"]
+			dependencies: ["485F971FBE660B5F", "60975C4024C61525"]
 			id: "67D290E745DF814B"
 			optional: true
 			rewards: [

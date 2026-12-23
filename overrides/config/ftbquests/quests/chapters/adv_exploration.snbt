@@ -76,7 +76,6 @@
 			y: -2.5d
 		}
 		{
-			dependencies: ["05B4081B9721AB3B"]
 			id: "3584BC96C05B81A9"
 			rewards: [
 				{
@@ -190,7 +189,6 @@
 			y: -3.75d
 		}
 		{
-			dependencies: ["05B4081B9721AB3B"]
 			id: "0C9F9F01CFF640B2"
 			rewards: [
 				{
@@ -299,7 +297,6 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["05B4081B9721AB3B"]
 			icon: {
 				id: "minecraft:mossy_cobblestone"
 			}
@@ -348,7 +345,6 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["7E1F90B300B465D7"]
 			icon: {
 				id: "minecraft:trial_spawner"
 			}
@@ -443,7 +439,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["05B4081B9721AB3B"]
 			icon: {
 				id: "minecraft:obsidian"
 			}
@@ -655,7 +650,6 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["7E1F90B300B465D7"]
 			icon: {
 				id: "minecraft:sculk_shrieker"
 			}
@@ -723,7 +717,6 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["7E1F90B300B465D7"]
 			icon: {
 				id: "minecraft:prismarine_bricks"
 			}
@@ -773,7 +766,6 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["7E1F90B300B465D7"]
 			icon: {
 				id: "minecraft:dark_oak_log"
 			}
@@ -829,7 +821,6 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["05B4081B9721AB3B"]
 			id: "1EC1218CE11C10F0"
 			rewards: [
 				{
@@ -881,7 +872,6 @@
 			y: 3.75d
 		}
 		{
-			dependencies: ["05B4081B9721AB3B"]
 			icon: {
 				id: "minecraft:spyglass"
 			}
@@ -991,7 +981,6 @@
 			y: -1.25d
 		}
 		{
-			dependencies: ["05B4081B9721AB3B"]
 			icon: {
 				id: "minecraft:compass"
 			}
@@ -1143,7 +1132,8 @@
 			y: -5.0d
 		}
 		{
-			dependencies: ["2D1F7C5D0EA6A458"]
+			dependencies: ["2D1F7C5D0EA6A458", "0C9F9F01CFF640B2"]
+			dependency_requirement: "one_completed"
 			icon: {
 				id: "bountifulbaubles:obsidian_skull"
 			}
@@ -1233,7 +1223,6 @@
 			y: 2.5d
 		}
 		{
-			dependencies: ["7E1F90B300B465D7"]
 			icon: {
 				id: "potion_blending:potion_blending_stand"
 			}
@@ -1261,7 +1250,6 @@
 			y: 1.25d
 		}
 		{
-			dependencies: ["05B4081B9721AB3B"]
 			icon: {
 				id: "biomesoplenty:redwood_log"
 			}

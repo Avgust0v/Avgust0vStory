@@ -106,7 +106,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["5C3249390F8F02FB", "2C41FDB7641E97E8"]
+			dependencies: ["2C41FDB7641E97E8", "60975C4024C61525"]
 			id: "42285B4A71E6F6B4"
 			rewards: [
 				{
@@ -228,7 +228,8 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["5C3249390F8F02FB"]
+			dependencies: ["5C3249390F8F02FB", "60975C4024C61525"]
+			dependency_requirement: "one_completed"
 			id: "05FE6537FB0D1FE5"
 			rewards: [
 				{
@@ -276,7 +277,8 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["5C3249390F8F02FB"]
+			dependencies: ["5C3249390F8F02FB", "60975C4024C61525"]
+			dependency_requirement: "one_completed"
 			id: "5DA687A2019346FC"
 			rewards: [
 				{
@@ -677,7 +679,8 @@
 			y: -3.75d
 		}
 		{
-			dependencies: ["5C3249390F8F02FB"]
+			dependencies: ["5C3249390F8F02FB", "60975C4024C61525"]
+			dependency_requirement: "one_completed"
 			hide_dependency_lines: true
 			id: "40F225D9FBA9B6E4"
 			rewards: [
