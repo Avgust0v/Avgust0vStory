@@ -6858,13 +6858,11 @@
 	quest.240B575CF219C4BC.quest_desc: [
 		"With this board a village starts to live on its own: it repairs houses, builds new ones, hands out trades and hires guards. Put four parts together, 2 by 2, on the square by the bell or on an empty spot, and right-click."
 		" "
-		""
+		"«Обзор» (Overview) shows what is going on, what waits for your answer and what is missing. Below are the buttons: order a building, take one down, forbid building. The other pages are the icons on the left."
 		" "
-		"The first page shows how the village is doing and what it needs from you. The other pages are the icons on the left."
+		"From anywhere in your village §e/деревня доска§r opens the board."
 		" "
-		""
-		" "
-		"In your claim the village changes nothing without asking. A new building, the next stage or a repair — only through a request on the board."
+		"In your claim the village changes nothing without asking: a new building, the next level or a repair — only through a request on the board."
 	]
 	quest.49513114BF308A21.title: "New Neighbours"
 	quest.49513114BF308A21.quest_desc: [
@@ -6882,15 +6880,20 @@
 	]
 	quest.1410C6490451FAE9.title: "Built to Order"
 	quest.1410C6490451FAE9.quest_desc: [
-		"The village also builds what you ask for. Open «Постройки на заказ» (Built to order) on the board, pick a building and a place. The first ones are open almost at once, the lighthouse and the nether gate need six villagers, the station and the machine hall eight, the arena twelve."
+		"The village also builds what you ask for. On the board open «Стройка» → «Заказать» (Building → Order) and pick a building. Its ghost appears in front of you and follows your look."
+		"• arrow keys move the ghost by a block, PgUp and PgDn change the height;"
+		"• R turns it, Enter builds, Backspace puts it away;"
+		"• the line below says what will be taken down for it."
 		" "
-		"Villagers gather the materials themselves. To make it faster, put what is missing into the storehouse or the crate by the site. In the line of the site there is a button «Помочь руками» (Lend a hand): it shows where the blocks go."
+		"You can pick the place on the map too. Order as many as you like: the queue lets you change their order."
+		" "
+		"Villagers gather the materials themselves. To make it faster, put what is missing into the storehouse or press «Помочь руками» (Lend a hand) to see where the blocks go. The lighthouse and the nether gate need six villagers, the station and the machine hall eight, the arena twelve."
 	]
-	quest.3C2591A0E683191B.title: "A Big Village"
+	quest.3C2591A0E683191B.title: "A Town"
 	quest.3C2591A0E683191B.quest_desc: [
-		"Bring the village to 14 villagers and 6 new buildings: the first page of the board will call it a «Большая деревня» (big village). Houses of brick and stone appear, several crews and guard posts."
+		"Bring the village to 14 villagers and 6 new buildings: first a hamlet, then a village, then «Город» (a town). Houses of brick and stone appear, town houses along the main street, several crews and guard posts."
 		" "
-		"What slows it down is written there too: usually food, beds or safety."
+		"What slows it down is written on the board: usually food, beds or safety."
 	]
 	quest.4434F4123F5C6448.title: "The Castle"
 	quest.4434F4123F5C6448.quest_desc: [
@@ -6902,13 +6905,15 @@
 	quest.76B0279148053671.quest_desc: [
 		"The village's houses and workshops that ended up in your claim go on living: people sleep and work there, fields are sown, animals are bred in the pen."
 		" "
-		"Anything that changes blocks needs your permission: the next stage, a repair, a bigger pen. A request appears on the board, and a member of your team can answer it. A building has the button «Разрешить починку» (Allow repairs)."
+		"Anything that changes blocks needs your permission: the next level, a repair, a bigger pen. A request appears on the board, and a member of your team can answer it. A building has the button «Разрешить починку» (Allow repairs)."
 	]
 	quest.2FBC2F50FDD5AE33.title: "Clear the Way"
 	quest.2FBC2F50FDD5AE33.quest_desc: [
-		"Want a church where small houses stand? Pick the building and the place in «Постройки на заказ» (Built to order). If houses are in the way, the board lists everything first: what will be taken down, where the people will sleep and where the trade tables move."
+		"Want a church where small houses stand? Put its ghost right on them. The line below says what will be taken down, and the village finds other beds for the people. No need to confirm every house."
 		" "
-		"After your «yes» the builders take it apart the next day, the material goes to the storehouse, and the building begins. Chests, signs, beds and the bell are never touched: the board simply won't offer such a place. Nothing is taken down in someone else's claim."
+		"The builders take the old ones apart first, the material goes to the storehouse, then the building begins. An old mine works the same way: it gets filled in."
+		" "
+		"What you built is not touched without your consent, and nothing is taken down in someone else's claim."
 	]
 	quest.52E2241461F11653.title: "A Proper Workshop"
 	quest.52E2241461F11653.quest_desc: [
@@ -6944,7 +6949,7 @@
 	]
 	quest.7EEBDE68E395E148.title: "A Home for a Family"
 	quest.7EEBDE68E395E148.quest_desc: [
-		"Houses come in four sizes: small, medium, a large two-storey one and a house for two families. From the second stage a house has at least two beds, a common room and a bedroom behind a wall."
+		"Houses come in four sizes: small, medium, a large two-storey one and a house for two families. From the second level a house has at least two beds, a common room and a bedroom behind a wall."
 		" "
 		"Couples living apart are moved in together first, and children live with their parents. Couples without a home of their own have no children: the villager's page says why."
 	]
@@ -6962,10 +6967,65 @@
 	]
 	quest.36230453D6AD1EE0.title: "Clear Out the Old"
 	quest.36230453D6AD1EE0.quest_desc: [
-		"Any village building can be taken down, even an abandoned mine: pick it on the map or on the board. An old mine is closed with «Закрыть шахту» (Close the mine)."
+		"Any village building can be taken down, even a watchtower, a footbridge or a bench. Press «Снести» (Take down) on the Overview: the map opens. Click a building or draw a frame round several."
 		" "
-		"Changed your mind? «Отменить снос» (Cancel demolition) asks once more. «Не строить здесь после сноса» (Don't build here afterwards) does not cancel: the building comes down and the village won't build on that spot again."
+		"Abandoned mines are closed with «Закрыть все брошенные» (Close all abandoned): the entrances are filled in and you can build there again."
+		" "
+		"Changed your mind? «Отменить снос» (Cancel demolition). «Не строить здесь после сноса» (Don't build here afterwards) does not cancel: the building comes down and the village won't build on that spot again."
 	]
 	quest.6BD8E03EA54233A4.title: "The Face of the Village"
 	quest.6BD8E03EA54233A4.quest_desc: ["The square has its own places for the board, two chests and the bell, and later for the merchant's stall. If the square turned out ugly or was taken apart, the board has «Выложить заново» (Lay it out again): the villagers relay it to plan."]
+	quest.57E6F6405BC8B9B9.title: "The Town Plan"
+	quest.57E6F6405BC8B9B9.quest_desc: [
+		"Decide what goes where. On the board's map press «Зоны» (Zones), pick a kind and draw a frame: homes, workshops and stores, fields and pens, public buildings."
+		" "
+		"Every building looks for its place in its own zone first and goes into another only when there is no room elsewhere. What already stands stays. Your orders ignore zones."
+		" "
+		"To forbid building somewhere altogether, frame it with «Запретить стройку» (Forbid building)."
+	]
+	quest.178D5857EDF202BB.title: "Streets"
+	quest.178D5857EDF202BB.quest_desc: [
+		"The village itself builds the main street and the paths to doors. The other streets are yours, and all of them are listed on the board: «Стройка → Дороги» (Building → Roads)."
+		"• «Проложить улицу» (Lay a street): mark it with points on the map. The villagers pave it and build bridges and stairs."
+		"• «Поставить мост» (Build a bridge): click one bank, then the other."
+		"• Or make a path with a shovel: it joins the streets too."
+		" "
+		"A street you don't need can be removed there too, or dug up: the village forgets it."
+	]
+	quest.589577F55D452B32.title: "The Elder's Staff"
+	quest.589577F55D452B32.quest_desc: [
+		"The staff is made of two sticks, two gold nuggets and an emerald. With it there is no need to walk to the board: right-click the air and it opens from anywhere in your village."
+		"• Look at a house or a villager: their card appears above the hotbar."
+		"• Right-click a house to open the board on it, a villager to open their page."
+		"• While you are choosing a place, right-click the ground to move the ghost there."
+		" "
+		"A plain stick does the same, but it does not open the board in the air."
+	]
+	quest.7F1D39F893EADD68.title: "Village Rules"
+	quest.7F1D39F893EADD68.quest_desc: [
+		"The village does things you don't want? Open «Правила деревни» (Village rules) on the Overview: how many small things to place, how close to build, whether to improve houses on its own, what to pave with, whether houses get yards, whether to dig new mines."
+		" "
+		"Questions that need you are on the page «Ждут вашего ответа» (Waiting for your answer). You can turn down any proposal."
+	]
+	quest.1AF32313FE5E97B8.title: "Pillar of the Village"
+	quest.1AF32313FE5E97B8.quest_desc: [
+		"The village remembers who brought materials and placed blocks. Helping raises your title, from helper to pillar of the village, and with each new one a villager walks up to you with a present."
+		" "
+		"Friends of the village get a treat once a day. The names of those who helped are on the card of the house."
+	]
+	quest.588E98BC09F992D3.title: "The New Year Tree"
+	quest.588E98BC09F992D3.quest_desc: [
+		"From 15 December to 10 January a decorated tree stands by the square. Right-click a present under it: once a day there is something for every player."
+		" "
+		"On a feast evening the villagers dance round it, and children throw snowballs. They may hit you too."
+	]
+	quest.323140126C25FB73.title: "The Road Keeper"
+	quest.323140126C25FB73.quest_desc: [
+		"When the village has 13 adults and streets of its own or a bridge, one of the villagers takes up the trade of road keeper."
+		"• He walks the streets, mends holes, lamps, bridges and steps, and clears grass and snow off the road."
+		"• He takes stone and planks from the village storehouse. When there are none, the repair waits."
+		"• What you have built, and what you have broken yourself, he leaves alone."
+		" "
+		"The keeper does not build new streets or bridges: you mark those on the map."
+	]
 }

@@ -8,7 +8,7 @@
 //   surplus harvest (AVVL_KEEP stays with them for bread, sharing and sowing; Smarter Farmers does the field work itself),
 //   shepherds shear sheep within 16 blocks and bring the wool, fishermen fish where there is water within 14 blocks of
 //   their barrel, at most AVVL_FISH_DAY fish a day each. Loot chests (Lootr, loot tables) are left alone.
-// - The evening at the bell: one villager plays a tune of Immersive Melodies for a minute and a half, the others turn to the
+// - The evening at the bell (only where there is no board: a village with one has its own musicians, Music.java): one villager plays a tune of Immersive Melodies for a minute and a half, the others turn to the
 //   music and hop now and then. At dusk 3 of 5 carry a lantern home (LambDynamicLights makes it shine).
 // - Greetings: a short line over the head, once a day from each villager to each player, about the hour, the weather, the
 //   job and what the villager lacks.
@@ -278,6 +278,7 @@ function avvlWork(s, lvl, v, st, now) {
 }
 function avvlMeet(s, lvl, v, st, now, day) {
   avvlHold(v, null);
+  if (AVVL_Api && AVVL_Api.music(v)) return; // 1.10.0: the villages with a board have a band of their own
   var g = avvlMem(v, AVVL_MEM.MEETING_POINT); if (g == null) return;
   var bell = avvlXYZ(g.pos()), k = avvlKey(lvl, bell), d = Math.floor(day / 24000), B = AVVL_BAND[k], force = AVVL_FORCE.music === true;
   if (avvlDist(v, bell) > 9) return;

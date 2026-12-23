@@ -1,0 +1,21 @@
+{
+  "//": "Как программа обновления обходится с файлами сборки. Первое подходящее правило сверху; чего нет ни в одном — own.",
+  "//own": "файл сборки: всегда как в выпуске",
+  "//content": "содержимое сборки, которое игра сама переписывает (книга квестов): заменяется, когда его изменила сборка",
+  "//config": "настройка: изменения сборки вносятся, правки игрока остаются",
+  "//once": "личное: кладётся, только если файла нет",
+  "repo": "Avgust0v/Avgust0vStory",
+  "rules": [
+    ["config/ftbquests/quests/**", "content"],
+    ["config/avgustov_village/**", "content"],
+    ["config/submarine_hull.json", "content"],
+    ["config/sound_physics_remastered/sound_rates.properties", "content"],
+    ["config/particlerain/**", "content"],
+    ["config/fancymenu/assets/**", "content"],
+    ["config/iris.properties", "once"],
+    ["config/voicechat/**", "config"],
+    ["shaderpacks/*.txt", "once"],
+    ["config/**", "config"]
+  ],
+  "top": ["mods", "config", "kubejs", "data", "avgustov", "resourcepacks", "shaderpacks", "defaultconfigs", "CREDITS.txt", "Perenos-karty.bat"]
+}

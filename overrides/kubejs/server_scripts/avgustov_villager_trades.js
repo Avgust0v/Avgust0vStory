@@ -73,6 +73,7 @@ PlayerEvents.tick(function (e) {
     for (var i = 0; i < offers.size(); i++) { var o = avvtConvert(offers.get(i)); if (o != null) { offers.set(i, o); n++; } }
   } catch (err) { console.error('[villager-trades] open screen: ' + err); return; }
   if (n === 0) return;
-  p.closeContainer();
+  // closeContainer is not reachable from scripts on the live server (21.12: TypeError twice); try the known names, never fail
+  try { p.closeContainer(); } catch (e1) { try { p.doCloseContainer(); } catch (e2) { try { p.closeMenu(); } catch (e3) {} } }
   p.server.runCommandSilent('tellraw ' + p.username + ' ' + JSON.stringify({ text: 'Сделки жителя пересчитаны — откройте торговлю снова.', color: 'gray', italic: true }));
 });

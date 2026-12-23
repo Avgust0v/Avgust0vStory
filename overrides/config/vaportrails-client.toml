@@ -6,11 +6,11 @@
 	#Global cap on live Vapor Trails particles.
 	# Default: 2000
 	# Range: 100 ~ 8000
-	maxParticles = 2000
+	maxParticles = 400
 	#Cap on particles spawned per ship per tick.
 	# Default: 90
 	# Range: 5 ~ 400
-	perShipSpawnsPerTick = 90
+	perShipSpawnsPerTick = 30
 	#Share of a ship's per-tick particle budget reserved for propeller effects,
 	#so many-propeller ships don't starve wingtip/wake effects.
 	# Default: 0.6
@@ -29,7 +29,7 @@
 	#Frame rate the adaptive governor tries to protect.
 	# Default: 45
 	# Range: 15 ~ 240
-	targetFps = 45
+	targetFps = 60
 	#Simulate a shared airflow field so propeller slipstreams push
 	#nearby vapor, dust and foam around instead of every effect
 	#drifting independently. Turn off for the old static behaviour.
@@ -57,9 +57,9 @@
 	#Minimum rotation speed (Create RPM) for blade-tip vapor.
 	# Default: 64.0
 	# Range: 1.0 ~ 256.0
-	bladeTipMinRpm = 64.0
+	bladeTipMinRpm = 128.0
 	#Cone of faint air-swirl particles streaming behind the disc.
-	propWash = true
+	propWash = false
 	#Minimum rotation speed (Create RPM) for prop wash.
 	# Default: 32.0
 	# Range: 1.0 ~ 256.0
@@ -82,14 +82,14 @@
 	assumedBladeCount = 3
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
-	intensity = 1.0
+	intensity = 0.4
 
 [engineSmoke]
 	#Light grey smoke from running engine blocks; denser on startup.
-	enabled = true
+	enabled = false
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
-	intensity = 1.0
+	intensity = 0.5
 
 [hoverDust]
 	#Ground dust/debris kicked up under a low-flying or hovering ship.
@@ -100,7 +100,7 @@
 	maxHeight = 4.0
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
-	intensity = 1.0
+	intensity = 0.5
 
 [waterWake]
 	#V-shaped foam trail behind a hull moving through water.
@@ -111,7 +111,7 @@
 	minSpeed = 2.0
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
-	intensity = 1.0
+	intensity = 0.5
 
 [assembly]
 	#A burst of displaced air and ground dust when a structure tears
@@ -120,7 +120,7 @@
 	enabled = true
 	# Default: 1.0
 	# Range: 0.0 ~ 2.0
-	intensity = 1.0
+	intensity = 0.5
 	#How close you must be for an assembly to register (blocks).
 	#Ships appearing beyond this are streaming into view rather than
 	#being built, and would be too far away to see anyway.
@@ -144,7 +144,7 @@
 	#Draw disturbed air as ragged vapor when a ship flies into an
 	#existing wake. Turning this off leaves wakes invisible but still
 	#physically active.
-	reveal = true
+	reveal = false
 
 [shockCone]
 	#Condensation cone that forms around the hull at very high speed.

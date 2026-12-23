@@ -1,2 +1,5 @@
 # Веб-редактор конфигов выключен, пароль в файле генерируется сам
 overrides/config/resourceful-config-web.json
+# Список файлов для автообновления собирает сам выпуск (updater/build_list.js)
+updater/dist/
+overrides/updater/files.tsv

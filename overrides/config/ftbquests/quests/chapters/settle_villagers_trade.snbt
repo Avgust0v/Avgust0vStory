@@ -1119,7 +1119,7 @@
 					type: "checkmark"
 				}
 			]
-			x: -3.75d
+			x: -4.5d
 			y: 5.5d
 		}
 		{
@@ -1260,6 +1260,7 @@
 		}
 		{
 			dependencies: ["1410C6490451FAE9"]
+			hide_dependency_lines: true
 			icon: {
 				id: "minecraft:tnt"
 			}
@@ -1324,6 +1325,245 @@
 			]
 			x: -7.5d
 			y: 4.25d
+		}
+		{
+			dependencies: ["240B575CF219C4BC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "57E6F6405BC8B9B9"
+			optional: true
+			rewards: [
+				{
+					id: "42D40D5A849C26EB"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 2
+					id: "463FB7EDD8750491"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "676C3058A47447F3"
+					type: "checkmark"
+				}
+			]
+			x: -9.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["240B575CF219C4BC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:cobblestone"
+			}
+			id: "178D5857EDF202BB"
+			optional: true
+			rewards: [
+				{
+					id: "2C5DD24C62DCFF61"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 2
+					id: "72A0ECF5294E2DC7"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "18A142915064D686"
+					type: "checkmark"
+				}
+			]
+			x: -9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["240B575CF219C4BC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "avgustov_village:elder_staff"
+			}
+			id: "589577F55D452B32"
+			optional: true
+			rewards: [
+				{
+					id: "618CFCCA4C9758E0"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6FE3E58D4E1ABCF6"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "322D0CCCFB7F4074"
+					item: {
+						count: 1
+						id: "avgustov_village:elder_staff"
+					}
+					type: "item"
+				}
+			]
+			x: -9.0d
+			y: 4.25d
+		}
+		{
+			dependencies: ["240B575CF219C4BC"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7F1D39F893EADD68"
+			optional: true
+			rewards: [
+				{
+					id: "1057F24015B34AB2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7D25545EB4844C10"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "14BE394B24326E49"
+					type: "checkmark"
+				}
+			]
+			x: -6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1410C6490451FAE9"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:cake"
+			}
+			id: "1AF32313FE5E97B8"
+			optional: true
+			rewards: [
+				{
+					id: "7E9D464B3800022E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 6
+					id: "2FC780A1AD8544FC"
+					item: {
+						count: 1
+						id: "minecraft:emerald"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "396BFEB8D9DA3A37"
+					type: "checkmark"
+				}
+			]
+			x: -7.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["49513114BF308A21"]
+			hide_dependency_lines: true
+			icon: {
+				id: "minecraft:spruce_sapling"
+			}
+			id: "588E98BC09F992D3"
+			optional: true
+			rewards: [
+				{
+					id: "7026DFFBA91BA027"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 8
+					id: "26F050DD148C358B"
+					item: {
+						count: 1
+						id: "minecraft:cookie"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "0074EF4A0149AB7E"
+					type: "checkmark"
+				}
+			]
+			x: -9.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["178D5857EDF202BB"]
+			icon: {
+				id: "avgustov_village:keeper_table"
+			}
+			id: "323140126C25FB73"
+			optional: true
+			rewards: [
+				{
+					id: "7FAC1484BBD9DDB1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					count: 2
+					id: "316FA507DDC84875"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "5DC60BD06EA541DA"
+					type: "checkmark"
+				}
+			]
+			x: -10.5d
+			y: 3.0d
 		}
 	]
 	tags: ["grp_settle"]

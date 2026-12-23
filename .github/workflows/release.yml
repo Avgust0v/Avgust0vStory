@@ -33,8 +33,12 @@ jobs:
           fetch-depth: 0
           ref: ${{ inputs.tag || github.ref }}
 
-      - name: Build CurseForge zip
-        run: zip -r -9 -X "AvgustovStory-${TAG#v}.zip" manifest.json overrides
+      # Архив для лаунчера и список файлов для автообновления (updater/build_list.js, overrides/updater)
+      - name: Build zip and update list
+        run: |
+          node updater/build_list.js --tag "$TAG" --out dist --embed
+          zip -r -9 -X "AvgustovStory-${TAG#v}.zip" manifest.json overrides
+          node updater/build_list.js --tag "$TAG" --out dist --latest --zip "AvgustovStory-${TAG#v}.zip"
 
       - name: Publish release
         env:
@@ -44,6 +48,7 @@ jobs:
           else git tag -l --format='%(contents)' "$TAG" > release_notes.md; fi
           [ -s release_notes.md ] || echo "Сборка $TAG" > release_notes.md
           gh release create "$TAG" "AvgustovStory-${TAG#v}.zip" \
+            dist/latest.json dist/files.tsv dist/history.tsv dist/update.ps1 dist/updater.zip \
             --title "AvgustovStory ${TAG#v}" --notes-file release_notes.md
 
   notes:
