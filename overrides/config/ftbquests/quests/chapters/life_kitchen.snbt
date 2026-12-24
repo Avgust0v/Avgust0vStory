@@ -1245,6 +1245,131 @@
 			x: 10.0d
 			y: 6.25d
 		}
+		{
+			dependencies: ["602E6413F3BAF7D1"]
+			icon: {
+				id: "roulettecasino:roulette_table"
+			}
+			id: "2FA4E8549008D8D3"
+			optional: true
+			rewards: [
+				{
+					id: "01FFBF38ECC59F88"
+					type: "xp"
+					xp: 80
+				}
+				{
+					count: 2
+					id: "1437A4201F60CDDE"
+					item: {
+						count: 1
+						id: "numismatics:bevel"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "436002D53213DD0F"
+					item: {
+						count: 1
+						id: "roulettecasino:roulette_table"
+					}
+					type: "item"
+				}
+				{
+					id: "7959D19CDFCA0F93"
+					item: {
+						count: 1
+						id: "roulettecasino:slot_machine"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2FA4E8549008D8D3"]
+			icon: {
+				id: "roulettecasino:croupier_hiring_card"
+			}
+			id: "17BAE75661FACE88"
+			optional: true
+			rewards: [
+				{
+					id: "66D72ABA9C20E061"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "12C29F7A795FFEFB"
+					item: {
+						count: 1
+						id: "numismatics:cog"
+					}
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "0AC606253E64B850"
+					item: {
+						count: 1
+						id: "roulettecasino:croupier_hiring_card"
+					}
+					type: "item"
+				}
+				{
+					id: "14001F592E1E7946"
+					item: {
+						count: 1
+						id: "roulettecasino:poker_table"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 8.75d
+		}
+		{
+			dependencies: ["602E6413F3BAF7D1"]
+			icon: {
+				id: "basketball:basketball"
+			}
+			id: "4BE7D1A991D77292"
+			optional: true
+			rewards: [
+				{
+					id: "51715634D57657C8"
+					type: "xp"
+					xp: 60
+				}
+			]
+			shape: "diamond"
+			tasks: [
+				{
+					id: "063C430F78E981F7"
+					item: {
+						count: 1
+						id: "basketball:basketball"
+					}
+					type: "item"
+				}
+				{
+					id: "357F01F8D63CA2F7"
+					item: {
+						count: 1
+						id: "basketball:hoop"
+					}
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: 6.25d
+		}
 	]
 	tags: ["grp_life"]
 }

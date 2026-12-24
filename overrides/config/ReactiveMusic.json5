@@ -18,7 +18,13 @@
     "music.nerakyss",
     "music.sirok",
     "music.skor",
-    "music.yeti_intro"
+    "music.yeti_intro",
+    "airport_lounge",
+    "backbay_lounge",
+    "jazz_brunch",
+    "george_street_shuffle",
+    "cool_vibes",
+    "bossa_antigua"
   ],
   "hasForcedInitialVolume": true
 }

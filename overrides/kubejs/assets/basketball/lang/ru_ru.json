@@ -1,0 +1,20 @@
+{
+  "item_group.basketball.simple_basketball": "Баскетбол",
+  "block.basketball.hoop": "Баскетбольное кольцо",
+  "item.basketball.hoop": "Баскетбольное кольцо",
+  "item.basketball.basketball": "Баскетбольный мяч",
+  "item.basketball.basketball_shoes_boots": "Баскетбольные кроссовки",
+  "item.basketball.whistle_b": "Свисток",
+  "block.basketball.goalpost": "Стойка кольца",
+  "item.football.basketball": "Баскетбольный мяч",
+  "item_group.football.simple_basketball": "Баскетбол",
+  "item.football.whistle_b": "Свисток",
+  "block.football.hoop": "Баскетбольное кольцо",
+  "item.football.basketball_shoes_boots": "Баскетбольные кроссовки",
+  "block.football.goal_post": "Стойка кольца",
+  "subtitles.footballthrow2": "Мяч брошен",
+  "subtitles.footballcatch1": "Мяч пойман",
+  "subtitles.whistleblown": "Свисток",
+  "subtitles.ballbounce": "Мяч отскакивает",
+  "subtitles.basketballbounce": "Мяч отскакивает"
+}

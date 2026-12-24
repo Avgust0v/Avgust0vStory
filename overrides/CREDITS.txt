@@ -21,3 +21,6 @@ Fresh Patch - Rotten Creatures, FA+Spawn, Fresh Waystones; шейдер Photon.
 С 25.11.2026 (1.3.0) тоже по манифесту: Just Hammers, Camera Overhaul, Charta: Casino, Mine Chess, Traveler's Titles, VeinMiner,
 YUNG's Better Desert Temples, YUNG's Bridges, YUNG's Extras; ресурспаки RTF+, Fresh Patch - Variants and Ventures;
 шейдеры MakeUp - Ultra Fast, Mellow.
+MineVegas Casino 1.1.5 (по манифесту: 1732776 / 10174304) — byMehd — MIT с указанием автора — https://www.curseforge.com/minecraft/mc-mods/minevegas-casino — не изменён
+  Музыка колонки: Kevin MacLeod (incompetech.com), CC BY 4.0, список внутри мода (MUSIC-CREDITS.md)
+Simple Basketball 1.3.1 — Apache-2.0 — https://modrinth.com/mod/simple-basketball — не изменён

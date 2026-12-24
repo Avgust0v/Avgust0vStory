@@ -6999,7 +6999,7 @@
 		"• Right-click a house to open the board on it, a villager to open their page."
 		"• While you are choosing a place, right-click the ground to move the ghost there."
 		" "
-		"A plain stick does the same, but it does not open the board in the air."
+		"A plain stick opens nothing in the village any more: carry the staff."
 	]
 	quest.7F1D39F893EADD68.title: "Village Rules"
 	quest.7F1D39F893EADD68.quest_desc: [
@@ -7053,5 +7053,62 @@
 		"The factory takes the place of the workshop: a base of concrete, posts of steel, walls of brick. The craftsman goes on working in it."
 		" "
 		"Lamps of TFMG shine only from a grid. Bring the wire yourself: without power there is one lantern inside."
+	]
+	quest.4DF865B73C2DF48D.title: "The Big City"
+	quest.4DF865B73C2DF48D.quest_desc: [
+		"The fourth size of the village is taken by deeds. «Обзор» (Overview) shows what is there and what is missing:"
+		"• residents and buildings of its own;"
+		"• bosses beaten, each counts once, earlier victories too;"
+		"• the first factory;"
+		"• few old houses left by the square: the village replaces them with its own."
+		" "
+		"A big city puts up a town hall on the square. A size once taken is never lost."
+	]
+	quest.44BEB09BCAEAA9C2.title: "The Boss Hunt"
+	quest.44BEB09BCAEAA9C2.quest_desc: [
+		"The board has a tab «Охота» (Hunt): three bosses you are strong enough for, and which armour and food will help."
+		" "
+		"§6Scouting.§r In a day or two the cartographer finds the lair and brings a map to the store. It takes a cartographer and paper."
+		" "
+		"§6A crate for the way.§r Ask for it, and by morning the villagers pack food, potions and arrows, whatever the store has."
+		" "
+		"Come back with a victory, and the bell rings and there is a feast in the evening."
+	]
+	quest.1B11F49D839F1229.title: "The Casino"
+	quest.1B11F49D839F1229.quest_desc: [
+		"A casino does not appear by itself, you order it: the board, «Стройка» → «Заказать» (Building → Order)."
+		" "
+		"The villagers build the hall, the tables and machines are yours to place. A pattern on the floor marks the spots, the village puts nothing there. When the building goes up a level, your tables stay where they are."
+		" "
+		"In the evening villagers come and play among themselves. Step up to a table and they give way."
+	]
+	quest.2FA4E8549008D8D3.title: "Roulette and Slots"
+	quest.2FA4E8549008D8D3.quest_desc: [
+		"You stake ingots, diamonds, emeralds and their blocks, and winnings are paid in the same. You really can lose them."
+		"• §6Roulette§r: ten seconds to place bets, everybody can play at once."
+		"• §6Slot machine, fortune wheel, plinko§r: everyone for themselves."
+		"• §6Duck Derby§r: bet on a duck together with your friends."
+		" "
+		"Rules and recipes are in the Casino Guide: leather, paper and green wool."
+		" "
+		"§6Task:§r a roulette table and a slot machine."
+	]
+	quest.17BAE75661FACE88.title: "The Croupier"
+	quest.17BAE75661FACE88.quest_desc: [
+		"Blackjack, poker and baccarat need a croupier."
+		" "
+		"Make a Hiring Card: paper, two emerald blocks, two gold ingots, red and black dye. Right-click a grown villager with it, and he becomes a croupier. He stays in the village, and you get the badge that calls a croupier to the table."
+		" "
+		"Friends can sit down at the same table."
+		" "
+		"§6Task:§r a Hiring Card and a poker table."
+	]
+	quest.4BE7D1A991D77292.title: "Basketball"
+	quest.4BE7D1A991D77292.quest_desc: [
+		"Hang a hoop in the yard and call your friends."
+		" "
+		"§6The ball§r: leather, orange dye and a slimeball. §6The hoop§r: copper ingots, cobweb and string."
+		" "
+		"With a whistle and basketball shoes it becomes a real match."
 	]
 }
