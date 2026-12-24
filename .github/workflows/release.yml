@@ -40,6 +40,22 @@ jobs:
           zip -r -9 -X "AvgustovStory-${TAG#v}.zip" manifest.json overrides
           node updater/build_list.js --tag "$TAG" --out dist --latest --zip "AvgustovStory-${TAG#v}.zip"
 
+      # Списки для автообновления лежат в ветке updates (папка на выпуск), чтобы на странице выпуска были только архивы.
+      # Кладём и проверяем их до выпуска: указатель latest.json не должен вести в пустоту.
+      - name: Publish update lists
+        run: |
+          export GIT_INDEX_FILE="$RUNNER_TEMP/lists.idx"
+          P=$(git ls-remote origin refs/heads/updates | cut -f1)
+          if [ -n "$P" ]; then git fetch -q --depth=1 origin updates; git read-tree "$P"; else git read-tree --empty; fi
+          for f in files.tsv history.tsv; do
+            git update-index --add --cacheinfo "100644,$(git hash-object -w --no-filters "dist/$f"),$TAG/$f"
+          done
+          export GIT_AUTHOR_NAME=github-actions GIT_AUTHOR_EMAIL=41898282+github-actions[bot]@users.noreply.github.com
+          export GIT_COMMITTER_NAME=$GIT_AUTHOR_NAME GIT_COMMITTER_EMAIL=$GIT_AUTHOR_EMAIL
+          C=$(git commit-tree "$(git write-tree)" ${P:+-p "$P"} -m "Списки файлов $TAG")
+          git push -q origin "$C:refs/heads/updates"
+          node updater/build_list.js --tag "$TAG" --out dist --check
+
       - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
@@ -48,7 +64,7 @@ jobs:
           else git tag -l --format='%(contents)' "$TAG" > release_notes.md; fi
           [ -s release_notes.md ] || echo "Сборка $TAG" > release_notes.md
           gh release create "$TAG" "AvgustovStory-${TAG#v}.zip" \
-            dist/latest.json dist/files.tsv dist/history.tsv dist/update.ps1 dist/updater.zip \
+            dist/updater.zip dist/latest.json \
             --title "AvgustovStory ${TAG#v}" --notes-file release_notes.md
 
   notes:

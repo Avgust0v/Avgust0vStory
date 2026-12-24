@@ -1,7 +1,8 @@
 // Собирает список файлов выпуска для программы обновления. Только Node и curl, без пакетов.
 //   node build_list.js --pack <папка с manifest.json и overrides> --out <куда> [--tag v1.10.0] [--full <готовая папка игры>]
-//        [--zip <zip выпуска>] [--since v1.7.0] [--search <папка>;<папка>] [--own <адрес>] [--assets <адрес>]
+//        [--zip <zip выпуска>] [--since v1.7.0] [--search <папка>;<папка>] [--own <адрес>] [--assets <адрес>] [--lists <адрес>]
 //        [--embed]  положить список внутрь overrides/updater перед упаковкой zip;  --latest --zip <zip>  дописать указатель, когда zip готов
+//        [--check]  по адресам из latest.json лежит то же, что собрано
 //   node build_list.js --audit --pack ...    обновить cf_projects.json: какие авторы закрыли прямую раздачу
 // Выход: files.tsv (список), history.tsv (файлы прошлых выпусков), latest.json (указатель), update.ps1, updater.zip для тех, у кого сборка уже стоит.
 // Хэши модов CurseForge лежат в cf_files.json рядом: файл на CurseForge по номеру не меняется. Чего там нет — берётся из --full
@@ -13,6 +14,8 @@ const HERE = __dirname, PACK = path.resolve(arg('pack', path.join(HERE, '..'))),
 const RULES = JSON.parse(fs.readFileSync(path.join(HERE, 'rules.json'), 'utf8')), MAN = JSON.parse(fs.readFileSync(path.join(PACK, 'manifest.json'), 'utf8'));
 const TAG = arg('tag', 'v' + MAN.version), VER = TAG.replace(/^v/, ''), RAW = `https://raw.githubusercontent.com/${RULES.repo}/`, REL = `https://github.com/${RULES.repo}/releases/`;
 const OWN = arg('own', `${RAW}${TAG}/overrides/`), ASSETS = arg('assets', `${REL}download/${TAG}/`);
+// На странице выпуска лежат только архивы и latest.json. Списки — в ветке updates, программа — прямо в репозитории. Один --assets без --lists: всё рядом, так устроены проверки.
+const LISTS = arg('lists', arg('assets') ? null : `${RAW}updates/${TAG}/`);
 const CACHE = path.join(HERE, 'cf_files.json'), cf = fs.existsSync(CACHE) ? JSON.parse(fs.readFileSync(CACHE, 'utf8')) : {};
 const PROJ = path.join(HERE, 'cf_projects.json'), proj = fs.existsSync(PROJ) ? JSON.parse(fs.readFileSync(PROJ, 'utf8')) : {};
 const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'avg-list-')); process.on('exit', () => fs.rmSync(TMP, { recursive: true, force: true }));
@@ -87,7 +90,9 @@ function cfRow(f) { const k = cf[f.projectID + ':' + f.fileID], closed = proj[f.
 
 const MC = MAN.minecraft.version, NEO = MAN.minecraft.modLoaders.find(l => l.primary).id.replace('neoforge-', '');
 // указатель latest.json: программа читает его первым. Пишется ещё раз, когда готов zip выпуска: node build_list.js --latest --zip <файл>
-function pointer() { const ref = (n, f) => { const b = fs.readFileSync(f); return { url: ASSETS + encodeURIComponent(n), size: b.length, sha256: sha(b) }; }, zip = arg('zip'), o = { format: 1, version: VER, tag: TAG, minecraft: MC, neoforge: NEO, page: REL + 'tag/' + TAG }; for (const [k, n] of [['files', 'files.tsv'], ['history', 'history.tsv'], ['updater', 'update.ps1']]) o[k] = ref(n, path.join(OUT, n)); if (zip) o.zip = ref(path.basename(zip), zip); fs.writeFileSync(path.join(OUT, 'latest.json'), JSON.stringify(o, null, 1) + '\n'); }
+function pointer() { const ref = (n, f, at = ASSETS) => { const b = fs.readFileSync(f); return { url: at + encodeURIComponent(n), size: b.length, sha256: sha(b) }; }, zip = arg('zip'), o = { format: 1, version: VER, tag: TAG, minecraft: MC, neoforge: NEO, page: REL + 'tag/' + TAG }; for (const [k, n] of [['files', 'files.tsv'], ['history', 'history.tsv'], ['updater', 'update.ps1']]) o[k] = ref(n, path.join(OUT, n), !LISTS ? ASSETS : k === 'updater' ? OWN + 'updater/' : LISTS); if (zip) o.zip = ref(path.basename(zip), zip); fs.writeFileSync(path.join(OUT, 'latest.json'), JSON.stringify(o, null, 1) + '\n'); }
+// --check: по адресам из latest.json лежит то, что в нём записано (кроме zip: его кладут вместе с выпуском)
+if (arg('check')) { const o = JSON.parse(fs.readFileSync(path.join(OUT, 'latest.json'), 'utf8')), ks = ['files', 'history', 'updater']; for (let i = 0; ; i++) { const bad = ks.filter(k => { const r = spawnSync('curl', ['-sfL', '--max-time', '30', o[k].url], { maxBuffer: 1e8 }); return r.status || sha(r.stdout) !== o[k].sha256; }); if (!bad.length) break; if (i > 11) die('не лежит или другой: ' + bad.map(k => o[k].url).join(', ')); spawnSync(process.execPath, ['-e', 'setTimeout(()=>{},5000)']); } console.log('списки и программа на месте'); process.exit(0); }
 if (arg('latest')) { pointer(); console.log('latest.json готов'); process.exit(0); }
 
 resolve(MAN.files);
