@@ -12,6 +12,20 @@ var LUN_EC = Java.loadClass('dev.corgitaco.enhancedcelestials2core.EnhancedCeles
 var LUN_EntityType = Java.loadClass('net.minecraft.world.entity.EntityType');
 var LUN_CropBlock = Java.loadClass('net.minecraft.world.level.block.CropBlock');
 var lunKind = '', lunSurvivors = {}, lunBlueStart = {};
+// 1.11.1 (25.12.2026, user: blood moons more often): the mod keeps its calendar in the world, a year or two ahead, and new chances
+// do nothing until it is drawn again. Change this mark together with event_probability/*.json: the calendar is then redrawn once.
+var LUN_CALENDAR = '1.11.1 blood 30/5 super 72/2', lunDrawn = false;
+function lunRedraw(s) {
+  if (lunDrawn) return;
+  var pd = s.persistentData;
+  if (pd.contains('lun_calendar') && String(pd.getString('lun_calendar')) === LUN_CALENDAR) { lunDrawn = true; return; }
+  var o = LUN_EC.lunarForecastWorldData(s.overworld());
+  if (!o.isPresent()) return;
+  o.get().recomputeForecast();
+  pd.putString('lun_calendar', LUN_CALENDAR);
+  lunDrawn = true;
+  console.info('[lunar] calendar drawn anew: ' + LUN_CALENDAR);
+}
 
 function lunEventId(level) {
   try {
@@ -38,6 +52,7 @@ function lunInOverworld(p) { return String(p.level.dimension) === 'minecraft:ove
 ServerEvents.tick(function (e) {
   var s = e.server;
   if (s.tickCount % 100 !== 0) return;
+  try { lunRedraw(s); } catch (err) { lunDrawn = true; console.warn('[lunar] calendar: ' + err); }
   try {
     var id = lunEventId(s.overworld()), kind = lunKindOf(id);
     if (kind !== lunKind) {

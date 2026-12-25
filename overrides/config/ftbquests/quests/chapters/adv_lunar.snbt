@@ -1412,39 +1412,6 @@
 			y: 28.0d
 		}
 		{
-			dependencies: ["51629657189B620A"]
-			icon: {
-				id: "kubejs:guardian_token"
-			}
-			id: "7D63DDC33F64E181"
-			rewards: [
-				{
-					id: "0BBD1FC6DD0631FA"
-					type: "xp"
-					xp: 300
-				}
-				{
-					count: 3
-					id: "2B8FAD36162D2E9C"
-					item: {
-						count: 1
-						id: "numismatics:cog"
-					}
-					type: "item"
-				}
-			]
-			tasks: [
-				{
-					advancement: "avgustov:raid/avenger"
-					criterion: ""
-					id: "6454DCA781AE8BBD"
-					type: "advancement"
-				}
-			]
-			x: 0.5d
-			y: 9.5d
-		}
-		{
 			icon: {
 				id: "avgustov_threat:clan_banner"
 			}

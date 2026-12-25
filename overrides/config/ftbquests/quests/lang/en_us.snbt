@@ -5983,7 +5983,7 @@
 		" "
 		"Do not want to wait? Call a squad yourselves: at the clan banner, or by drinking an ominous bottle in your own claim. The higher its level, the more stars of threat."
 		" "
-		"Once you accept, the squad is at the base in a minute. There are three waves: the next one sets out when a quarter of the last is left, or after 4 minutes. The second brings an elite fighter who strengthens those around them. An avenger may come instead: a boss your clan has already beaten. The last wave is led by a leader, each squad has its own. When the leader falls, the rest waver."
+		"Once you accept, the squad is at the base in a minute. There are three waves: the next one sets out when a quarter of the last is left, or after 4 minutes. The second brings an elite fighter who strengthens those around them. The last wave is led by a leader, each squad has its own. The squad leaves villagers alone: it comes for you, the banner and the guards. When the leader falls, the rest waver."
 		" "
 		"Plans:"
 		"• §eAssault§r: three waves from one side."
@@ -6071,7 +6071,7 @@
 	quest.7BC4B6717604E921.quest_desc: [
 		"Repel a raid at threat ★★★★★."
 		" "
-		"Every repelled raid adds to your clan's renown, every lost one takes from it. The threat grows by a star for every two repelled raids: more enemies, a tougher leader, and allies from another warband come with the second wave. The rewards are the richest, too."
+		"Every repelled raid adds to your clan's renown, every lost one takes from it. The threat grows by a star for every two repelled raids: more enemies, a tougher leader, and help for the warband comes with the second wave. The rewards are the richest, too."
 	]
 	quest.58A3E63CFF47060A.title: "Cargo Taken"
 	quest.58A3E63CFF47060A.quest_desc: [
@@ -6758,13 +6758,11 @@
 	image.679D87C4150ACC95.title: "Boss Faces"
 	quest.7D63DDC33F64E181.title: "Old Scores"
 	quest.7D63DDC33F64E181.quest_desc: [
-		"Beat an avenger during a raid on your base."
+		"Beat three different guardians at the trial stone, ones you have already beaten in their lairs."
 		" "
-		"An avenger is a boss your clan has already beaten. It comes with the second wave instead of the elite fighter and hunts the one who beat it. None comes until you have repelled a raid. The next raid brings one for certain, if the clan has beaten at least one land boss of fitting strength; later about every second raid does, more often as your renown grows."
+		"Strong bosses do not come with raids: old enemies wait until you call them to the trial stone yourselves. Choose the time, gather the clan, build an arena and challenge them."
 		" "
-		"The challenge names it and its reward beforehand. It has nearly as much health as the warband leader, and old enemies grow with your era. Every 14 seconds it uses an attack of its element: the spot is marked on the ground, so leave the circle or jump over the wave. You cannot outrun it: left behind, it steps out of smoke next to you."
-		" "
-		"Each defender gets a guardian token and one more reward. It drops no loot of its own and does not count as beating the boss in its lair."
+		"Victories count from update 1.11.1. Whoever finished this quest earlier, for an avenger in a raid, keeps it."
 	]
 	quest.592DA63CF20B312E.title: "Bobbers"
 	quest.592DA63CF20B312E.quest_desc: [
