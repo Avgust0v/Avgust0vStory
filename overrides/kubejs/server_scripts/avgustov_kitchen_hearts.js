@@ -55,6 +55,10 @@ const AV_QUIET_TICKS = 100;                        // no healing for 5 s after d
 // Place time burnt per 4 exhaustion (one vanilla drumstick): 7.5 s. Sprinting (~8 drumsticks a minute in vanilla) makes the
 // food go about twice as fast, ordinary play with some running about 1.4 times (balance, ЕДА_2.0.md section 9).
 const AV_BURN_TICKS = 150;
+// 25.12.2026 (live server: «голод падает так долго, что у меня часто бывает только 1 вид еды съедено»): one dish filled the bar and
+// its saturation held it for 7–13 minutes, half the time of a place, so the other two places stayed empty. The saturation the
+// bar may keep now goes by the places filled (0..3): with a free place the bar falls at once, three different dishes hold it.
+const AV_SAT_CAP = [4, 4, 8, 20]; // model: 1.95 → 2.72 places filled on average, a tenth more food
 const AV_HUNGER_FLOOR = 3;                         // drumsticks with no food: no sprint (needs 7), no starving
 const AV_DRINK_ADD = 0.10, AV_SNACKS_PER_PLACE = 2, AV_FEAST_RANGE = 16;
 const AV_FEAST_TICKS = 36000, AV_FEAST_REGEN = 5;  // «Пир»: 30 minutes, 5% every 5 s (as veg ★★★)
@@ -424,6 +428,16 @@ function avHungerShow(player, a) {
     fd.setSaturation(Math.min(food, 20 * full / AV_SLOTS));
   } catch (x) {}
 }
+// Saturation above what the filled places hold is dropped; not a loss of the player's own doing, so nothing burns for it.
+function avSatCap(player, places) {
+  try {
+    if (player.isCreative() || player.isSpectator()) return;
+    var fd = player.getFoodData(), cap = AV_SAT_CAP[Math.min(AV_SLOTS, places)];
+    if (!(fd.getSaturationLevel() > cap)) return;
+    fd.setSaturation(cap);
+    avLive(player).fs = fd.getFoodLevel() + cap;
+  } catch (x) {}
+}
 // Speed of the sweet role: an attribute modifier, changed only when it changes.
 const AV_KH_Attr = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes');
 const AV_KH_AttrMod = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier');
@@ -462,6 +476,7 @@ function avSlotsTick(server, player) {
   a.forEach(function (sl) { sl.r -= 20 + burn; if (sl.r <= 0) gone.push(sl); });
   a = a.filter(function (sl) { return sl.r > 0; });
   if (a.length || gone.length) avSlotsSave(st, a);
+  avSatCap(player, a.length);
   var feast = fp ? fp.r : 0, feastEnd = false, fade0 = fp && avFading(fp);
   if (fp) { fp.r = Math.max(0, fp.r - 20); feast = fp.r; feastEnd = feast === 0; avFeastSave(st, fp); if (feastEnd) fp = null; }
   var lv = avLevels(a, fp);
@@ -713,7 +728,13 @@ NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingEntityUse
     // the picky pass of the backpack feeder (Tweaks 187): only a dish that a place (or the feast place) takes, even when
     // the player is hungry; if none does, Tweaks feeds in its normal pass. Without Tweaks there is no picky pass.
     if (!hand && avFeederPicky()) {
-      var ok = AV_MEDICINE[key] ? false : AV_KD_FEAST[key] ? avFeastEat(s, ent, key, String(it.getDescriptionId()), true).ok : avSlotEat(s, ent, key, String(it.getDescriptionId()), true).ok;
+      var ok = false;
+      if (AV_KD_FEAST[key]) ok = avFeastEat(s, ent, key, String(it.getDescriptionId()), true).ok;
+      else if (!AV_MEDICINE[key]) {
+        // with a free place the same dish once more waits for the normal pass: a new one further in the backpack goes first (25.12.2026)
+        var pr = avSlotEat(s, ent, key, String(it.getDescriptionId()), true);
+        ok = pr.ok && !(pr.why === 'refresh' && avSlots(avHeartState(s, ent)).length < AV_SLOTS);
+      }
       if (!ok) { e.setCanceled(true); return; }
     }
     // golden apples and the like: never refused; a wounded player eats always, by hand (23.12.2026)
@@ -889,7 +910,7 @@ function avJournalPages(s, p) {
     '§2Полноценный стол§r: три места, три разные группы — +1 ❤.'));
   add(avLit('§lПир§r\nЧетвёртое место, 30 мин: ❤ по звёздам, роль блюда, лечение 5% за 5 с. Снова — после половины срока.\n\n' +
     '§lНапитки§r\n+10% срока всем местам, одно запивание на блюдо.\n\n§lПерекусы§r\nягоды, печенье: +1–2 мин слабому месту, по 2 на место.'));
-  add(avLit('§lГолод§r\nПолоска голода обычная: еда её наполняет, на полной ест только раненый.\n\nБег, прыжки, бой и копание тратят полоску и сжигают срок мест.\n\n' +
+  add(avLit('§lГолод§r\nПолоска голода обычная: еда её наполняет. Пока место свободно, она падает быстро, и новое блюдо можно съесть даже на полной. Три разных блюда держат её долго.\n\nБег, бой и копание сжигают срок мест.\n\n' +
     '§lЛечение§r\nУкус лечит сразу, и в бою: ★ 2, ★★ 3, ★★★ 4 ❤, золотое яблоко 4. Без урона 5 с — ещё 5% за 12 с.'));
   var groups = {};
   Object.keys(AV_KD).forEach(function (k) {
@@ -953,7 +974,7 @@ ServerEvents.commandRegistry(function (e) {
     s.runCommandSilent('tellraw ' + p.username + ' ' + JSON.stringify(avFullTable(a)
       ? [{ text: 'Полноценный стол: ', color: 'gold' }, { text: 'есть, +1 ❤', color: 'green' }]
       : [{ text: 'Полноценный стол: ', color: 'gold' }, { text: 'нет · нужны три места с разными группами, ещё нет: ' + missing.join(', '), color: 'gray' }]));
-    p.tell(Text.of('Голод: полоска обычная, еда её наполняет, на полной ест только раненый. Бег, прыжки, бой и копание тратят полоску и сжигают срок мест, ' +
+    p.tell(Text.of('Голод: полоска обычная, еда её наполняет. Пока место свободно, она падает быстро, и новое блюдо можно съесть даже на полной: зажмите правую кнопку. Три разных блюда держат её долго. Бег, прыжки, бой и копание тратят полоску и сжигают срок мест, ' +
       'срок идёт, только пока вы в игре. Укус лечит сразу, и в бою: ★ 2, ★★ 3, ★★★ 4 ❤, золотое яблоко 4. Через 5 с без урона еда лечит ещё 5% за 12 с, овощи быстрее. ' +
       'Напитки продлевают места на 10%, перекусы — слабое место на 1–2 мин.').gray());
     return 1;

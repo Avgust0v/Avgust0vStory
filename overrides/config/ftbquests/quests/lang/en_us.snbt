@@ -6962,6 +6962,8 @@
 		"Every workshop has its own storeroom, and the main storehouse keeps things in chests by kind. Offcuts from demolition — slabs, fences, stairs — are turned back into the source material."
 		" "
 		"The chest by the board is for players' offerings. A porter carries everything from it to the storehouse overnight."
+		" "
+		"What the village has too much of, the carriers take to the harbour yard: ore, saplings, old armour. Help yourself there."
 	]
 	quest.36230453D6AD1EE0.title: "Clear Out the Old"
 	quest.36230453D6AD1EE0.quest_desc: [
@@ -7060,7 +7062,7 @@
 		"• the first factory;"
 		"• few old houses left by the square: the village replaces them with its own."
 		" "
-		"A big city puts up a town hall on the square. A size once taken is never lost."
+		"The board offers a big city a town hall with a market: stalls below, the elder's desk above. You choose the place. A size once taken is never lost."
 	]
 	quest.44BEB09BCAEAA9C2.title: "The Boss Hunt"
 	quest.44BEB09BCAEAA9C2.quest_desc: [
@@ -7076,7 +7078,7 @@
 	quest.1B11F49D839F1229.quest_desc: [
 		"A casino does not appear by itself, you order it: the board, «Стройка» → «Заказать» (Building → Order)."
 		" "
-		"The villagers build the hall, the tables and machines are yours to place. A pattern on the floor marks the spots, the village puts nothing there. When the building goes up a level, your tables stay where they are."
+		"The villagers build the hall and set out the tables and machines themselves: ready ones from the store, or made from what is there. A pattern on the floor marks the spots. Put a table of your own there and they leave it alone. When the building goes up a level, your tables stay where they are."
 		" "
 		"In the evening villagers come and play among themselves. Step up to a table and they give way."
 	]
@@ -7108,5 +7110,50 @@
 		"§6The ball§r: leather, orange dye and a slimeball. §6The hoop§r: copper ingots, cobweb and string."
 		" "
 		"With a whistle and basketball shoes it becomes a real match."
+	]
+	quest.316A8EBECDF66150.title: "A Mandate for the Week"
+	quest.316A8EBECDF66150.quest_desc: [
+		"Tell the village what matters most now. On «Обзор» (Overview) open the line «Наказ на неделю» (Mandate for the week) and choose:"
+		"• §6Жильё§r (Homes): houses nearer to work and better old ones;"
+		"• §6Красота§r (Beauty): the square, gardens and public buildings;"
+		"• §6Оборона§r (Defence): barracks, towers, posts and the infirmary;"
+		"• §6Мастерские§r (Workshops): new ones and better old ones."
+		" "
+		"For seven days the council puts that first. Hunger, villagers without a bed and your own orders still come before it. You can take the mandate back any day."
+	]
+	quest.04AD394F42824E50.title: "A Small Favour"
+	quest.04AD394F42824E50.quest_desc: [
+		"At most once a day somebody in the village asks for a small thing, and always for a reason: to make up with a neighbour, to give his wife flowers, to put new strings on a lute. Children ask to see the trophy of a boss you have beaten, and that one stays with you."
+		" "
+		"The request is shown on the board and on the villager's card. Hold the thing and right-click him, or use the button. He cheers up, and his prices get better for you."
+		" "
+		"Saying no costs nothing: for three days nobody asks."
+	]
+	quest.1BB84F719EDDC78E.title: "Workshops That Earn Their Keep"
+	quest.1BB84F719EDDC78E.quest_desc: [
+		"Every workshop gives the village something, and more with each level. The line «Даёт» (Gives) on the card of the building says what."
+		"• §6Лесопилка§r (Sawmill): 6 planks from a log instead of 4;"
+		"• §6Лесной двор§r (Timber yard): lumberjacks raise trees next to it from saplings and bone meal;"
+		"• §6Мельница§r and §6Пекарня§r (Mill and Bakery): bread from a single wheat;"
+		"• §6Кузница§r (Smithy): hardens pickaxes and axes with lapis;"
+		"• §6Обжиговый двор§r (Kiln yard): three times the charcoal from the same wood."
+		" "
+		"Short of iron, with heaps of stone? Order a §6Рудомойня§r (Washery) by the water: 72 blocks of stone give an ingot and some flint."
+	]
+	quest.57FC4B92EC713EBB.title: "The Theatre"
+	quest.57FC4B92EC713EBB.quest_desc: [
+		"The village does not build a theatre by itself, you order it: the board, «Стройка» → «Заказать» → «Город» (Building → Order → City). It takes a place of 17 by 25."
+		" "
+		"Every other evening the villagers put on plays about their own village: a wedding, the latest building, your victory over a boss, with your names in it. Come at sunset and take a free bench."
+		" "
+		"Whoever was at the theatre is happier the next day and works faster."
+	]
+	quest.1C063AA48CA8B5AD.title: "The City Places an Order"
+	quest.1C063AA48CA8B5AD.quest_desc: [
+		"Once a week the city asks for up to three things it is short of: steel, cement, lamps, glass or brick. Just what your factories make."
+		" "
+		"The orders are on «Обзор» (Overview). Bring what you have and press «Сдать» (Hand over), in parts if you like. The city pays with goods its store has plenty of."
+		" "
+		"No time for factories? Press «Не заказывать» (No orders), and there are none for a week."
 	]
 }

@@ -5,7 +5,7 @@
 // block under it is rated 5+ degrees in LSO's own block temperature data: lit campfire, fire, magma, lava, lit
 // furnace or stove, kindled blaze burner, balloon burner, and the modded ones from tools/lso_heat_blocks.js.
 // On a boiling cauldron:
-//   - empty hand, plain click (LSO's way to drink from blocks) or sneaking: clean drink, no Thirst;
+//   - empty hand, Shift + right click: clean drink, no Thirst (1.11.3; a plain click too while the Tweaks fix is off);
 //   - glass bottle: purified water bottle, the cauldron loses a level like with a normal bottle;
 //   - LSO canteen: filled the usual way, then marked purified (unless it already held dirty water).
 // The handler runs at HIGHEST priority and cancels the click, so LSO and vanilla do not act on it as well.
@@ -14,6 +14,10 @@
 // block when isCrouching), within half the reach and when not at full hydration. 1.2.3 took only the sneak click, so
 // a plain click went on to LSO and gave dirty water. Now the plain click is taken on the same terms as LSO's; its
 // drink sound comes from LSO on the drinker's side, so the script plays it only for the sneak click.
+// 1.11.3 (user, 25.12.2026: «Что бы не было случайной выпивания воды давай сделаем пить только шифт плюс пкм»): with the
+// fix lso_sneak_drink of AvgustovStory Tweaks LSO drinks only on Shift + right click, and so does the script. The sound
+// always comes from the server then: LSO is silent at a sneaking player with an old client, and Tweaks keeps a new one
+// silent. Without the fix (an older jar, or switched off) a plain click must still be taken here, or LSO gives dirty water.
 
 var AV_BOIL_MIN = 5;         // LSO degrees of the block under the cauldron
 var AV_BOIL_DRINK = [3, 1];  // hydration and saturation of one sip (LSO water_cauldron gives 3 hydration)
@@ -35,6 +39,7 @@ function avBoilApi() {
       ItemUtils: Java.loadClass('net.minecraft.world.item.ItemUtils'),
       ItemStack: Java.loadClass('net.minecraft.world.item.ItemStack'),
       Result: Java.loadClass('net.minecraft.world.InteractionResult'),
+      sneakOnly: avBoilSneakOnly(),
       MAIN: Java.loadClass('net.minecraft.world.InteractionHand').MAIN_HAND,
       purified: BI.ITEM.get(Java.loadClass('net.minecraft.resources.ResourceLocation').parse('legendarysurvivaloverhaul:purified_water_bottle'))
     };
@@ -64,6 +69,12 @@ function avBoilHeat(api, level, pos) {
   return best;
 }
 
+// true when AvgustovStory Tweaks lets nobody drink without Shift. There is active(Fix) too: with an id an older jar does not
+// know, KubeJS picks that one and throws past the catch, so the String one is named here.
+function avBoilSneakOnly() {
+  try { return Java.loadClass('avgustov.tweaks.Tweaks')['active(java.lang.String)']('lso_sneak_drink') === true; } catch (err) { return false; }
+}
+
 function avBoilSound(level, pos, sound) {
   level.getServer().runCommandSilent('playsound ' + sound + ' block @a ' + (pos.getX() + 0.5) + ' ' + (pos.getY() + 0.5) + ' ' + (pos.getZ() + 0.5));
 }
@@ -79,7 +90,8 @@ function avBoilClick(api, e) {
   var done = '';
   if (stack.isEmpty()) {
     if (String(hand) !== 'MAIN_HAND' || api.attach.getThirstAttachment(p).isHydrationLevelAtMax()) return '';
-    var sneak = p.isCrouching();
+    var sneak = p.isShiftKeyDown();
+    if (!sneak && api.sneakOnly) return '';
     // plain click: only where LSO itself would drink (the looked-at block within half the reach)
     if (!sneak && !api.thirst.getBlockThirstLookedAt(p, p.blockInteractionRange() / 2)) return '';
     api.thirst.takeDrink(p, AV_BOIL_DRINK[0], AV_BOIL_DRINK[1]);
