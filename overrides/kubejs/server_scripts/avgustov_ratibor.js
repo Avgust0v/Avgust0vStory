@@ -72,12 +72,35 @@ function rtbBoard(p, w) {
   if (pd.contains(k)) { var keys = String(pd.getString(k)).split(','); var got = RATIBOR_ORDERS.filter(function (o) { return keys.indexOf(o.key) >= 0; }); if (got.length) return got; }
   return rtbPick(w, rtbAvail(p));
 }
+// 1.13.0 (27.12.2026): the reset also wiped the reward of an order that was finished but not yet taken from the quest book. The
+// guild's treasury finishes orders by itself, so an order done on Sunday evening lost its cogs at midnight. Before the reset
+// whatever is ready goes to the guild members who are online (a guild reward once, a full inventory drops it at the feet).
+function rtbPayOut(p) {
+  var team = RTB_TEAMS.api().getManager().getTeamForPlayer(p);
+  if (!team.isPresent()) return;
+  var td = RTB_SQF.INSTANCE.getOrCreateTeamData(team.get().getId()), mine = rtbTeam(p);
+  RATIBOR_ORDERS.forEach(function (o) {
+    try {
+      var q = rtbQuest(o.id);
+      if (q == null || !td.isCompleted(q)) return;
+      p.server.players.forEach(function (m) {
+        if (rtbTeam(m) !== mine) return;
+        var got = false;
+        q.getRewards().forEach(function (r) { if (td.isRewardReadyToClaim(m.uuid, r)) { td.claimReward(m, r, true); got = true; } });
+        if (!got) return;
+        console.info('[ratibor] unclaimed reward of ' + o.key + ' given to ' + m.username);
+        p.server.runCommandSilent('tellraw ' + m.username + ' ' + JSON.stringify([{ text: '✎ ', color: 'dark_gray' }, { text: 'Награда за прошлый заказ «' + o.ru + '» выдана.', color: 'gold' }]));
+      });
+    } catch (err) { console.warn('[ratibor] reward of ' + o.key + ': ' + err); }
+  });
+}
 // returns true when the player's team got this week's board now
 function rtbApply(p, w) {
   var s = p.server, pd = s.persistentData, key = 'rtb_' + rtbTeam(p), old = 'rtb_p_' + String(p.uuid);
   if (pd.contains(key) && pd.getInt(key) === w) return false;
   // the week the old per-player keys already handed out: keep it, do not reset the guild once more
   if (key !== old && pd.contains(old) && pd.getInt(old) === w) { pd.putInt(key, w); return false; }
+  try { rtbPayOut(p); } catch (err) { console.warn('[ratibor] unclaimed rewards: ' + err); }
   var n = p.username;
   RATIBOR_ORDERS.forEach(function (o) {
     s.runCommandSilent('ftbquests change_progress ' + n + ' reset ' + o.id);

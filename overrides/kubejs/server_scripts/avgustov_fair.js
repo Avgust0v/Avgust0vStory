@@ -8,7 +8,7 @@
 // - He comes only when the chunk of the board is loaded (somebody is near), never loads a chunk himself, places no block.
 // - wandering_trader with the tag av_fair, NoAI (stands at his stall), invulnerable, DespawnDelay 0 (never leaves by himself);
 //   6 offers that change every week.
-// - Every minute: comes where he has not been this weekend, goes away when the weekend is over.
+// - Every minute: comes where he has not been this weekend, goes away when the weekend is over (or on the next one, when nobody was near in between).
 // State: server persistentData avfr {week, b_<x>_<z>: 1}. Op level 2: /avfair status | here | at <x y z> | open | close | auto | clear.
 const AVFR_Api = Platform.isLoaded('avgustov_village') ? Java.loadClass('avgustov.village.VillageApi') : null;
 const AVFR_Tag = Java.loadClass('net.minecraft.nbt.CompoundTag');
@@ -70,7 +70,7 @@ function avfrSpot(lvl, b) {
 function avfrHere(lvl, b) { var out = []; lvl.getEntitiesOfClass(AVFR_Trader, new AVFR_AABB(b.x - 24, b.y - 12, b.z - 24, b.x + 24, b.y + 12, b.z + 24)).forEach(function (t) { if (t.getTags().contains('av_fair')) out.push(t); }); return out; }
 function avfrSummon(s, p, week) {
   s.runCommandSilent('execute in minecraft:overworld run summon minecraft:wandering_trader ' + p.x + ' ' + p.y + ' ' + p.z +
-    ' {Tags:["av_fair"],CustomName:\'"' + AVFR_NAME + '"\',CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,PersistenceRequired:1b,Silent:0b,DespawnDelay:0,Offers:{Recipes:[' + avfrOffers(week) + ']}}');
+    ' {Tags:["av_fair","avfr_' + week + '"],CustomName:\'"' + AVFR_NAME + '"\',CustomNameVisible:1b,NoAI:1b,Invulnerable:1b,PersistenceRequired:1b,Silent:0b,DespawnDelay:0,Offers:{Recipes:[' + avfrOffers(week) + ']}}');
   s.runCommandSilent('execute in minecraft:overworld run particle minecraft:happy_villager ' + p.x + ' ' + (p.y + 1) + ' ' + p.z + ' 0.4 0.6 0.4 0 12');
 }
 function avfrBoards(s) {
@@ -85,6 +85,13 @@ function avfrPass(s) {
     if (!lvl.isLoaded(new AVFR_Pos(b.x, b.y, b.z))) return;
     var here = avfrHere(lvl, b);
     if (!c.open) { here.forEach(function (m) { m.discard(); }); return; }
+    // 1.13.0: nobody was near while the fair was closed, so the merchant of a past week is still here with his used-up offers: he goes, a new one comes.
+    // One without the tag of a week came before 1.13.0: he stays only for the weekend he came for.
+    here = here.filter(function (m) {
+      var tags = m.getTags(), own = tags.contains('avfr_' + c.week), any = String(tags).indexOf('avfr_') >= 0;
+      if (own || (!any && st.getBoolean(key))) return true;
+      m.discard(); return false;
+    });
     if (here.length || st.getBoolean(key)) return;
     // 1.9.0 (user, 21.12.2026: «торговец новый должен иметь своё место, пока его жители не построят, он не приходит»):
     // he comes only to the stall the village built on its square (VillageApi.boards: stall = 1, sx sy sz = where he stands).
