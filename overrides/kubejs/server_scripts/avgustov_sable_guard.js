@@ -1,6 +1,6 @@
 // AvgustovStory 1.3.0 (25.11.2026): guard against the Sable "teleport into the plot area" bug.
 // What happened here on 23.11 (VERSIONS.md, server log): after ships were assembled and taken apart near a player
-// (Grapple <-> Sable in the log), Amatearasu was moved to -20 480 884 / -20 478 920 — the service area where Sable keeps
+// (Grapple <-> Sable in the log), a player was moved to -20 480 884 / -20 478 920 — the service area where Sable keeps
 // ship blocks — fell into the void, and the server froze generating terrain out there. Upstream: Sable 2.0.5-2.0.6
 // (ours, latest) do not convert some teleports/ray hits from ship space to world space (ryanhcode/sable#1640, #1667),
 // no fix released yet. The workaround from #1640: no player has any business beyond 1 000 000 blocks from the centre, so

@@ -53,66 +53,6 @@ scroll_list_customization {
 layout_action_executable_blocks {
 }
 
-element {
-  button_element_executable_block_identifier = a1e8ff08-c476-4981-b927-efbb5484ded2-1736491353340
-  [executable_action_instance:32047456-2618-480c-959a-60e18fa4d87e-1736492086031][action_type:joinserver] = avgustov.minerent.io
-  [executable_block:a1e8ff08-c476-4981-b927-efbb5484ded2-1736491353340][type:generic] = [executables:32047456-2618-480c-959a-60e18fa4d87e-1736492086031;]
-  backgroundnormal = [source:local]/config/fancymenu/assets/1x/rs.png
-  backgroundhovered = [source:local]/config/fancymenu/assets/1x/rsh.png
-  restartbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  label =  
-  navigatable = true
-  widget_active_state_requirement_container_identifier = 981cd7fa-3295-4e26-beee-13e4031c3549-1736491353340
-  [loading_requirement_container_meta:981cd7fa-3295-4e26-beee-13e4031c3549-1736491353340] = [groups:][instances:]
-  is_template = false
-  template_apply_width = false
-  template_apply_height = false
-  template_apply_posx = false
-  template_apply_posy = false
-  template_apply_opacity = false
-  template_apply_visibility = false
-  template_apply_label = false
-  template_share_with = buttons
-  nine_slice_slider_handle = false
-  nine_slice_slider_handle_border_x = 5
-  nine_slice_slider_handle_border_y = 5
-  element_type = custom_button
-  instance_identifier = 9f2a0a6f-7ff1-4f7c-b437-be80371015ca-1736491353339
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in_v2 = no_fading
-  fade_in_speed = 1.0
-  fade_out = no_fading
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1011
-  sticky_anchor = false
-  anchor_point = element
-  anchor_point_element = forge_titlescreen_mods_button
-  x = 0
-  y = 31
-  width = 148
-  height = 28
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = 18e60cfc-59f5-4f82-9e3e-4fa2159458f7-1736491353339
-  [loading_requirement_container_meta:18e60cfc-59f5-4f82-9e3e-4fa2159458f7-1736491353339] = [groups:][instances:]
-  enable_parallax = false
-  parallax_intensity_v2 = 0.5
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  in_editor_color = #FFC800FF
-  layer_hidden_in_editor = false
-}
-
 vanilla_button {
   button_element_executable_block_identifier = 83391e17-2977-4a16-bff7-f1fcf43e6c92-1755021994037
   [executable_block:83391e17-2977-4a16-bff7-f1fcf43e6c92-1755021994037][type:generic] = [executables:]
@@ -965,7 +905,7 @@ vanilla_button {
   auto_sizing_base_screen_height = 1011
   sticky_anchor = false
   anchor_point = element
-  anchor_point_element = 9f2a0a6f-7ff1-4f7c-b437-be80371015ca-1736491353339
+  anchor_point_element = forge_titlescreen_mods_button
   x = 18
   y = 31
   width = 112
